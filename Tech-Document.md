@@ -8,7 +8,7 @@
 * Defines: ALL CAPS `#define `
 
 # Target Hardware
-* **CPU** - Intel Atom quad Z3735F (1,33 GHz a 1,83 GHz)
+* **CPU** - Intel Atom Quad Z3735F (1,33 GHz to 1,83 GHz)
 * **Graphics** - Intel Graphics HD
 * **RAM** - 2Gb
 
