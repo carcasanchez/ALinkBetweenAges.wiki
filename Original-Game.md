@@ -2,11 +2,13 @@
 * Genre
 * Similar Games
 *  Market Positioning
+
 ## Technical profile
 * hardware baseline (cpu, gpu, memory)
 * original resolution
 * fps
 * etc
+
 ## History of the game
 * Original creators
 * versions
