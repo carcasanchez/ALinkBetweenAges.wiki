@@ -10,3 +10,13 @@ Fran to the Past is being produced by DuckDev Studio, a group of university stud
 * QA: [Isabel Lammens](https://github.com/ilammens)
 * Design: [Francisco Ruiz Giménez](https://github.com/ValencianoFran)
 * UI: [Èric Solà](https://github.com/HeladodePistacho)
+
+# Index
+* [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
+* [GDD](https://github.com)
+* [UI Document](https://github.com)
+* [Audio Bible](https://github.com)
+* [Art Bible](https://github.com)
+* [Tech Document](https://github.com)
+* [QA Plan](https://github.com)
+* [Production Plan](https://github.com)
