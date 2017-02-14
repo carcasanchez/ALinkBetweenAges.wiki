@@ -1,7 +1,9 @@
-# Game pillars
-* diagram form and explained
-* narrative structure
-* controls and gameplay features
+# Game Pillars
+diagram form and explained
+
+# Narrative Structure
+
+# Controls and Gameplay Features
 
 
 
