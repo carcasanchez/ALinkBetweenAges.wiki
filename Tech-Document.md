@@ -4,7 +4,7 @@
 * Variables: snake_case `int `
 * Functions: `void ()`
 * Files: `.cpp`
-* Enums: ALL CAPS and snake_case `STATE_MACHINE`
+* Enums: ALL CAPS and snake_case `STATE_DEFAULT`
 * Defines: ALL CAPS `#define `
 
 # Target Hardware
