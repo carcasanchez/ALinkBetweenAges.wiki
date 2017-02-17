@@ -1,8 +1,10 @@
-# Fran to the Past
-Fran to the past is a [The Legend of Zelda: A Link to the Past](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game) tribute game made for Windows.
+# ¿What's The Linked Project?
+  The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Past tribute, being developed by DuckDev under the support of the Politecnical University of Catalunya.
+![](http://www.playernextlevel.com/wp-content/uploads/2016/11/A-Link-to-the-Past.jpg)
+  The Linked Project is not a reboot nor a remake: it's a complete new game, based in the world and premise of A link to the Past, that preserves the spirit of the original, but with new gameplay and plot.
 
 # Team
-Fran to the Past is being produced by DuckDev Studio, a group of university students from CIMT-UPC (Terrassa, Spain).
+
 * Team Lead: [Carlos Cabreira](https://github.com/carcasanchez)
 * Management: Alicia Diaz Riera](https://github.com/)
 * Art & Sound: Tere Miranda](https://github.com/)
