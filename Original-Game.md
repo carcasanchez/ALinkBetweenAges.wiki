@@ -8,10 +8,11 @@ Produced by Shigeru Miyamoto and directed by Takashi Tezuka, the game was origin
 The game sold around 4.61 millions of copies, and it was considered a masterpiece by specialized media.
 
 ## Technical profile
-* hardware baseline (cpu, gpu, memory)
-* original resolution
-* fps
-* etc
+
+ Due to the extense world the development team created, Nintendo used 1Mb-memory cartridges to sell the game, in contraposition of the 512Kb size of the standard SNES cartridges.
+Also, the color depth was reduced from native 16 tiles space to 8 tiles to save memory. The game used an overlay technique to create an in-game parallel world, doubling the original size of the map without comprimising memory space.
+
+The original resolution of the game was 256 × 224 pixels, and run at 60 frames per second
 
 ## History of the game
 * Original creators
