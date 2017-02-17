@@ -6,8 +6,8 @@
 # Team
 
 * Team Lead: [Carlos Cabreira](https://github.com/carcasanchez)
-* Management: Alicia Diaz Riera](https://github.com/)
-* Art & Sound: Tere Miranda](https://github.com/)
+* Management: [Alicia Diaz Riera](https://github.com/)
+* Art & Sound: [Tere Miranda](https://github.com/)
 * Code: [Ruben Sardon](https://github.com/cumus)
 * QA: [Isabel Lammens](https://github.com/ilammens)
 * Design: [Francisco Ruiz Giménez](https://github.com/ValencianoFran)
