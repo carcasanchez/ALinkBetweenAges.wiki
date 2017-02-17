@@ -5,6 +5,8 @@ Also, it possesses some of the most impactful narrative moments of the videogame
 
 Produced by Shigeru Miyamoto and directed by Takashi Tezuka, the game was originally planned to be released in NES, but the arrival of the Super NES the next year moved the project to the new machine.  The success of the two first Zelda games convinced Nintendo to invest a higher cuantity of money and resources and extend the development time, notably increasing the quality of the final product.
 
+The game sold around 4.61 millions of copies, and it was considered a masterpiece by specialized media.
+
 ## Technical profile
 * hardware baseline (cpu, gpu, memory)
 * original resolution
