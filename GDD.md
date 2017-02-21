@@ -17,14 +17,14 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/360_controller.svg/450px-360_controller.svg.png)
 
--Left stick: move link (8 directions)
--Right Stick: orient link (4 directions). If in neutral position, Link will orient automatically with left stick.
--Right Bumper: Attack in the current orientation if rapid touch, spin attack if hold an release.
--Left Bumper: Dodge in the current orientation. If neutral, dodge backwards.
--Left Trigger: Use equipped item. 
--Right Trigger: Change item.
--A: Interact (pick objects, talk)
--Start: Open pause menu.
+-Left stick: move link (8 directions)  
+-Right Stick: orient link (4 directions). If in neutral position, Link will orient automatically with left stick.  
+-Right Bumper: Attack in the current orientation if rapid touch, spin attack if hold an release.  
+-Left Bumper: Dodge in the current orientation. If neutral, dodge backwards.  
+-Left Trigger: Use equipped item.   
+-Right Trigger: Change item.  
+-A: Interact (pick objects, talk)  
+-Start: Open pause menu.  
 
 
 # Gameplay Features
@@ -47,6 +47,7 @@ The main change between the original game and ours. Link won't have shield, so h
 
 -In his own page:
 ##General level design
+##Items
 ##Enemy units
 ##Concept of final Boss
 
