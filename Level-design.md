@@ -29,9 +29,9 @@
    -Stamine Potion.  
    -Rupees.  
    -Boomerang.  
- NPC's:  
+* NPC's:  
    -Witch.  
- Enemies:  
+* Enemies:  
    -TODO.  
 
 **Third zone:**  
