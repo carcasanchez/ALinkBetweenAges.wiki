@@ -1,8 +1,8 @@
-**Fran to the Past**
+**The Linked Project**
 
 * [Home](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki)
 * [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
-* [GDD](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/GDD)
+* [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
 * [UI Document](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/UI-Document)
 * [Audio Bible](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Audio-Bible)
 * [Art Bible](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Art-Bible)
