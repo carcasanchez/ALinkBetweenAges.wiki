@@ -1,4 +1,6 @@
 #Maps and his explanation  
+*IMAGES JUST TO ORIENT ARTISTS, ISN'T REAL MAP NEITHER SPRITES*  
+
 ![](https://i.gyazo.com/a771a4b9f948e0e016e881b46293325e.jpg)  
 
 
