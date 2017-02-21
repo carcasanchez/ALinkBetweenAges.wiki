@@ -37,7 +37,7 @@ Link will move as traditional with left stick, but you can change the direction 
 The sword attack is the same of the original game (a right-left swing), with the difference that you can still move while attacking. Also, the orientation Link is looking at determines the direction of the attack.
 
 ##Dodge
-The main change between the original game and ours. Link won't have shield, so his main way of keep alive is dodge enemy attacks, with a quick displacement in the direction he is moving.  
+The main change between the original game and ours. Link won't have shield, so his main way of keep alive is dodge enemy attacks, with a quick displacement in the direction he is moving with the left stick.  
 
 ##Stamina bar
 Link has a limited amount of energy, represented by a green bar at the upper-left corner of the screen. Each attack and dodge will consume a portion of this bar, and it will recovers gradually if any of these actions take place. If the bar is empty, Link can't attack or dodge.
@@ -46,13 +46,13 @@ Link has a limited amount of energy, represented by a green bar at the upper-lef
 Link's vitality is measured with hearts. He will start the game with 3, and will gain one every time he founds a Heart Container.
 Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half heart, weaker hit only a fourth, and great attacks, an entire heart.
 
-#TODO:
-
-
 ##Picking objects
-##Dialog
+As in the original game, you can pick certain objects (vessels, little rocks) and throw them with A button. When holding and combined with the left stick, Link will displace movable objects such as greater rocks, obstacles...
 
--In his own page:
+##Dialog
+As in any Zelda, when pressed A in front of a NPC, you will start dialog with it. You can't move nor attack while it's taking place. 
+
+#TODO:
 ##General level design
 ##Items
 ##Enemy units
