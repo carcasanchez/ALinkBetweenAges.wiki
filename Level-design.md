@@ -1,4 +1,6 @@
-#Maps and his explanation
+#Maps and his explanation  
+![](https://i.gyazo.com/a771a4b9f948e0e016e881b46293325e.jpg)  
+
 
 # Game Flow (concept)  
  Player only can access to certain zones depending the act and his progression on the game.  
