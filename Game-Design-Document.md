@@ -52,6 +52,9 @@ As in the original game, you can pick certain objects (vessels, little rocks) an
 ##Dialog
 As in any Zelda, when pressed A in front of a NPC, you will start dialog with it. You can't move nor attack while it's taking place. 
 
+#Exploration
+The world of Zelda games is vast and complex. There will be a lot of alternative paths, hidden rooms, and puzzles over the map. One of the major pleasures while playing Zelda is discover and resolve all the mysteries the game puts in front of you, and The Linked Project will not be less.
+
 #TODO:
 ##General level design
 ##Items
