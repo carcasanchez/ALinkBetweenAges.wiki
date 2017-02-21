@@ -39,12 +39,16 @@ The sword attack is the same of the original game (a right-left swing), with the
 ##Dodge
 The main change between the original game and ours. Link won't have shield, so his main way of keep alive is dodge enemy attacks, with a quick displacement in the direction he is moving.  
 
-#TODO:
 ##Stamina bar
-Link has a limited amount of energy. 
-
+Link has a limited amount of energy, represented by a green bar at the upper-left corner of the screen. Each attack and dodge will consume a portion of this bar, and it will recovers gradually if any of these actions take place. If the bar is empty, Link can't attack or dodge.
 
 ##Life
+Link's vitality is measured with hearts. He will start the game with 3, and will gain one every time he founds a Heart Container.
+Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half heart, weaker hit only a fourth, and great attacks, an entire heart.
+
+#TODO:
+
+
 ##Picking objects
 ##Dialog
 
