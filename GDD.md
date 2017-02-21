@@ -37,10 +37,13 @@ Link will move as traditional with left stick, but you can change the direction 
 The sword attack is the same of the original game (a right-left swing), with the difference that you can still move while attacking. Also, the orientation Link is looking at determines the direction of the attack.
 
 ##Dodge
-The main change between the original game and ours. Link won't have shield, so his 
+The main change between the original game and ours. Link won't have shield, so his main way of keep alive is dodge enemy attacks, with a quick displacement in the direction he is moving.  
 
 #TODO:
 ##Stamina bar
+Link has a limited amount of energy. 
+
+
 ##Life
 ##Picking objects
 ##Dialog
