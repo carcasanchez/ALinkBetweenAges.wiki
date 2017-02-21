@@ -15,10 +15,10 @@
 
 # Index
 * [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
-* [GDD](https://github.com)
-* [UI Document](https://github.com)
-* [Audio Bible](https://github.com)
-* [Art Bible](https://github.com)
-* [Tech Document](https://github.com)
-* [QA Plan](https://github.com)
-* [Production Plan](https://github.com)
+* [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
+* [UI Document](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document)
+* [Audio Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Audio-Bible)
+* [Art Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible)
+* [Tech Document](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)
+* [QA Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/QA-Plan)
+* [Production Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/Production-Plan)
