@@ -2,9 +2,10 @@
 
 # Game Flow (concept)  
  Player only can access to certain zones depending the act and his progression on the game.  
+
  **First zone:**    
 
- Flow: Begin at Link's house at Kakkariko, go to the forest with Zelda and begins tutorial with a wooden sword.Shows how to use Quit Attack and use of Stamine. When tutorial is ended back to Kakkariko and Link is kicked out from his town. His uncle give him a real sword and go to the green zone. Begins act two.  
+Flow: Begin at Link's house at Kakkariko, go to the forest with Zelda and begins tutorial with a wooden sword.Shows how to use Quit Attack and use of Stamine. When tutorial is ended back to Kakkariko and Link is kicked out from his town. His uncle give him a real sword and go to the green zone. Begins act two.  
  Access: Forest, Kakkariko.
  Items:  
   -Sword.  
