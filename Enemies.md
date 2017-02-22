@@ -65,10 +65,15 @@ Wizzroves teleports and cast spells toward Link. They can be hit during the tele
 
 
 ###Lynel
-![](https://zeldawiki.org/Lynel)   
+![](https://zeldawiki.org/images/2/24/LynelALttP.png)   
 A hard-to-beat, uncommon enemy, that appear in the wilds. Only vulnerable to sword attacks. They hit with their own sword and throws fireballs.
 
 
 ###Helmasaur
 ![](https://zeldawiki.org/images/9/9f/Helmasaur_ALttP.png)  
 The helm make impossible to hit this beast directly. However, you can dodge one of its charge attacks and damage it from the back.
+
+
+###Eyegore
+![](https://zeldawiki.org/images/1/17/RedRocklopswalk.png)   
+Incredibly durable and strong enemy, but slow. Weak to arrow shot in the eye.
