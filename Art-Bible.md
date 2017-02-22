@@ -1,53 +1,52 @@
-Include all the art that will be used and concept art of the new art needed to support your
-new features. Analysis of the mood and the intention behind the graphics. Animations analysis.
+> Include all the art that will be used and concept art of the new art needed to support your
+> new features. Analysis of the mood and the intention behind the graphics. Animations analysis.
 
 ***
 
 This document is a guide that contains the details of what the game is going to look like.
 
-Game Style & Ambient
 
-Art Content
+# Art Content
 
-Characters Art
+## Characters Art
 - expressions
 - costume/drapery
 - items
 
-Atmosphere / environment
+## Atmosphere / environment
 - scheme 
 - weather conditions 
 
-Level of Details 
+## Level of Details 
 - differences of detail in narrative, gameplay and ui
 - how to achieve increase / decrease in details 
 - what and what not to detail 
 - architectural details 
 - character details 
 
-User Interface 
+## User Interface 
 - animations 
 - interface design technique 
 - ux (user experience)
 - menu items and hud
 
-Camera
+## Camera
 - gameplay angle and character position 
 - field of view
 - narrative / story sequences
 
-Color Palette
+## Color Palette
 - environments with distinctly different palette choices 
 - characters
 
-Technical Guidelines
+## Technical Guidelines
 - exporting 
 - tools to use
 - limitations 
 - resource collection and structuring 
 - naming conventions 
 
-References / mood boards
+## References / mood boards
 - ads
 - games
 - videos and movies
@@ -56,6 +55,8 @@ References / mood boards
 - illustrations
 (EXAMPLES)
 
+
+***
 
 ##Soldiers
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
