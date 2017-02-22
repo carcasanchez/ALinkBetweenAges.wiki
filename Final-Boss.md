@@ -22,4 +22,5 @@ To make an ending with a twist, the final boss will be Zelda. When arriving at t
 - When defeate finally, she dies and game ends there
 
 #Concept art
-![](https://github.com/carcasanchez/TheLinkedProject/blob/master/dark%20zelda.png)
+
+![](http://s2.subirimagenes.com/imagen/previo/thump_9696784darkzelda.png)
