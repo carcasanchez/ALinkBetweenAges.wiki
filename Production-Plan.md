@@ -1,15 +1,25 @@
 # General Calendar
 
-include every sprint and milestones for each version.
+Here are the general milestones set for every delivery date. The set days are still not official.
+
+![Milestones](http://s2.subirimagenes.com/privadas/previo/thump_2396510milestones.png)
+
+--------------------
 
 # Risk and Contingency List
-Tasks are jammed into a narrow time interval to have reaction time for any inconviniences along the way. The work calendar is used as a guide; versions are not subjected to their specifications so that we can adjust our workflow dynamically managing the development process.
 
-* Upon a group member not being able to complete his/her assigned task, another member is assigned to aid in the process. This includes personal issues, technical difficulties and task over-saturation.
-* Upon a member not being able to complete the task on time, he/she must inform the rest of the group in seek of a time adjustment or a work calendar change.
-* Upon a feature not working correcty, any group member must aid in the error identification to agilize development. If the error persists, it must be discussed in a group meeting to discuss and evaluate its importance and whether or not it's necessary for the final product.
+There are several documents to keep track of everyone's activities related to the project: a tasks document, a calendar, a milestones document and a meeting record.
 
--------------
------------
--------
-Record of the meetings and postmortems of each sprint. Log of average estimation deviation. This should be delivered later on.
+The tasks document is used to keep track of the hours spended on a certain development of a feature in the game and who is in charge of it. The calendar is set to keep track of general meetings, delivery dates and tasks that need to be fullfiled by the end of the week. The milestones document is set above (see image) and keeps track of the features that need to be in the game by the time of each delivery. Finally the meeting record is written to keep track of the features that will be included or tasks to be done decided on each meeting and to make sure that there are at least two meetings every week.
+
+Even though the documents exist to keep an order in the group, there are still some points that need to be taken into account from the begginging in order to avoid future conflicts in case of unexpected events:
+
+* If a member of the team is not able to handle a task in time, a different member (or members) of the team will be assigned to help finish the task as soon as possible.
+
+* If a member of the team drops the project, someone will take the official role in the team and will have to cover up for it.
+
+* If a feature in the game does not work and the problem persists without finding a correct solution for too long, there will be a meeting to discuss if the feature has to be changed or completly erased in order to advance with the rest of the work.
+
+---------------
+
+The assigned documents of Meetings Record and Postmortems of each sprint, along with the Log of Average Estimation Deviation will be delivered later on.
