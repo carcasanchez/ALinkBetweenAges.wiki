@@ -35,8 +35,9 @@ To select between the options use the arrows.You can't interact with the items p
 
 ## Technical Workflow
 
-The HUD does not interact with the player instead if him press Start button or Y button. This will open the Pause Menu and open the Map respectively.
+### Pause Menu Flow
 
+![PauseFlow](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu_flow.png)
 
 
 ## Art
