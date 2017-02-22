@@ -19,7 +19,17 @@ We are keeping the original menu workflow which is this
 * 2: Stackable items such as arrows, rupees and bombs
 * 3: Actual selected item
 
+In the image it can be seen a dialog box which we won't change it's elements like the font and size of the characters and the golden box.
+
 ## Technical Workflow
-How it works
+
+The HUD does not interact with the player instead if him press Start button or Y button. This will open the Pause Menu and open the Map respectively.
+
+###Pause Menu Flow:
+![PauseMenu](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu.png)
+
+This menu stops the game and gives the player some information about his items, the game controls and options to select.
+To select between the options use the arrows.
+
 ## Art
 All the sprites cut down and ready to be used
