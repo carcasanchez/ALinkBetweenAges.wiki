@@ -7,9 +7,9 @@ We are keeping the start screen, the load game selector and the map, adapted to 
 "Magic" bar will be moved and replaced by a stamina bar under the lives, also the menu will be different, instead of the show/select item menu, a options selector will replace it, also this will be clean up to make it simpler.
 
 # Menu Diagram
-Esto es el diagrama que se hizo para Diablo, a modo de guia
+We are keeping the original menu workflow which is this
 
-![flow diagram](https://camo.githubusercontent.com/b16cd0314642ab509c62cad6d904e78ae482d38f/687474703a2f2f692e696d6775722e636f6d2f59724c5631736c2e706e67)
+![flow diagram](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Untitled-1.png)
 
 # HUD
 
