@@ -33,12 +33,27 @@ To select between the options use the arrows.You can't interact with the items p
 * Load: Load another game.
 * Quit: Close the game
 
+### Maps:
+
+If the player is outdoors and you press Y the world map will be shown:
+![worldmap](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Map.png)
+
+As you can see, the map shows player position and objective with link's head and a X respectively. This map has no interactions with the player.
+
+If the player is indoors the Dungeon map will be shown:
+![indormap](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Map_indoors.png)
+
+This map shows the Link's position and the dungeon layers but, in this case, the player can move throught the layers with the arrows. 
+
+
 ## Technical Workflow
 
 ### Pause Menu Flow
 
 ![PauseFlow](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu_flow.png)
 
+### Maps Flow
+![MapsFlow](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Maps_flow.png)
 
 ## Art
 All the sprites cut down and ready to be used
