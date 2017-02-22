@@ -11,3 +11,7 @@
 ***
 
 # Technical Guidelines
+
+Audio softwares we are going to use are: 
+
+[Audacity](http://www.audacityteam.org/)
