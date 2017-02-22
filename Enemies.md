@@ -2,7 +2,7 @@
 There will be three main enemy types, each one with his own attack and behaviour pattern: monsters, soldiers and the Final Boss
 
 ##Monsters
-These will hang around all the map, in the wild areas, and will attack link with simple patterns.
+These will hang around all the map, in the wild areas, and will usually attack the player with simple patterns.
 
 ###Armos 
 ![](https://zeldawiki.org/images/1/14/Armos_ALttP.png)  
@@ -77,3 +77,14 @@ The helm make impossible to hit this beast directly. However, you can dodge one 
 ###Eyegore
 ![](https://zeldawiki.org/images/1/17/RedRocklopswalk.png)   
 Incredibly durable and strong enemy, but slow. Weak to arrow shot in the eye.
+
+
+###Crow
+![](https://zeldawiki.org/images/1/1c/Crow_ALttP.png)   
+Fast and hard-to-hit enemy, but only attack needed to defeat. Found in forest areas.
+
+
+##Soldiers
+![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
+ ![](https://zeldawiki.org/images/6/6e/BomberSoldier.png)  
+The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle) and in concrete story moments. They move faster than normal enemies, flaking link, and using various type of weapons. They also have more life than the average, needing various hits to kill them. The green soldiers are stronger than the blue ones, and red are over both. They can appear using a sword, a bow, bombs, or even a giant shield.
