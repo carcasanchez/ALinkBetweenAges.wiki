@@ -1,2 +1,5 @@
-Which musics and effects are we going to use and where (menus, hud, gameplay,
-how music loops, transitions). Links to resource files.
+> This document describes all the music and sound effects that will be used in the game The Legend of Zelda: A link to the past. 
+
+Themes 
+
+Sound Effects
