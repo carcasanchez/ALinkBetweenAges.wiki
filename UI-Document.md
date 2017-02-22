@@ -25,11 +25,17 @@ In the image it can be seen a dialog box which we won't change it's elements lik
 
 The HUD does not interact with the player instead if him press Start button or Y button. This will open the Pause Menu and open the Map respectively.
 
-###Pause Menu Flow:
+###Pause Menu:
 ![PauseMenu](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu.png)
 
 This menu stops the game and gives the player some information about his items, the game controls and options to select.
 To select between the options use the arrows.
+
+* Resume: Returns to the Game
+* Save: Saves the game.
+* Save and quit: Saves and close the game.
+* Load: Load another game.
+* Quit: Close the game
 
 ## Art
 All the sprites cut down and ready to be used
