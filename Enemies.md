@@ -59,6 +59,6 @@ Undefeatable and static enemy, it shots a light beam towards Link. Also, seen in
 This spirit appears in large groups and persecutes the player, ignoring any obstacle in the scenary. Tipically found ind wild areas.
 
 
-###Wizzdrove
+###Wizzrove
 ![](https://zeldawiki.org/images/8/8a/PurpleWizzrobeALttP.png)   
-Wizzdroves teleports and cast spells toward Link. They can be hit during the teletransportation.
+Wizzroves teleports and cast spells toward Link. They can be hit during the teletransportation.
