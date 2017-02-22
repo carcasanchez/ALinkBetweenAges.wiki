@@ -7,7 +7,7 @@ We are keeping the start screen, the load game selector and the map, adapted to 
 "Magic" bar will be moved and replaced by a stamina bar under the lives, also the menu will be different, instead of the show/select item menu, a options selector will replace it, also this will be clean up to make it simpler.
 
 # Menu Diagram
-We are keeping the original menu workflow which is this
+We are keeping the original menu flow which is this
 
 ![flow diagram](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Untitled-1.png)
 
@@ -21,21 +21,23 @@ We are keeping the original menu workflow which is this
 
 In the image it can be seen a dialog box which we won't change it's elements like the font and size of the characters and the golden box.
 
-## Technical Workflow
-
-The HUD does not interact with the player instead if him press Start button or Y button. This will open the Pause Menu and open the Map respectively.
-
 ###Pause Menu:
 ![PauseMenu](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu.png)
 
 This menu stops the game and gives the player some information about his items, the game controls and options to select.
-To select between the options use the arrows.
+To select between the options use the arrows.You can't interact with the items panel.
 
 * Resume: Returns to the Game
 * Save: Saves the game.
 * Save and quit: Saves and close the game.
 * Load: Load another game.
 * Quit: Close the game
+
+## Technical Workflow
+
+The HUD does not interact with the player instead if him press Start button or Y button. This will open the Pause Menu and open the Map respectively.
+
+
 
 ## Art
 All the sprites cut down and ready to be used
