@@ -49,5 +49,11 @@ Undefeatable enemy, moves alongside a specific path. Usually found in caves and 
 Babusu slippers quickly between wall holes in dungeons. The hit hard, but any attack is enough to defeat them.
 
 
-###
-![]()   
+###Beamos
+![](https://zeldawiki.org/images/5/5d/Beamos_ALttP.png)   
+Undefeatable and static enemy, it shots a light beam towards Link. Also, seen in dungeons and ruins.
+
+
+###Poe
+![](https://zeldawiki.org/images/d/d3/Poe_ALttP.png)   
+This spirit appears in large groups and persecutes the player, ignoring any obstacle in the scenary. Tipically found ind wild areas.
