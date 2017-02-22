@@ -1,5 +1,13 @@
 > This document describes all the music and sound effects that will be used in the game The Legend of Zelda: A link to the past. 
 
-Themes 
+# Themes 
 
-Sound Effects
+
+***
+
+# Sound Effects
+
+
+***
+
+# Technical Guidelines
