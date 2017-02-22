@@ -13,9 +13,11 @@ We are keeping the original menu workflow which is this
 
 # HUD
 
-![hud](https://r.mprd.se/media/images/34385-Legend_of_Zelda,_The_-_A_Link_to_the_Past_(USA)-15.jpg)
+![hud](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/newui2.png)
 
-(la imagen a poner debe tener indicados con recuadros que elementos son de la UI y en que posicion se encuentran)
+* 1: Life and Stamina Bar
+* 2: Stackable items such as arrows, rupees and bombs
+* 3: Actual selected item
 
 ## Technical Workflow
 How it works
