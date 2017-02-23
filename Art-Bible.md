@@ -4,6 +4,18 @@
 # Art Content
 
 ## Characters Art
+
+. Main character
+- expressions
+- costume/drapery
+- items
+
+. Enemies
+- expressions
+- costume/drapery
+- items
+
+. The final Boss
 - expressions
 - costume/drapery
 - items
