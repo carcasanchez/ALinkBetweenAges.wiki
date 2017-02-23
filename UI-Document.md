@@ -1,10 +1,10 @@
 # Our UI
 
 first of all we need to talk about the original UI.
-The original one is formed by a start screen and a game selector to load your progress. The HUD is quite simple, it only shows your life, some stackeable items, the current object and the "magic" bar on the top of the screen. Also it have a menu which shows your objects and your equipment and a map that shows the world.
+The original one is formed by a start screen and a game selector to load your progress. The HUD is quite simple: it only shows your life, some stackeable items, the current object and the "magic" bar on the top of the screen. Also it have a menu which shows your objects and equipment. With X the world map is shown.
 
 We are keeping the start screen, the load game selector and the map, adapted to our game, however we will change the HUD. 
-"Magic" bar will be moved and replaced by a stamina bar under the lives, also the menu will be different, instead of the show/select item menu, a options selector will replace it, also this will be clean up to make it simpler.
+"Magic" bar will be moved and replaced by a stamina bar under the lives, also the menu will be different, instead of the show/select item menu a options selector will replace it, also this will be clean up to make it simpler.
 
 # Menu Diagram
 We are keeping the original menu flow which is this
@@ -19,7 +19,7 @@ We are keeping the original menu flow which is this
 * 2: Stackable items such as arrows, rupees and bombs
 * 3: Actual selected item
 
-In the image it can be seen a dialog box which we won't change it's elements like the font and size of the characters and the golden box.
+In the image it can be seen a dialog box which we won't change it's elements like the font and size of the words and the golden box.
 
 ###Pause Menu:
 ![PauseMenu](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu.png)
@@ -35,15 +35,17 @@ To select between the options use the arrows.You can't interact with the items p
 
 ### Maps:
 
-If the player is outdoors and you press Y the world map will be shown:
+If the player is outdoors and you press Y the world map [THIS IS NOT THE DEFINITIVE MAP]:
 ![worldmap](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Map.png)
 
 As you can see, the map shows player position and objective with link's head and a X respectively. This map has no interactions with the player.
+Our map will show links position, but no his objective.
 
-If the player is indoors the Dungeon map will be shown:
+
+If the player is indoors the Dungeon map will be shown [THIS IS NOT THE DEFINITIVE DESIGN]:
 ![indormap](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Map_indoors.png)
 
-This map shows the Link's position and the dungeon layers but, in this case, the player can move throught the layers with the arrows. 
+This map shows the Link's position and the dungeon layers but, in this case, the player can move throught the layers with the arrows. Our dungeon map will be simplified.
 
 
 ## Technical Workflow
@@ -56,4 +58,7 @@ This map shows the Link's position and the dungeon layers but, in this case, the
 ![MapsFlow](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Maps_flow.png)
 
 ## Art
-All the sprites cut down and ready to be used
+
+This is the Atlas [NOT DEFINITIVE]:
+
+![Atlas](https://github.com/HeladodePistacho/Prueba1/blob/master/Atlas.png)
