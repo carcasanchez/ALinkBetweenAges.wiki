@@ -26,15 +26,12 @@
  The temple has a radically different color pallette from the desert, creating intrigue and suspense into the player. In this three-plant dungeon, the player has to use all of the learned strategies and items. The dungeon is full of tramps, enemies and puzzles. At the end of the temple, Link will face a boss before getting the Master Sword. The boss is difficult, and the reward of the sword after defeating it should be pure pleasure for the player. After achieving this, and see Link's power increase, the player should be feel invencible, and ready for his revenge.
 
 
-**Fifth zone (INCOMPLETE):**  
-
-* Flow: Link back from the temple to the village to defeat the final boss.  
-* Access: All the map.  
-* Items:  
-   -All items.  
-* NPC's:  
-   -None  
-* Enemies (inside the castle):  
-   -TODO.  
+**Fifth zone: Return to Kakariko and Castle**  
+After a temporal elipsis, we found an adult and badass Link ready to break his way out in the occupied Kakariko village. 
+The weather is stormy and rainy, and the poor treated and destroyed town creates a dark atmosphere. Seen the players hometown in a decrepit way is intended to increase his revenge thirst. With the Master Sword, the soldiers are no more a threat to Link.
+We are trying to create a twisted version of the innocent start: a dark, mature ending. 
+The forest access is closed to avoid player distractions from his objective. 
+After freeing the town from the soldiers, the player should face the Castle. 
+ 
 
 
