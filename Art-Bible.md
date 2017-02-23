@@ -76,6 +76,9 @@ These creatures wear an armored green mask on their head, making them invulnerab
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
  ![](https://zeldawiki.org/images/6/6e/BomberSoldier.png)  
 
+- Green Spear Soldier
+- Blue Archer
+- Bomb Knight: The Bomb Knights are bomber variations of the Knights. They are wearing a red armor with horned helm, and use Bombs as their weapon. 
 
 
 ##Non-Priority Monsters
