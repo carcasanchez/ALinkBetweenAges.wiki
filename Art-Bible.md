@@ -58,6 +58,7 @@ The Tektites in A Link to the Past are similar to that of the Tektites in The Le
 
 ![](https://zeldawiki.org/images/9/9f/Helmasaur_ALttP.png)  
 
+These creatures wear an armored green mask on their head, making them invulnerable to sword slashes. The rest of their body is a soft brown color and is susceptible to most weapons. 
 
 <u>Eyegore</u>
 
