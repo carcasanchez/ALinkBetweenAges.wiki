@@ -66,5 +66,9 @@ In some places, the player will found vendors that offers him utility objects (s
 Link will jump automatically when he approaches to an edge. 
 
 
+##Chests and drops
+The player will encounter some treasure chests while exploring. Those chests contain useful items, from potions to weapons.
+Also, rupees or resources (such as bombs or bows) could drop from enemies when defeated or bushes when cut.
+
 #TODO
 Special moves?
