@@ -19,7 +19,9 @@
 <u>Tektite</u>
    
 ![](https://zeldawiki.org/images/e/e1/BlueTektiteALttP.png)   
-Tektites appear in the wild areas, jumping all over the place. Blue tektite is less aggresive than the red one.
+
+They are spider-like creatures that jump around randomly
+Tektites come in two varieties in this game, red and blue. The red Tektites jump around more than the blue ones.
 
 <u>Octoroks</u> 
 
