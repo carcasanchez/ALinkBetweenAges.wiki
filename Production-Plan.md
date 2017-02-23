@@ -1,8 +1,8 @@
 # General Calendar
 
-Here are the general milestones set for every delivery date. The set days are still not official.
+Here are the general milestones set for every delivery date. The set days are orientative.
 
-![Milestones](https://fotos.subefotos.com/0a31a07862f48e5bf8b89dff5152f58eo.png)
+![Milestones](https://fotos.subefotos.com/abf1ee9abe6cab31b4640c2d5c499aado.png)
 
 --------------------
 
