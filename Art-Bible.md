@@ -81,40 +81,44 @@ These creatures wear an armored green mask on their head, making them invulnerab
 - Bomb Knight: The Bomb Knights are bomber variations of the Knights. They are wearing a red armor with horned helm, and use Bombs as their weapon. 
 
 
-##Non-Priority Monsters
+###Non-Priority Monsters
 These enemies will be included in the game once the priority enemies are implemented, if there's enough development time. 
 
-###Armos 
+<u>Armos</u>
+
 ![](https://zeldawiki.org/images/1/14/Armos_ALttP.png)  
-Initially inactive, activates (and changes color) when Link passes near. It's attack consist in smashing the ground. Appears in palaces and dungeons, weak to arrows.
 
-###Buzz Blob
+
+<u>Buzz Blob</u>
+
 ![](https://zeldawiki.org/images/6/6e/BuzzBlob_ALttP.png)   
-Slow enemy, hits with an electrical shock if attacked or touched. Need distance combat (arrows, bombs, stone hits). Appears in forest areas.
 
-###Moblin
+<u>Moblin</u>
+
 ![](https://zeldawiki.org/images/9/93/Moblin_ALttP.png)   
-Attack in groups, throwing spears towards Link. 
 
-###Poe
+<u>Poe</u>
+
 ![](https://zeldawiki.org/images/d/d3/Poe_ALttP.png)   
-This spirit appears in large groups and persecutes the player, ignoring any obstacle in the scenary. Tipically found in wild areas.
 
-###Sand Crab   
+<u>Sand Crab</u>
+  
 ![](https://zeldawiki.org/images/0/07/Crab_ALttP.png)  
-They appear in sand terrains. Slow when moves vertical, very fast in sideaways motion. Strong in attack, only one sword hit needed to defeat them.
 
-###Lynel
+<u>Lynel</u>
+
 ![](https://zeldawiki.org/images/2/24/LynelALttP.png)   
-A hard-to-beat, uncommon enemy, that appear in the wilds. Only vulnerable to sword attacks. They hit with their own sword and throws fireballs.
 
-###Taros
+
+<u>Taros</u>
+
 ![](https://zeldawiki.org/images/0/0b/BlueTarosu.png)   
-Their move smarter and faster than the rest of the monsters, flanking Link and attacking in groups. The red variation causes more damage than the blue.
 
-###Hinox
+
+<u>Hinox</u>
+
 ![](https://zeldawiki.org/images/1/1f/Hinox_ALttP.png)   
-Slow and powerful, this monsters hangs in desert areas an throws bombs to Link. Weak to Link's own bombs, it causes a lot of damage in direct contact.
+
 
 
 ###  Final Boss
