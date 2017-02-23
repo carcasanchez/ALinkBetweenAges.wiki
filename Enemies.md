@@ -46,7 +46,7 @@ Undefeatable enemy, moves alongside a specific path. Usually found in caves and 
 
 ###Babusu
 ![](https://zeldawiki.org/images/f/fb/Babusu_ALttP.png)  
-Babusu slippers quickly between wall holes in dungeons. The hit hard, but any attack is enough to defeat them.
+Babusu slippers quickly between wall holes in dungeons. They hit hard, but any attack is enough to defeat them.
 
 
 ###Beamos
