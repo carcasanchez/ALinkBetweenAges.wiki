@@ -6,7 +6,7 @@ These will hang around all the map, in the wild areas, and will usually attack t
 
 ###Armos 
 ![](https://zeldawiki.org/images/1/14/Armos_ALttP.png)  
-Initially inactive, activates (and changes color) when Link passes near. It's attack consist in smashing the ground. Appears in palaces and dungeons, weak to arrows from the bow.
+Initially inactive, activates (and changes color) when Link passes near. It's attack consist in smashing the ground. Appears in palaces and dungeons, weak to arrows.
 
 ###Buzz Blob
 ![](https://zeldawiki.org/images/6/6e/BuzzBlob_ALttP.png)   
