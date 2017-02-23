@@ -21,27 +21,12 @@
  Due to a rocky obstacle in his way, Link is forced to search alternative paths. Exploring, he founds an old witch living in his lonely house. The witch talks about the Master Sword and the power he gives. Here's where the player found a clear objective to his journey: take the Master Sword and avenge his Ganon. Offers to sell bombs to Link, needed to break the obstacle and continue to the next area. The player is encouraged to explore the wildlands and get some rupees to continue. Also, the witch give the player a boomerang, necessary to open some paths in this area. 
 
 **Third zone: desert**  
-
  The third zone is a wild open desert with some powerful enemies. The exploration here is very less guided and more dangerous, as the payer has faced the concept in the previous area.   
   In the deepest zone of the desert, the player will encounter the Master Sword temple, wich is closed. Investigating the outside, he will found a bow that will allow him to get into the temple. Also, this bow opens optional desert paths that the player has faced before, increasing the replayability of the zone.   
 
-**Fourth zone (INCOMPLETE!):**  
+**Fourth zone: Master Sword Temple**  
+ The temple has a radically different color pallette from the desert, creating intrigue and suspense into the player. In this three-plant dungeon, the player has to use all of the learned strategies and items. The dungeon is full of tramps, enemies and puzzles. At the end of the temple, Link will face a boss before getting the Master Sword. The boss is difficult, and the reward of the sword after defeating it should be pure pleasure for the player. After achieving this, and see Link's power increase, the player should be feel invencible, and ready for his revenge.
 
-* Flow: Enter the dungeon and defeat the boss. When Link get the Master Sword will evolve to last age phase, increasing his stats.  
-* Access: Dungeon and Third zone places.  
-* Items (inside the dungeon):  
-   -Master Sword.  
-   -Bombs.  
-   -Life potion.  
-   -Stamine Potion.  
-   -Rupees.  
-   -Bow.  
-   -Arrow.  
-* NPC's:  
-   -None  
-* Enemies (inside the dungeon):  
-   -TODO.  
-   -Boss.  
 
 **Fifth zone (INCOMPLETE):**  
 
