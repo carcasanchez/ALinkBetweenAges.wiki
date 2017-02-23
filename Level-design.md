@@ -5,38 +5,21 @@
 
 
 # Game Flow (concept)  
- Player only can access to certain zones depending the act and his progression on the game.  
+ Level design and story will be different in The Linked Project. Player only can access to certain zones depending the act and his progression on the game. The levels follow a classic pattern, the Hero's Journey, with an increasing emotional curve. Also, due to the mechanical changes, the map will be a little more open than the originals.
+  The map will follow a left-right flow, trying to transmit to the player the journey sensation, changin his color palette from brighter to darker.
 
- **First zone:**    
+ **First zone: Kakariko Village and his forest**    
 
-* Flow: Begin at Link's house at Kakkariko, go to the forest with Zelda and begins tutorial with a wooden sword.Shows how to use Quit Attack and use of Stamine. When tutorial is ended back to Kakkariko and Link is kicked out from his town. His uncle give him a real sword and go to the green zone. Begins act two.  
-* Access: Forest, Kakkariko.
-* Items:  
-   -Sword.  
-   -Rupees.  
-* NPC's:  
-   -Zelda.  
-   -Link's uncle.  
-   -Villagers (TODO number).  
-   -Passive Soldiers (TODO number).  
-* Enemies:  
-   -TODO.  
+ The game starts with our uncle telling us the story of the legendary Master Sword. After that, we take control of Link's actions. 
+ The Kakariko village is tranquil and pacific, reflect of the innocent state of Link as a kid. The player has the chance to get to the controls, talk with NPC without pressure, and know about the game world. We present princess Zelda, Link's childhood friend. We follow Zelda to the Kakariko forest, a semi-dungeon where the player learn the basics about the combat, with a woody sword and easy enemies. Ended the tutorial, the returning to the village is more tensed: the fog will start to rise, and the music and ambiental sounds will fade. In a dramatic twist, the village is being occupied by evil Ganon and their soldiers, taking the castle and kidnapping Zelda. Link's uncle will fall in battle, giving Link a real sword and his iconic hat. Ganon soldiers are too hard for Link, and he will be forced to run away from town. We pushed the player here outside his comfort zone, making the journey begin.
 
-**Second zone:**  
+**Second zone: wildlands and mountains**  
 
-* Flow: Link can explore the map but He can't access to the town because there is a soldier. Neighter can access to the desert zone because there is a big stone, wich must be destroyed with a bomb. Link must find the Witch's House and meet her. Witch will give him a amulet and bomb, will teach the player how to use it too. Link will be able to trade with the  Witch through ruphies for Bombs, Potions and Boomerang.  
-* Access: Green zone, Witch's House.  
-* Items:  
-   -Amulet.  
-   -Bombs.  
-   -Life potion.  
-   -Stamine Potion.  
-   -Rupees.  
-   -Boomerang.  
-* NPC's:  
-   -Witch.  
-* Enemies:  
-   -TODO.  
+ Some years had passed, and we found a more matured Link wandering in the wildlands. The scenary is more hostile here, and Link is pressured by Ganon soldiers, making the player feel uneasy and as a fugitive. The wildlands are farly linear, with a tendency to the east. However, as the player progresses, he will found alternative paths and heights to explore.
+ Link's growth will be reflected in gameplay: his stamina decreases slower, and his movement is faster. 
+ The scenary is a wild and fertile forest, full of easy monsters. The general tone is a pleasant green that will evolve to rocky connotations as the player progressesas, the last part of the wildlands is more mountainous. The purpose of the zone is to introduce player to the exploration and more serious combat.
+ Due to a rocky obstacle in his way, Link is forced to search alternative paths. Exploring, he founds an old witch living in his lonely house. The witch talks about the Master Sword and the power he gives. Here's where the player found a clear objective to his journey: take the Master Sword and avenge his Ganon. Offers to sell bombs to Link, needed to break the obstacle and continue to the next area. The player is encouraged to explore the wildlands and get some rupees to continue.
+ 
 
 **Third zone:**  
 
