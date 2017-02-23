@@ -20,8 +20,8 @@
    
 ![](https://zeldawiki.org/images/e/e1/BlueTektiteALttP.png)   
 
-They are spider-like creatures that jump around randomly
-Tektites come in two varieties in this game, red and blue. The red Tektites jump around more than the blue ones.
+They are spider-like creatures that jump around randomly.<br>
+The Tektites in A Link to the Past are similar to that of the Tektites in The Legend of Zelda. They come in both blue and red variations, although in A Link to the Past, the red variation is much faster and harder to defeat. They are found in the upper mountain region.
 
 <u>Octoroks</u> 
 
