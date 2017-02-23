@@ -26,57 +26,55 @@ The Tektites in A Link to the Past are similar to that of the Tektites in The Le
 <u>Octoroks</u> 
 
 ![](https://zeldawiki.org/images/e/ed/Octorok_ALttP.png)   
-Slow enemies. Distance attack with stone shot.
+
 
 <u>Stalfos</u>
 
 ![](https://zeldawiki.org/images/2/20/StalfosBlue_ALttP.png)   
-This enemys, usually found in caves and deserts, only attack with direct charges. The blue variant dodge sword attacks, the yellow variant throws its head towards Link, and the red variant dodges and throw bones. Instant kill with bombs.
+
 
 <u>Bubble</u>
 
 ![](https://zeldawiki.org/images/0/05/AntiFairy_ALttP.png)   
-Undefeatable enemy, moves alongside a specific path. Usually found in caves and temples.
+
 
 <u>Babusu</u>
 
 ![](https://zeldawiki.org/images/f/fb/Babusu_ALttP.png)  
-Babusu slippers quickly between wall holes in dungeons. They hit hard, but any attack is enough to defeat them.
+
 
 
 <u>Beamos</u>
 
 ![](https://zeldawiki.org/images/5/5d/Beamos_ALttP.png)   
-Undefeatable and static enemy, it shots a light beam towards Link. Also, seen in dungeons and ruins.
+
 
 <u>Wizzrove</u>
    
 ![](https://zeldawiki.org/images/8/8a/PurpleWizzrobeALttP.png)   
-Wizzroves teleports and cast spells toward Link. They can be hit during the teletransportation.
+
 
 <u>Helmasaur</u>
 
 ![](https://zeldawiki.org/images/9/9f/Helmasaur_ALttP.png)  
-The helm make impossible to hit this beast directly. However, you can dodge one of its charge attacks and damage it from the back.
 
 
 <u>Eyegore</u>
 
 ![](https://zeldawiki.org/images/1/17/RedRocklopswalk.png)   
-Incredibly durable and strong enemy, but slow. Weak to arrow shot in the eye.
 
 
 <u>Crow</u>
 
 ![](https://zeldawiki.org/images/1/1c/Crow_ALttP.png)   
-Fast and hard-to-hit enemy, but only attack needed to defeat. Found in forest areas.
+
 
 
 <u> Soldiers
 
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
  ![](https://zeldawiki.org/images/6/6e/BomberSoldier.png)  
-The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle) and in concrete story moments. They move faster than normal enemies, flaking link, and using various type of weapons. They also have more life than the average, needing various hits to kill them. The green soldiers are stronger than the blue ones, and red are over both. They can appear using a sword, a bow, bombs, or even a giant shield.
+
 
 
 ##Non-Priority Monsters
