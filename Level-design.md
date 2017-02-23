@@ -18,22 +18,12 @@
  Some years had passed, and we found a more matured Link wandering in the wildlands. The scenary is more hostile here, and Link is pressured by Ganon soldiers, making the player feel uneasy and as a fugitive. The wildlands are farly linear, with a tendency to the east. However, as the player progresses, he will found alternative paths and heights to explore.
  Link's growth will be reflected in gameplay: his stamina decreases slower, and his movement is faster.   
  The scenary is a wild and fertile forest, full of easy monsters. The general tone is a pleasant green that will evolve to rocky connotations as the player progressesas, the last part of the wildlands is more mountainous. The purpose of the zone is to introduce player to the exploration and more serious combat.  
- Due to a rocky obstacle in his way, Link is forced to search alternative paths. Exploring, he founds an old witch living in his lonely house. The witch talks about the Master Sword and the power he gives. Here's where the player found a clear objective to his journey: take the Master Sword and avenge his Ganon. Offers to sell bombs to Link, needed to break the obstacle and continue to the next area. The player is encouraged to explore the wildlands and get some rupees to continue.
- 
+ Due to a rocky obstacle in his way, Link is forced to search alternative paths. Exploring, he founds an old witch living in his lonely house. The witch talks about the Master Sword and the power he gives. Here's where the player found a clear objective to his journey: take the Master Sword and avenge his Ganon. Offers to sell bombs to Link, needed to break the obstacle and continue to the next area. The player is encouraged to explore the wildlands and get some rupees to continue. Also, the witch give the player a boomerang, necessary to open some paths in this area. 
 
-**Third zone:**  
+**Third zone: desert**  
 
-* Flow: Link should pass the dunes and the Temple to rise the dungeon. Before enter the dungeon there will be a cinematic in the Temple where Link is exhausted and when he is almost dead the amulet will shine and give him force to keep going, giving him a new look, increasing his stats (second age phase).
-* Access: Green zone, Witch's House, Transition to desert, Dunes, Temple, Caves.  
-* Items:  
-   -Bombs.  
-   -Life potion.  
-   -Stamine Potion.  
-   -Rupees.  
-* NPC's:  
-   -Witch.  
-* Enemies:  
-   -TODO.  
+ The third zone is a wild open desert with some powerful enemies. The exploration here is very less guided and more dangerous, as the payer has faced the concept in the previous area.   
+  In the deepest zone of the desert, the player will encounter the Master Sword temple, wich is closed. Investigating the outside, he will found a bow that will allow him to get into the temple. Also, this bow opens optional desert paths that the player has faced before, increasing the replayability of the zone.   
 
 **Fourth zone (INCOMPLETE!):**  
 
