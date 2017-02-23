@@ -12,14 +12,6 @@ Tektites appear in the wild areas, jumping all over the place. Blue tektite is l
 ![](https://zeldawiki.org/images/e/ed/Octorok_ALttP.png)   
 Slow enemies. Distance attack with stone shot.
 
-###Taros
-![](https://zeldawiki.org/images/0/0b/BlueTarosu.png)   
-Their move smarter and faster than the rest of the monsters, flanking Link and attacking in groups. The red variation causes more damage than the blue.
-
-###Hinox
-![](https://zeldawiki.org/images/1/1f/Hinox_ALttP.png)   
-Slow and powerful, this monsters hangs in desert areas an throws bombs to Link. Weak to Link's own bombs, it causes a lot of damage in direct contact.
-
 ###Stalfos
 ![](https://zeldawiki.org/images/2/20/StalfosBlue_ALttP.png)   
 This enemys, usually found in caves and deserts, only attack with direct charges. The blue variant dodge sword attacks, the yellow variant throws its head towards Link, and the red variant dodges and throw bones. Instant kill with bombs.
@@ -89,3 +81,10 @@ They appear in sand terrains. Slow when moves vertical, very fast in sideaways m
 ![](https://zeldawiki.org/images/2/24/LynelALttP.png)   
 A hard-to-beat, uncommon enemy, that appear in the wilds. Only vulnerable to sword attacks. They hit with their own sword and throws fireballs.
 
+###Taros
+![](https://zeldawiki.org/images/0/0b/BlueTarosu.png)   
+Their move smarter and faster than the rest of the monsters, flanking Link and attacking in groups. The red variation causes more damage than the blue.
+
+###Hinox
+![](https://zeldawiki.org/images/1/1f/Hinox_ALttP.png)   
+Slow and powerful, this monsters hangs in desert areas an throws bombs to Link. Weak to Link's own bombs, it causes a lot of damage in direct contact.
