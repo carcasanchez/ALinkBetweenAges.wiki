@@ -1,9 +1,9 @@
 #Weapons  
 Weapons are the base of combat system. We can find:  
 ###Wooden sword  
-Link will carry It during tutorial on the Forest. Does 0.5 damage point. Supports the narrative while He is a child.
+Link will carry It during tutorial on the Forest. Does 1 damage point. Supports the narrative while He is a child.
 ###Steel sword  
-Before Link leaves the town his uncle will give him this sword to deffend himself. Does 1 damage point.
+Before Link leaves the town his uncle will give him this sword to deffend himself. Does 2 damage points.
 ###Bow  
 Will be picked outside the Temple. Allows to make a new way of combat and add variations to the puzzles and game flow. Does 1 point damage. 
 ###Master sword  
