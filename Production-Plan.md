@@ -2,7 +2,7 @@
 
 Here are the general milestones set for every delivery date. The set days are still not official.
 
-![Milestones](http://s2.subirimagenes.com/privadas/previo/thump_2396510milestones.png)
+![Milestones](https://fotos.subefotos.com/0a31a07862f48e5bf8b89dff5152f58eo.png)
 
 --------------------
 
