@@ -59,13 +59,3 @@
 - photographs
 - illustrations
 (EXAMPLES)
-
-
-***
-***
-
-
-
-***
-
-***
