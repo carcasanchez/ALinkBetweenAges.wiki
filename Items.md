@@ -1,5 +1,5 @@
 #Weapons  
-Weapons are the base of combat mechanics, we can find:  
+Weapons are the base of combat system, we can find:  
 ###Wooden sword  
 Link will carry It during tutorial on the Forest. Does 0.5 damage points. Supports the narrative while He is a child.
 ###Steel sword  
