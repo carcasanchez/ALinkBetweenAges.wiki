@@ -15,7 +15,7 @@
 - costume/drapery
 - items
 
-. The final Boss
+. Final Boss
 - expressions
 - costume/drapery
 - items
