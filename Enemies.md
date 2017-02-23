@@ -47,10 +47,6 @@ Incredibly durable and strong enemy, but slow. Weak to arrow shot in the eye.
 ![](https://zeldawiki.org/images/1/1c/Crow_ALttP.png)   
 Fast and hard-to-hit enemy, but only attack needed to defeat. Found in forest areas.
 
-###Buzz Blob
-![](https://zeldawiki.org/images/6/6e/BuzzBlob_ALttP.png)   
-Slow enemy, hits with an electrical shock if attacked or touched. Need distance combat (arrows, bombs, stone hits). Appears in forest areas.
-
 ##Soldiers
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
  ![](https://zeldawiki.org/images/6/6e/BomberSoldier.png)  
@@ -59,6 +55,10 @@ The evil forces, minor appearance than the monsters, but very hard enemies. They
 
 ##Non-Priority Monsters
 These enemies will be included in the game once the priority enemies are implemented, if there's enough development time. 
+
+###Buzz Blob
+![](https://zeldawiki.org/images/6/6e/BuzzBlob_ALttP.png)   
+Slow enemy, hits with an electrical shock if attacked or touched. Need distance combat (arrows, bombs, stone hits). Appears in forest areas.
 
 ###Armos 
 ![](https://zeldawiki.org/images/1/14/Armos_ALttP.png)  
