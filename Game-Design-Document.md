@@ -54,5 +54,17 @@ As in any Zelda, when pressed A in front of a NPC, you will start dialog with it
 ##Exploration
 The world of Zelda games is vast and complex. There will be a lot of alternative paths, hidden rooms, and puzzles over the map. One of the major pleasures while playing Zelda is discover and resolve all the mysteries the game puts in front of you, and The Linked Project will not be less.
 
+
+##Swimming
+Link can't swim! If he falls to the water, he will lose life and re-apppear in his last position in land.
+
+
+##Vendors
+In some places, the player will found vendors that offers him utility objects (such as potions). Player needs rupees to buy this items.
+
+##Jumping
+Link will jump automatically when he approaches to an edge. 
+
+
 #TODO
-Vendors? Water? Jump? Special moves?
+Special moves?
