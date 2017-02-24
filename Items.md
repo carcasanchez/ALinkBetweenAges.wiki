@@ -25,16 +25,18 @@ Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to 
 Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
 
 #Pickable items  
-
+These items will have its effect when the player touches them. They drop from defeated enemies, cut bushes, broken pots...
 ###Rupee  
-The currency of the game. Allows to trade objects with vendors. Will drop for enemies, bushes, chests and rocks. There are 3 types of rupees:  
+The currency of the game. Allows to trade objects with vendors. There are 3 types of rupees:  
 Green rupee. Standard currency. 
 Blue rupee. 5 green rupees value.  
 Red rupee. 20 green rupees value.  
+###Heart
+Hearts will recover 1 life point when collected. 
 ###Arrow  
-Used to shot with the bow. You can find them on objects drops, chests or buy 5 units for 10 rupees to the witch.
+Used to shot with the bow. You can buy 5 units for 10 rupees to the witch.
 ###Bomb drop
-This will increase your bomb cuantity. You can find them in enemy drops, or buy 5 units for 40 rupees to the witch.
+This will increase your bomb cuantity. You can buy 5 units for 40 rupees to the witch.
 
 
 
