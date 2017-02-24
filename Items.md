@@ -62,5 +62,5 @@ Link's maximum vitality is increased by 1.
 These items can't be picked nor equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
 
 #Art
-Item spitesheet:
+Item spitesheet:   
 ![](https://fotos.subefotos.com/2347d2fd41ccf80106214a660aea742eo.png)
