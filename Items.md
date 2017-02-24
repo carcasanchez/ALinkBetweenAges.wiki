@@ -55,4 +55,4 @@ Link's maximum stamine is increased in 10.
 Link's maximum vitality is increased by 1.
 
 #Movable items
-These items can't be picked or equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
+These items can't be picked nor equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
