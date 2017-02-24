@@ -27,7 +27,9 @@ Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to 
 Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
 
 
-##Special Items
+
+
+#Special Items
 This objects will give Link new combat movements or a boost in his stats.
 
 ###The Imparable Book
