@@ -3,6 +3,42 @@
 
 # Art Content
 
+## General Settings
+
+The art style used in this project will follow the same style as the original game, pixel art. In order to mantain the same art esthetic, every new sprite sheet created from scratch will follow that style. Since the game is going to have three different stages, a different colour palette will be used in every single one of them, this will also be applied to the character designs.
+
+Like the original game, our project will be set in an isometric viewpoint that will not change it's angle at any time through the game. The level of detail will be the same on all the parts of the map, since it is pixel art in an isometric viewpoint there is not a real problem with the environmet visualitzation because the objects are not covered by other objects and do not interfere with the map depth.
+
+![](http://vignette4.wikia.nocookie.net/zelda/images/7/74/Santuario_ALttP.png/revision/latest?cb=20130620141711&path-prefix=es)
+
+
+***
+
+
+## Characters
+
+### Link
+
+![](http://s2.subirimagenes.com/imagen/previo/thump_9697582linkages.png)
+
+**- YOUNG:**
+
+At the time the story begins, Link is shown as a little innocent kid. In order to keep that idea along with the world around him the colour palette has being changed to a bright colorful scheme. He does not have his signature hat with him until the end, making him look more vulnerable and unprottected.
+
+![](http://s2.subirimagenes.com/imagen/previo/thump_96975931.png)
+
+**- ADOLESCENT:**
+
+Link is now on his way to find the Master Sword and defeat the enemies in front of him. He has grown up and the color palette changes to a slightly less saturated scheme, moreover he has his hat now, which makes him look more covered and protected than before.
+
+**- ADULT:**
+
+When the end of the story draws near, Link has grown up and the general mood of the game goes significantly darker, along with his appearence. He now is taller, has the Master Sword and his clothes are darker and less saturated.
+
+
+
+.................................................................................................................
+
 ## Characters Art
 
 ###  Main character
