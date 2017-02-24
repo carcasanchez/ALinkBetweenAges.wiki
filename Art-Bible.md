@@ -86,7 +86,12 @@ The hardest monsters to defeat are gathered here, they require a specific plan t
 ![](http://subirimagen.me/uploads/20170224132216.png)
 
 
+***
 
+
+## Maps
+
+The gameplay will be 
 
 .................................................................................................................
 
