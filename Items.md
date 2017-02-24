@@ -53,3 +53,6 @@ Holding the attack button, Link will make a circle atack that hits enemies aroun
 Link's maximum stamine is increased in 10.
 ###Heart Container
 Link's maximum vitality is increased by 1.
+
+#Movable items
+These items can't be picked or equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
