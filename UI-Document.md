@@ -21,7 +21,7 @@ We are keeping the original menu flow which is this
 In the image it can be seen a dialog box which we won't change it's elements like the font and size of the words and the golden box.
 
 ###Pause Menu:
-![PauseMenu](https://github.com/HeladodePistacho/SuperAwesomeScroller/blob/master/Pause_menu.png)
+![PauseMenu](http://subirimagen.me/uploads/20170224175617.png)
 
 This menu stops the game and gives the player some information about his items, the game controls and options to select.
 To select between the options use the arrows.You can't interact with the items panel.
