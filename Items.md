@@ -14,7 +14,7 @@ Player can use these items when he decides. The HUD will show the current equipp
 Will be picked outside the Temple. Allows to make a new way of combat and add variations to the puzzles and game flow. Does 1 point damage. You have limited arrows.
 
 ###Boomerang  
-Once thrown, will describe a linear trajectori and return to Link if reaches certain distance (ten metres, aprox) or hits an enemy or obstacle. If the bow reaches a enemy, it will freeze for 2 seconds. Does 0 damage points.  
+Once thrown, will describe a linear trajectory and return to Link if reaches certain distance (ten metres, aprox) or hits an enemy or obstacle. If the bow reaches a enemy, it will freeze for 2 seconds. Does 0 damage points.  
 
 ###Bomb  
 A bomb that explodes and does 3 damage in area. Allows to break stones and open hidden paths. You can buy 5 units for 15 rupees or find it on chests and drops from enemies. You have limited bombs.
