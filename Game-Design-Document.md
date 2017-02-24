@@ -23,6 +23,7 @@
 -Right Trigger: Use equipped item.   
 -Left Trigger: Change item.  
 -A: Interact (pick objects, talk)  
+-Y: Open map
 -Start: Open pause menu.  
 
 
