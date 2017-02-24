@@ -10,17 +10,19 @@
 
  **First zone: Kakariko Village and his forest**    
  The game starts with our uncle telling us the story of the legendary Master Sword. After that, we take control of Link's actions.   
-![](https://drive.google.com/open?id=0B0GRsYfEYJUvb3VMRm1vSDBFbW8)
+![](https://fotos.subefotos.com/97d260f909ca84efdf029d9fbf28c19ao.png)   
  The Kakariko village is tranquil and pacific, reflect of the innocent state of Link as a kid. The player has the chance to get to the controls, talk with NPC without pressure, and know about the game world. We present princess Zelda, Link's childhood friend. We follow Zelda to the Kakariko forest, a semi-dungeon where the player learn the basics about the combat, with a woody sword and easy enemies. Ended the tutorial, the returning to the village is more tensed: the fog will start to rise, and the music and ambiental sounds will fade. In a dramatic twist, the village is being occupied by evil Ganon and their soldiers, taking the castle and kidnapping Zelda. Link's uncle will fall in battle, giving Link a real sword and his iconic hat. Ganon soldiers are too hard for Link, and he will be forced to run away from town. We pushed the player here outside his comfort zone, making the journey begin.
 
 **Second zone: wildlands and mountains**  
  Some years had passed, and we found a more matured Link wandering in the wildlands. The scenary is more hostile here, and Link is pressured by Ganon soldiers, making the player feel uneasy and as a fugitive. The wildlands are farly linear, with a tendency to the east. However, as the player progresses, he will found alternative paths and heights to explore.
+![](https://fotos.subefotos.com/d2b4f03319a71a22a0dfebbc7584756do.png)   
  Link's growth will be reflected in gameplay: his stamina decreases slower, and his movement is faster.   
  The scenary is a wild and fertile forest, full of easy monsters. The general tone is a pleasant green that will evolve to rocky connotations as the player progressesas, the last part of the wildlands is more mountainous. The purpose of the zone is to introduce player to the exploration and more serious combat.  
  Due to a rocky obstacle in his way, Link is forced to search alternative paths. Exploring, he founds an old witch living in his lonely house. The witch talks about the Master Sword and the power he gives. Here's where the player found a clear objective to his journey: take the Master Sword and avenge his Ganon. Offers to sell bombs to Link, needed to break the obstacle and continue to the next area. The player is encouraged to explore the wildlands and get some rupees to continue. Also, the witch give the player a boomerang, necessary to open some paths in this area. 
 
 **Third zone: desert**  
  The third zone is a wild open desert with some powerful enemies. The exploration here is very less guided and more dangerous, as the payer has faced the concept in the previous area.   
+![](https://fotos.subefotos.com/403020b1711499abd3fd5429d20f52f6o.png)     
   In the deepest zone of the desert, the player will encounter the Master Sword temple, wich is closed. Investigating the outside, he will found a bow that will allow him to get into the temple. Also, this bow opens optional desert paths that the player has faced before, increasing the replayability of the zone.   
 
 **Fourth zone: Master Sword Temple**  
@@ -30,6 +32,7 @@
 **Fifth zone: Return to Kakariko**  
 After a temporal elipsis, we found an adult and badass Link ready to break his way out in the occupied Kakariko village. 
 The weather is stormy and rainy, and the poor treated and destroyed town creates a dark atmosphere. Seen the players hometown in a decrepit way is intended to increase his thirst for revenge. With the Master Sword, the soldiers are no more a threat to Link.
+![](https://fotos.subefotos.com/7c10ac96d06fce655e0c2ec1ade89cd7o.png)   
 We are trying to create a twisted version of the innocent start: a dark, mature ending. 
 The forest access is closed to avoid player distractions from his objective. 
 After freeing the town from the soldiers, the player should face the Castle. 
