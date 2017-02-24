@@ -3,7 +3,7 @@ Sowrds are the base of combat system. They will be equipped automatically when L
 ###Wooden sword  
 Link will carry It during tutorial on the Forest. Does 1 damage point. Supports the narrative while He is a child.
 ###Steel sword  
-Before Link leaves the town his uncle will give him this sword to deffend himself. Does 2 damage points.
+Before Link leaves the town, his uncle will gave him this sword to defend himself. Does 2 damage points.
 ###Master sword  
 It's the legendary sword that moves the storyline. Link will pick it when he defeats the Temple boss. Does 3 damage points.  
 
