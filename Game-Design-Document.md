@@ -31,7 +31,7 @@
 Our goal is to achieve a more fluid, roguelike combat, using the classic elements of Zelda games.
 
 ##Movement
-Link will move as traditional with left stick, but you can change the direction he is looking with the right one. The movement is a little bit faster than the original game.
+Link will move as traditional with left stick, but you can change the direction he is looking with the right one. The movement is a little bit faster than the original game. Link cand move in 8 directions, but only look in 4.
 
 ##Attack
 The sword attack is the same of the original game (a right-left swing), with the difference that you can still move while attacking. Also, the orientation Link is looking at determines the direction of the attack.
