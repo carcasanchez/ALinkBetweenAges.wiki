@@ -1,19 +1,31 @@
-#Weapons  
-Weapons are the base of combat system. We can find:  
+#Swords 
+Sowrds are the base of combat system. They will be equipped automatically when Link gets them.We can find:  
 ###Wooden sword  
 Link will carry It during tutorial on the Forest. Does 1 damage point. Supports the narrative while He is a child.
 ###Steel sword  
 Before Link leaves the town his uncle will give him this sword to deffend himself. Does 2 damage points.
-###Bow  
-Will be picked outside the Temple. Allows to make a new way of combat and add variations to the puzzles and game flow. Does 1 point damage. 
 ###Master sword  
 It's the legendary sword that moves the storyline. Link will pick it when he defeats the Temple boss. Does 3 damage points.  
+
+#Equippable items
+Player can use these items when he decides. The HUD will show the current equipped item. Pressing the Left trigger will equip the next item in the list. Press the Right trigger to use the equipped item.
+
+###Bow  
+Will be picked outside the Temple. Allows to make a new way of combat and add variations to the puzzles and game flow. Does 1 point damage. You have limited arrows.
+
 ###Boomerang  
 Once thrown, will describe a linear trajectori and return to Link if reaches certain distance (ten metres, aprox) or hits an enemy or obstacle. If the bow reaches a enemy, it will freeze for 2 seconds. Does 0 damage points.  
 
-#Pickable items  
 ###Bomb  
-A bomb that explodes and does area damage. Allows to break stones and advance on the game. You can buy 5 units for 15 rupees or find it on chests and drops from enemies.
+A bomb that explodes and does 3 damage in area. Allows to break stones and open hidden paths. You can buy 5 units for 15 rupees or find it on chests and drops from enemies. You have limited bombs.
+
+###Life Potion  
+Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to the witch.  
+###Stamina Potion  
+Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
+
+#Pickable items  
+
 ###Rupee  
 The currency of the game. Allows to trade objects with vendors. Will drop for enemies, bushes, chests and rocks. There are 3 types of rupees:  
 Green rupee. Standard currency. 
@@ -21,11 +33,8 @@ Blue rupee. 5 green rupees value.
 Red rupee. 20 green rupees value.  
 ###Arrow  
 Used to shot with the bow. You can find them on objects drops, chests or buy 5 units for 10 rupees to the witch.
-###Life Potion  
-Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to the witch.  
-###Stamina Potion  
-Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
-
+###Bomb drop
+This will increase your bomb cuantity. You can find them in enemy drops, or buy 5 units for 40 rupees to the witch.
 
 
 
