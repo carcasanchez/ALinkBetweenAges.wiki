@@ -3,23 +3,18 @@ To make an ending with a twist, the final boss will be Zelda. When arriving at t
 
 #Fighting Zelda
 ###First phase
-- Basic weapon attack (sword)
-- Special attack every x normal attacks (double sword, when charging, Link will be able to hit her) (???)
-- Shield (magic shield)
-- She will be able to move around the room
-- When HP go below half, she regenerates to 3/4 her original HP and moves on to the next phase
+- Basic distance attack (bow)
+- Static but aggressive Zelda, shoots bow from the distance at Link, not allowing him to come closer to her
 
 ###Second phase
-- No shield, distance attacks
-- Bow attacks
-- Special attack every x normal attacks (when charging, Link will be able to hit her)
-- She will be able to jump around when not in the special attack phase, to avoid direct hits
-- When HP go below 1/3, she regenerates to 1/2 her original HP and moves on to the next phase
+- Basic sword attacks, melee combat
+- Special attack: double swords
+- Very aggressive, active Zelda that moves around the room engaging in direct combat
 
 ###Third phase
 - Magic attacks (lightning rods, etc)
-- Can't move around room or defend herself
-- When defeate finally, she dies and game ends there
+- Extremely "angry" Zelda
+- Engages in melee combat with magic attacks
 
 #Concept art
 
