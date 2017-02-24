@@ -6,7 +6,8 @@
 
 # Game Flow
  Level design and story will be different in The Linked Project. Player only can access to certain zones depending the act and his progression on the game. The levels follow a classic pattern, the Hero's Journey, with an increasing emotional curve. Also, due to the mechanical changes, the map will be a little more open than the originals.  
-  The map will follow a left-right flow, trying to transmit to the player the journey sensation, changin his color palette from brighter to darker.
+  The map will follow a left-right flow, trying to transmit to the player the journey sensation, changing his color palette from brighter to darker.   
+![](https://fotos.subefotos.com/2a141cc0f8df62f253e8f3ae6d7e5e67o.png)
 
  **First zone: Kakariko Village and his forest**    
  The game starts with our uncle telling us the story of the legendary Master Sword. After that, we take control of Link's actions.   
