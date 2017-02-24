@@ -20,8 +20,8 @@
 -Right Stick: orient link (4 directions). If in neutral position, Link will orient automatically with left stick.  
 -Right Bumper: Attack in the current orientation if rapid touch, spin attack if hold an release.  
 -Left Bumper: Dodge in the current orientation. If neutral, dodge backwards.  
--Left Trigger: Use equipped item.   
--Right Trigger: Change item.  
+-Right Trigger: Use equipped item.   
+-Left Trigger: Change item.  
 -A: Interact (pick objects, talk)  
 -Start: Open pause menu.  
 
