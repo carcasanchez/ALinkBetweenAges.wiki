@@ -4,7 +4,7 @@
 
 
 # Narrative Structure
- Link lives in his mothertown with his family. Some day, when he was playing in the woods, the evil Ganon takes the castle, kidnaps princess Zelda, captures his uncle and submit the town. Link is forced to leave the village.
+ Link lives in his hometown with his family. Some day, when he was playing in the woods, the evil Ganon takes the castle, kidnaps princess Zelda, captures his uncle and submit the town. Link is forced to leave the village.
 
   The game is divided in three acts: the prologue, where happens all of the previously described; the second act, where Link meet a witch and helps him to travel all the way to the east searching for the legendary Master Sword; and the epilogue, where Link returns to his village, defeats all Ganon soldiers and fights against the boss.
 
