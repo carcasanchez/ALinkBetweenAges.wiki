@@ -16,10 +16,11 @@ Even though the documents exist to keep an order in the group, there are still s
 
 * If a member of the team is not able to handle a task in time, a different member (or members) of the team will be assigned to help finish the task as soon as possible.
 
-* If a member of the team drops the project, someone will take the official role in the team and will have to cover up for it.
+* If a member of the team drops the project, someone will take the official role in the team and will have to cover up for it. 
 
 * If a feature in the game does not work and the problem persists without finding a correct solution for too long, there will be a meeting to discuss if the feature has to be changed or completly erased in order to advance with the rest of the work.
 
+* If the amount of work exceeds our capacity in any of the given scenaries, a discussed amount of game content will be cutted to adapt to our time resources.
 ---------------
 
 The assigned documents of Meetings Record and Postmortems of each sprint, along with the Log of Average Estimation Deviation will be delivered later on.
