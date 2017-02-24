@@ -25,3 +25,16 @@ Used to shot with the bow. You can find them on objects drops, chests or buy 5 u
 Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to the witch.  
 ###Stamina Potion  
 Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
+
+##The Imparable Book
+This sword manual will show Link the Charge movement.
+When Link dodges towards, if he hits any enemy, it will be pushed backwards. This doesn't work with heavy enemies.
+
+##The Circular Book
+This sword manual will show Link the Spin movement.
+Holding the attack button, Link will make a circle atack that hits enemies around him. This move costs a high portion of stamine.
+
+##Pegasus boots
+Link's maximum stamine is increased in 10.
+##Heart Container
+Link's maximum vitality is increased by 1.
