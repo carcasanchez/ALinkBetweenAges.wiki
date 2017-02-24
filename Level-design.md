@@ -35,7 +35,7 @@ After freeing the town from the soldiers, the player should face the Castle.
  
 
 **Sixth zone: Ganon Castle**
-This castle is a straightforward, giant castle. There will be very less exploration and more combat, with little alternative paths and a very linear gameplay. After some numbers of rooms, the player will reach the throne room. Surprisingly, Ganon is lying in the floor, defeated, and Zelda is free and angry. The princess will face the player, speaking to him about leaving her alone and come back only to satisfy its revenge anxiety and take her as Ganon did. Infuriated by years of prison and torture, and influenced by the power of the Dark Master Sword (Ganon's weapon), Zelda locates herself as the final boss
+This castle is a straightforward, giant castle. There will be very less exploration and more combat, with little alternative paths and a very linear gameplay. After some numbers of rooms, the player will reach the throne room. Surprisingly, Ganon is lying in the floor, defeated, and Zelda is free and angry. The princess will face the player, speaking to him about leaving her alone and come back only to satisfy its revenge urge and take her as Ganon did. Infuriated by years of prison and torture, and influenced by the power of the Dark Master Sword (Ganon's weapon), Zelda locates herself as the final boss
 This dark twist is intended to break all illusions of grandeur that the player could have at this point.
 See more info about Zelda as boss in her own Wiki page.
 After defeating her, she will die. This event will create an uneasy feeling in the player, as the Kakariko village is now free, but he is not participating in such joy. The game closes with a half sweet, half bitter sensation.
