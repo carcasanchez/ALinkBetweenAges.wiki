@@ -70,5 +70,4 @@ Link will jump automatically when he approaches to an edge.
 The player will encounter some treasure chests while exploring. Those chests contain useful items, from potions to weapons.
 Also, rupees or resources (such as bombs or bows) could drop from enemies when defeated or bushes when cut.
 
-#TODO
-Special moves?
+
