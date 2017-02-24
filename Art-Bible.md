@@ -91,7 +91,25 @@ The hardest monsters to defeat are gathered here, they require a specific plan t
 
 ## Maps
 
-The gameplay will be 
+The gameplay will be set in three different stages according to Link's age, in order to make that change more visible the colour scheme is going to be changed like the colours in Link's animation sprite sheets. Aside from colour schemes in every map, there will also be introduced new animations for elements (like plants, leaves or water) in order to make the background more dynamic.
+
+### 1st stage
+
+Link will go from the beginning of the game to the second stage while being a little kid, therefore the colour scheme used in here will be very bright and colourful. The map will feature iconic areas such as Link's hometown and the forest around it
+
+![](http://subirimagen.me/uploads/20170224165050.png)
+
+### 2nd stage
+
+
+
+### 3rd stage
+
+
+
+
+
+
 
 .................................................................................................................
 
