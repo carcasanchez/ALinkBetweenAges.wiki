@@ -27,17 +27,19 @@ Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.
 #Pickable items  
 These items will have its effect when the player touches them. They drop from defeated enemies, cut bushes, broken pots...
 ###Rupee  
+![](https://zeldawiki.org/images/thumb/d/d9/ALttP_Rupees.png/200px-ALttP_Rupees.png)   
 The currency of the game. Allows to trade objects with vendors. There are 3 types of rupees:  
-Green rupee. Standard currency. 
-Blue rupee. 5 green rupees value.  
-Red rupee. 20 green rupees value.  
+Green rupee: Standard currency.    
+Blue rupee: 5 green rupees value.    
+Red rupee: 20 green rupees value.    
 ###Heart
 Hearts will recover 1 life point when collected. 
 ###Arrow  
 Used to shot with the bow. You can buy 5 units for 10 rupees to the witch.
 ###Bomb drop
 This will increase your bomb cuantity. You can buy 5 units for 40 rupees to the witch.
-
+###Key
+Need to open closed doors, specially in dungeons. Only one use.
 
 
 #Special Items
@@ -51,10 +53,14 @@ When Link dodges towards, if he hits any enemy, it will be pushed backwards. Thi
 This sword manual will show Link the Spin movement.
 Holding the attack button, Link will make a circle atack that hits enemies around him. This move costs a high portion of stamine.
 
-###Pegasus boots
+###Pegasus boots 
 Link's maximum stamine is increased in 10.
 ###Heart Container
 Link's maximum vitality is increased by 1.
 
 #Movable items
 These items can't be picked nor equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
+
+#Art
+Item spitesheet:
+![](https://fotos.subefotos.com/2347d2fd41ccf80106214a660aea742eo.png)
