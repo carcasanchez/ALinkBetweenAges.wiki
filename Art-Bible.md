@@ -75,13 +75,13 @@ They may appear at the beggining of the game when Link still has to learn how to
 
 **- TOUGH:**
 
-These monters may appear at the beggining of dungeons or at hardest levels of the forest and sand areas. They are more difficult to defeat, since not any movement may kill them and some sort of strategy needs to be used, but it is still not imposible to win.
+These monters may appear at the beggining of dungeons or at hardest levels of the forest and sand areas. They are more difficult to defeat, since not any movement may kill them and some sort of strategy needs to be used, but it is still not imposible to win. Their appearance is more similar to monsters that the easy ones.
 
 ![](http://subirimagen.me/uploads/20170224132154.png)
 
 **- HARD:**
 
-The hardest monsters to defeat are gathered here, they require a specific plan to kill them and still they can battle for a long time before dying, some are even imposible to defeat because they represent an obstacle that needs to be avoided, not defeated, but that it can still kill you.
+The hardest monsters to defeat are gathered here, they require a specific plan to kill them and still they can battle for a long time before dying, some are even imposible to defeat because they represent an obstacle that needs to be avoided, not defeated, but it can still kill you. The static pillars or heavy armours are set to give a clear feeling of difficulty.
 
 ![](http://subirimagen.me/uploads/20170224132216.png)
 
