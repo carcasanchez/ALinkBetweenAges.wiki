@@ -1,6 +1,6 @@
 # Our UI
 
-The original UI is formed by a start screen and a game selector to load your progress. The HUD is quite simple: it only shows your life, some stackable items, the current object and the "magic" bar on the top of the screen. Also it have a menu which shows your objects and equipment. Pressing X, the world map is shown.
+The original UI is formed by a start screen and a game selector to load your progress. The HUD is quite simple: it only shows your life, some stackable items, the current object and the "magic" bar on the top of the screen. Also it have a menu which shows your objects and equipment. Pressing Y, the world map is shown.
 
 We are keeping the start screen, the load game selector and the map, adapted to our game. However, we will change the in-game HUD. 
 "Magic" bar will be moved and replaced by a stamina bar under the life. The pause menu will be different: instead of the show/select item menu, an options selector (with save, load and quit options) will replace it, making it simpler.
