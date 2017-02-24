@@ -10,6 +10,7 @@
 
  **First zone: Kakariko Village and his forest**    
  The game starts with our uncle telling us the story of the legendary Master Sword. After that, we take control of Link's actions.   
+![](https://drive.google.com/open?id=0B0GRsYfEYJUvb3VMRm1vSDBFbW8)
  The Kakariko village is tranquil and pacific, reflect of the innocent state of Link as a kid. The player has the chance to get to the controls, talk with NPC without pressure, and know about the game world. We present princess Zelda, Link's childhood friend. We follow Zelda to the Kakariko forest, a semi-dungeon where the player learn the basics about the combat, with a woody sword and easy enemies. Ended the tutorial, the returning to the village is more tensed: the fog will start to rise, and the music and ambiental sounds will fade. In a dramatic twist, the village is being occupied by evil Ganon and their soldiers, taking the castle and kidnapping Zelda. Link's uncle will fall in battle, giving Link a real sword and his iconic hat. Ganon soldiers are too hard for Link, and he will be forced to run away from town. We pushed the player here outside his comfort zone, making the journey begin.
 
 **Second zone: wildlands and mountains**  
