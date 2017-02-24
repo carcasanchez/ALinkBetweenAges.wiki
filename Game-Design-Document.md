@@ -56,6 +56,9 @@ As in any Zelda, when pressed A in front of a NPC, you will start dialog with it
 The world of Zelda games is vast and complex. There will be a lot of alternative paths, hidden rooms, and puzzles over the map. One of the major pleasures while playing Zelda is discover and resolve all the mysteries the game puts in front of you, and The Linked Project will not be less.
 
 
+##Save and Load
+The player is allowed to save the game in any of three slots in any moment during the game. At the loading stage, the player will appear in the entrance of the area. The lower enemies will respawn, but the important items and the strongest enemies don't. 
+
 ##Swimming
 Link can't swim! If he falls to the water, he will lose life and re-apppear in his last position in land.
 
