@@ -9,7 +9,7 @@ The art style used in this project will follow the same style as the original ga
 
 Like the original game, our project will be set in an isometric viewpoint that will not change it's angle at any time through the game. The level of detail will be the same on all the parts of the map, since it is pixel art in an isometric viewpoint there is not a real problem with the environmet visualitzation because the objects are not covered by other objects and do not interfere with the map depth.
 
-![](http://vignette4.wikia.nocookie.net/zelda/images/7/74/Santuario_ALttP.png/revision/latest?cb=20130620141711&path-prefix=es)
+![](https://r.mprd.se/media/images/34385-Legend_of_Zelda,_The_-_A_Link_to_the_Past_(USA)-10.jpg)
 
 
 ***
@@ -19,33 +19,55 @@ Like the original game, our project will be set in an isometric viewpoint that w
 
 ### Link
 
-![](http://s2.subirimagenes.com/imagen/previo/thump_9697582linkages.png)
+Below there is a sprite sheet extract of every Link used in each phase.
 
 **- YOUNG:**
 
 At the time the story begins, Link is shown as a little innocent kid. In order to keep that idea along with the world around him the colour palette has being changed to a bright colorful scheme. He does not have his signature hat with him until the end, making him look more vulnerable and unprottected.
 
-![](http://s2.subirimagenes.com/imagen/previo/thump_96975931.png)
+![](http://subirimagen.me/uploads/20170224090135.png)
 
 **- ADOLESCENT:**
 
 Link is now on his way to find the Master Sword and defeat the enemies in front of him. He has grown up and the color palette changes to a slightly less saturated scheme, moreover he has his hat now, which makes him look more covered and protected than before.
 
+![](http://s2.subirimagenes.com/imagen/previo/thump_96975992.png)
+
 **- ADULT:**
 
 When the end of the story draws near, Link has grown up and the general mood of the game goes significantly darker, along with his appearence. He now is taller, has the Master Sword and his clothes are darker and less saturated.
+
+![](http://subirimagen.me/uploads/20170224090647.png)
+
+
+***
+
+
+### Zelda
+
+She appears in two stages, the beggining and the end. In the following images she is shown as a child and as an adult, when she appears as the final boss.
+
+**-CHILD:**
+
+The original design of Zelda is being kept, she has an innocent and young appearance.
+
+![](http://subirimagen.me/uploads/20170224093742.png)
+
+**- ADULT:**
+
+Before fighting Ganon on her own, she acquires a power that makes her change in appearance. This design shows her on the darkest side of the Triforce Power.
+
+![](http://subirimagen.me/uploads/20170224093229.png)
+
+
+
+
+
 
 
 
 .................................................................................................................
 
-## Characters Art
-
-###  Main character
-![Link](https://github.com/carcasanchez/TheLinkedProject/blob/master/Link_Ages_v2.png?raw=true)
-- expressions
-- costume/drapery
-- items
 
 ###  Enemies
 - expressions
