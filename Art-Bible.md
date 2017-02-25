@@ -128,9 +128,6 @@ Other significant changes like the stamina bar or others are explained in it's o
 
 
 
-.................................................................................................................
-
-
 
 ***
 
@@ -139,11 +136,11 @@ Other significant changes like the stamina bar or others are explained in it's o
 ***
 
 # Technical Guidelines
-- exporting 
-- tools to use
-- limitations 
-- resource collection and structuring 
-- naming conventions 
+
+The different editing tools that have been used to create and edit the different sprites of the game are:
+
+![TexturePacker](http://subirimagen.me/uploads/20170224185648.png)
+
 
 ***
 
