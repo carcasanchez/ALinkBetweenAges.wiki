@@ -91,45 +91,50 @@ The hardest monsters to defeat are gathered here, they require a specific plan t
 
 ## Maps
 
-The gameplay will be set in three different stages according to Link's age, in order to make that change more visible the colour scheme is going to be changed like the colours in Link's animation sprite sheets. Aside from colour schemes in every map, there will also be introduced new animations for elements (like plants, leaves or water) in order to make the background more dynamic.
+The gameplay will be set in three different maps according to Link's age, in order to make that change more visible the colour scheme is going to be changed like the colours in Link's animation sprite sheets. Aside from colour schemes in every map, there will also be introduced new animations for elements (like plants, leaves or water) in order to make the background more dynamic.
 
 ### 1st stage
 
-Link will go from the beginning of the game to the second stage while being a little kid, therefore the colour scheme used in here will be very bright and colourful. The map will feature iconic areas such as Link's hometown and the forest around it
+Link will go from the beginning of the game to the second stage while being a little kid, therefore the colour scheme used in here will be very bright and colourful. The map will feature iconic areas such as Link's hometown and the forest around it. We will change the colours of the trees, houses and other details to make it more bright, along with other environment animations.
 
-![](http://subirimagen.me/uploads/20170224165050.png)
+![](http://subirimagen.me/uploads/20170224170517.png)
+
+![](http://subirimagen.me/uploads/20170224170538.png)
 
 ### 2nd stage
 
+These settings will go accordingly to the adolescent Link, so the colours will be less varied, like the ones in the original game. We have kept this in order to address a more adult public, who focuses more in the mechanics rather than the shinny bright objects in the background.
 
+![](http://subirimagen.me/uploads/20170224171850.png)
+
+![](http://subirimagen.me/uploads/20170224172449.png)
 
 ### 3rd stage
 
+At this point of the game all the tonalities are less bright and have less contrast and saturation, making the environment look more serious and dangerous. All shades of warm colours, like red and orange, will be enhanced in order to keep that evil spirit we want to make the player feel.
+
+![](http://subirimagen.me/uploads/20170224171602.png)
 
 
+***
 
+## User Interface
+
+The UI will have the same pixel art aesthetics that the original game has, so it will be almost the same but with small changes. Due to design modifications, only the three main objects will have space in it and the menu options will be the centre of attention, moreover the joystick controls will appear on an image below the other options.
+
+Other significant changes like the stamina bar or others are explained in it's own page. Click the link below to know more about the UI design.
+
+[UI design](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document)
 
 
 
 .................................................................................................................
 
 
-***
-
-# User Interface 
-- animations 
-- interface design technique 
-- ux (user experience)
-- menu items and hud
 
 ***
 
-- narrative / story sequences
-
-***
-
-# Color Palette
-- environments with distinctly different palette choices 
+- narrative / story sequences - animaciones de cuando link despierta, cuando zelda derrota ganon(clip de video)... :D 
 
 ***
 
@@ -139,18 +144,6 @@ Link will go from the beginning of the game to the second stage while being a li
 - limitations 
 - resource collection and structuring 
 - naming conventions 
-
-***
-
-# References / mood boards
-- ads
-- games
-- videos and movies
-- comics
-- photographs
-- illustrations
-(EXAMPLES)
-
 
 ***
 
