@@ -58,4 +58,4 @@ This map shows the Link's position and the dungeon layers but, in this case, the
 
 ## Art
 
-![Atlas](https://github.com/HeladodePistacho/Prueba1/blob/master/Atlas.png)
+![Atlas](http://subirimagen.me/uploads/20170224181539.png)
