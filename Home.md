@@ -27,12 +27,5 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 ***
 
-# Index
-* [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
-* [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
-* [UI Document](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document)
-* [Audio Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Audio-Bible)
-* [Art Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible)
-* [Tech Document](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)
-* [QA Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/QA-Plan)
-* [Production Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/Production-Plan)
+
+ [Next >](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
