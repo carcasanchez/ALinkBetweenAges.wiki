@@ -24,4 +24,4 @@ The original resolution of the game was 256 × 224 pixels, and run at 60 frames 
 
 ***
 
-* [Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
