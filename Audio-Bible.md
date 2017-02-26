@@ -34,3 +34,4 @@ Audio softwares we are going to use are:
 
 ***
 
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible)
