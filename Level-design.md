@@ -27,7 +27,7 @@
   In the deepest zone of the desert, the player will encounter the Master Sword temple, wich is closed. Investigating the outside, he will found a bow that will allow him to get into the temple. Also, this bow opens optional desert paths that the player has faced before, increasing the replayability of the zone.   
 
 **Fourth zone: Master Sword Temple**  
- The temple has a radically different color pallette from the desert, creating intrigue and suspense into the player. In this three-plant dungeon, the player has to use all of the learned strategies and items. The dungeon is full of tramps, enemies and puzzles. At the end of the temple, Link will face a boss before getting the Master Sword. The boss is difficult, and the reward of the sword after defeating it should be pure pleasure for the player. After achieving this, and see Link's power increase, the player should be feel invencible, and ready for his revenge.
+ The temple has a radically different color pallette from the desert, creating intrigue and suspense into the player. In this three-plant dungeon, the player has to use all of the learned strategies and items. The dungeon is full of tramps, enemies and puzzles. At the end of the temple, Link will face a hard fight before getting the Master Sword. The reward of the sword after passing over that fight should be pure pleasure for the player. After achieving this, and see Link's power increase, the player should be feel invencible, and ready for his revenge.
 
 
 **Fifth zone: Return to Kakariko**  
