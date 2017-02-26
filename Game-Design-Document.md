@@ -45,7 +45,7 @@ Link has a limited amount of energy, represented by a green bar at the upper-lef
 
 ##Life
 Link's vitality is measured with hearts. He will start the game with 3, and will gain one every time he founds a Heart Container.
-Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half heart, weaker hit only a fourth, and great attacks, an entire heart.
+Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half heart, weaker hit only a fourth, and great attacks, an entire heart. The game will end if Link's life reaches 0. After being hit, Link will have 3 seconds of invulnerability to enemy attacks.
 
 ##Picking objects
 As in the original game, you can pick certain objects (vessels, little rocks) and throw them with A button. When holding and combined with the left stick, Link will displace movable objects such as greater rocks, obstacles...
