@@ -7,6 +7,9 @@ Before Link leaves the town, his uncle will gave him this sword to defend himsel
 ###Master sword  
 It's the legendary sword that moves the storyline. Link will pick it when he defeats the Temple boss. Does 3 damage points.  
 
+
+***
+
 #Equippable items
 Player can use these items when he decides. The HUD will show the current equipped item. Pressing the Left trigger will equip the next item in the list. Press the Right trigger to use the equipped item.
 
@@ -23,6 +26,9 @@ A bomb that explodes and does 3 damage in area. Allows to break stones and open 
 Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to the witch.  
 ###Stamina Potion  
 Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.  
+
+
+***
 
 #Pickable items  
 These items will have its effect when the player touches them. They drop from defeated enemies, cut bushes, broken pots...
@@ -42,6 +48,8 @@ This will increase your bomb cuantity. You can buy 5 units for 40 rupees to the 
 Need to open closed doors, specially in dungeons. Only one use.
 
 
+***
+
 #Special Items
 This objects will give Link new combat movements or a boost in his stats.
 
@@ -58,8 +66,14 @@ Link's maximum stamine is increased in 10.
 ###Heart Container
 Link's maximum vitality is increased by 1.
 
+
+***
+
 #Movable items
 These items can't be picked nor equipped, but displaced and reallocated in the scenary by holding A and moving Link. Heavy rocks, blocks and any sort of obstacle is a movable item.
+
+
+***
 
 #Art
 Item spritesheet:   
