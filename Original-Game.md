@@ -20,3 +20,8 @@ The original resolution of the game was 256 × 224 pixels, and run at 60 frames 
  A Link to the Past is the game where Nintendo stablished the formula of subsequent Zelda games. It expands the empty open world of the first game by creating a ton of living places: the castle, the Kakariko village... The multilevel dungeons made its first appearance, alongside a higher variety of enemies (including final bosses) and iconic weapons: the boomerang, the claw, the lamp... 
  Narratively, A Link to the Past reach a whole new level: the plot is more complex, adding more intermediary objectives and characters with their own story.
   Some of the lore elements of this game, such as the faeries and the Master Sword, also became a constant in the saga.
+
+
+***
+
+* [Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)
