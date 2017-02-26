@@ -24,3 +24,7 @@ Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge 
 - Extremely "angry" Zelda.
 - Melee combat with magic attacks. Over the top and spectacular fight.
 
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document)
