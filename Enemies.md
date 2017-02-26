@@ -87,3 +87,8 @@ They move smarter and faster than the rest of the monsters, flanking Link and at
 ###Hinox
 ![](https://zeldawiki.org/images/1/1f/Hinox_ALttP.png)   
 Slow and powerful, this monsters hang in desert areas an throw bombs to Link. Weak to Link's own bombs, they cause a lot of damage in direct contact.
+
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Final-Boss)
