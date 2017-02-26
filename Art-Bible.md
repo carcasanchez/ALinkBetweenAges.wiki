@@ -67,19 +67,19 @@ Before fighting Ganon on her own, she acquires a power that makes her change in 
 
 The enemies can be classified in three different groups, depending if they are weak, tough or very hard (or impossible) to defeat.
 
-**- WEAK:**
+**WEAK:**
 
 They may appear at the beginning of the game when Link still has to learn how to control every weapon's attack or at easier parts of the level design. They generally have a more cute appearance that does not involve any kind of physical armour that may imply a great power, some even can be more similar to animals than to monsters.
 
 ![](http://subirimagen.me/uploads/20170224132045.png)
 
-**- TOUGH:**
+**TOUGH:**
 
 These monsters may appear at the beginning of dungeons or at hardest levels of the forest and sand areas. They are more difficult to defeat, since not any movement may kill them and some sort of strategy needs to be used, but it is still not impossible to win. Their appearance is more similar to monsters than the easy ones.
 
 ![](http://subirimagen.me/uploads/20170224132154.png)
 
-**- HARD:**
+**HARD:**
 
 The hardest monsters to defeat are gathered here, they require a specific plan to kill them and still they can battle for a long time before dying, some are even impossible to defeat because they represent an obstacle that needs to be avoided, not defeated, but it can still kill you. The static pillars or heavy armours are set to give a clear feeling of difficulty.
 
@@ -118,7 +118,7 @@ At this point of the game all the tonalities are less bright and have less contr
 
 ***
 
-## User Interface
+# User Interface
 
 The UI will have the same pixel art aesthetics that the original game has, so it will be almost the same but with small changes. Due to design modifications, only the three main objects will have space in it and the menu options will be the centre of attention, moreover the joystick controls will appear on an image below the other options.
 
