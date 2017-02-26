@@ -3,7 +3,7 @@
 ![](http://subirimagen.me/uploads/20170226125539.jpg)
 
 
-The sound effects and music that are going to be used in the game can be found in a web page by following the link bellow:
+The sound effects and music that are going to be used in the game can be found in the web page by following the link below:
 
 [A Link to the Past Original Soundtrack](http://zeldauniverse.net/media/music/a-link-to-the-past-original-soundtrack/)
 
