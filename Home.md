@@ -27,5 +27,4 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 ***
 
-
  [Next >](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
