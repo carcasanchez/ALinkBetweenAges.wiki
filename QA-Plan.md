@@ -27,3 +27,8 @@ Github's bug tracking feature will be used to keep track of existent and solved 
 - Sound
 - Colliders
 - Fight system
+
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Production-Plan)
