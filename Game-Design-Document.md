@@ -76,3 +76,6 @@ The player will encounter some treasure chests while exploring. Those chests con
 Also, rupees or resources (such as bombs or bows) could drop from enemies when defeated or bushes when cut.
 
 
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Level-design)
