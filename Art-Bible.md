@@ -153,3 +153,7 @@ The different editing tools that have been used to create and edit the different
 ### Useful links 
 [Zelda Dungeon](https://www.zeldadungeon.net/wiki/Main_Page)
 
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)
