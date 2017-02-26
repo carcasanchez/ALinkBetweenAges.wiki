@@ -64,3 +64,9 @@ These items can't be picked nor equipped, but displaced and reallocated in the s
 #Art
 Item spritesheet:   
 ![](https://fotos.subefotos.com/2347d2fd41ccf80106214a660aea742eo.png)
+
+
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Enemies)
