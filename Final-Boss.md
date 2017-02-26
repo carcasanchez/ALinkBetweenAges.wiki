@@ -1,4 +1,5 @@
 #Concept
+![](http://s2.subirimagenes.com/imagen/previo/thump_9696784darkzelda.png)  
 To make an ending with a twist, the final boss will be Zelda. When arriving at the final castle, the player will expect to find Ganon, but he will already be defeated. In his place will stand Zelda, possessed by the object she used to kill Ganon and free herself (a sorts of Dark Master Sword).   
 Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge against for Link because of him seeking only his personal good and because of her being abandoned to her fate. Zelda, overwhelmed by so many dark years of imprisonment, with the help of the Dark Sword, seeks revenge. The final battle begins.
 
@@ -23,6 +24,3 @@ Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge 
 - Extremely "angry" Zelda.
 - Melee combat with magic attacks. Over the top and spectacular fight.
 
-#Concept art
-
-![](http://s2.subirimagenes.com/imagen/previo/thump_9696784darkzelda.png)
