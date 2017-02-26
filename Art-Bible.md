@@ -21,19 +21,19 @@ Like the original game, our project will be set in an orthogonal and top viewpoi
 
 Below there is a sprite sheet extract of every Link used in each phase.
 
-**YOUNG:**
+**Young:**
 
 At the time the story begins, Link is shown as a little innocent kid. In order to keep that idea along with the world around him the colour palette has being changed to a bright colourful scheme. He does not have his signature hat with him until the end, making him look more vulnerable and unprotected.
 
 ![](http://subirimagen.me/uploads/20170224090135.png)
 
-**ADOLESCENT:**
+**Adolescent:**
 
 Link is now on his way to find the Master Sword and defeat the enemies in front of him. He has grown up and the colour palette changes to a slightly less saturated scheme, moreover he has his hat now, which makes him look more covered and protected than before.
 
 ![](http://s2.subirimagenes.com/imagen/previo/thump_96975992.png)
 
-**ADULT:**
+**Adult:**
 
 When the end of the story draws near, Link has grown up and the general mood of the game goes significantly darker, along with his appearance. He now is taller, has the Master Sword and his clothes are darker and less saturated.
 
@@ -47,13 +47,13 @@ When the end of the story draws near, Link has grown up and the general mood of 
 
 She appears in two stages, the beginning and the end. In the following images she is shown as a child and as an adult, when she appears as the final boss.
 
-**CHILD:**
+**Child:**
 
 The original design of Zelda is being kept, she has an innocent and young appearance.
 
 ![](http://subirimagen.me/uploads/20170224093742.png)
 
-**ADULT:**
+**Adult:**
 
 Before fighting Ganon on her own, she acquires a power that makes her change in appearance. This design shows her on the darkest side of the Triforce Power.
 
@@ -67,19 +67,19 @@ Before fighting Ganon on her own, she acquires a power that makes her change in 
 
 The enemies can be classified in three different groups, depending if they are weak, tough or very hard (or impossible) to defeat.
 
-**WEAK:**
+**Weak:**
 
 They may appear at the beginning of the game when Link still has to learn how to control every weapon's attack or at easier parts of the level design. They generally have a more cute appearance that does not involve any kind of physical armour that may imply a great power, some even can be more similar to animals than to monsters.
 
 ![](http://subirimagen.me/uploads/20170224132045.png)
 
-**TOUGH:**
+**Tough:**
 
 These monsters may appear at the beginning of dungeons or at hardest levels of the forest and sand areas. They are more difficult to defeat, since not any movement may kill them and some sort of strategy needs to be used, but it is still not impossible to win. Their appearance is more similar to monsters than the easy ones.
 
 ![](http://subirimagen.me/uploads/20170224132154.png)
 
-**HARD:**
+**Hard:**
 
 The hardest monsters to defeat are gathered here, they require a specific plan to kill them and still they can battle for a long time before dying, some are even impossible to defeat because they represent an obstacle that needs to be avoided, not defeated, but it can still kill you. The static pillars or heavy armours are set to give a clear feeling of difficulty.
 
