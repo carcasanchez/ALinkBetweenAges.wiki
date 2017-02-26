@@ -1,5 +1,8 @@
 # UML
 ![uml](http://img71.photobucket.com/albums/v217/ageofdarknesscreator/hud.bmp)
+
+***
+
 # Code Style
 * Variables: snake_case `int `
 * Functions: `void ()`
@@ -7,16 +10,29 @@
 * Enums: ALL CAPS and snake_case `STATE_DEFAULT`
 * Defines: ALL CAPS `#define `
 
+***
+
 # Target Hardware
 * **CPU** - Intel Atom Quad Z3735F (1,33 GHz to 1,83 GHz)
 * **Graphics** - Intel Graphics HD
 * **RAM** - 2Gb
 
+***
+
 # Performance Budgets
 ?
+
+***
+
 # Branching Policy
 Branches other than the default master branch will not be needed. If any team member decides to add a new branch they are free to add any. Merges on the other hand must be made carefully in group to detect any errors.
+
+***
+
 # Version List
+
+
+***
 
 # Build Delivery Method
 You can find finished builds in the release folder with its corresponding version.
