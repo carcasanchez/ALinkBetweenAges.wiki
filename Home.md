@@ -13,7 +13,6 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 # Team
 
-
 | Roles         | Users             | 
 | ------------- | -------------     | 
 | Team Lead     | [Carlos Cabreira](https://github.com/carcasanchez)|
