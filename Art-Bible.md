@@ -21,19 +21,19 @@ Like the original game, our project will be set in an orthogonal and top viewpoi
 
 Below there is a sprite sheet extract of every Link used in each phase.
 
-** YOUNG:**
+**YOUNG:**
 
 At the time the story begins, Link is shown as a little innocent kid. In order to keep that idea along with the world around him the colour palette has being changed to a bright colourful scheme. He does not have his signature hat with him until the end, making him look more vulnerable and unprotected.
 
 ![](http://subirimagen.me/uploads/20170224090135.png)
 
-** ADOLESCENT:**
+**ADOLESCENT:**
 
 Link is now on his way to find the Master Sword and defeat the enemies in front of him. He has grown up and the colour palette changes to a slightly less saturated scheme, moreover he has his hat now, which makes him look more covered and protected than before.
 
 ![](http://s2.subirimagenes.com/imagen/previo/thump_96975992.png)
 
-** ADULT:**
+**ADULT:**
 
 When the end of the story draws near, Link has grown up and the general mood of the game goes significantly darker, along with his appearance. He now is taller, has the Master Sword and his clothes are darker and less saturated.
 
@@ -47,13 +47,13 @@ When the end of the story draws near, Link has grown up and the general mood of 
 
 She appears in two stages, the beginning and the end. In the following images she is shown as a child and as an adult, when she appears as the final boss.
 
-**-CHILD:**
+**CHILD:**
 
 The original design of Zelda is being kept, she has an innocent and young appearance.
 
 ![](http://subirimagen.me/uploads/20170224093742.png)
 
-**- ADULT:**
+**ADULT:**
 
 Before fighting Ganon on her own, she acquires a power that makes her change in appearance. This design shows her on the darkest side of the Triforce Power.
 
