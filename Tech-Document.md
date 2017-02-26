@@ -20,3 +20,8 @@ Branches other than the default master branch will not be needed. If any team me
 
 # Build Delivery Method
 You can find finished builds in the release folder with its corresponding version.
+
+
+***
+
+[Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/QA-Plan)
