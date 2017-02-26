@@ -97,23 +97,21 @@ The gameplay will be set in three different maps according to Link's age, in ord
 
 Link will go from the beginning of the game to the second stage while being a little kid, therefore the colour scheme used in here will be very bright and colourful. The map will feature iconic areas such as Link's hometown and the forest around it. We will change the colours of the trees, houses and other details to make it more bright, along with other environment animations.
 
-![](http://subirimagen.me/uploads/20170224170517.png)
+![](http://subirimagen.me/uploads/20170224170517.png) ![](http://subirimagen.me/uploads/20170226170207.png)
 
-![](http://subirimagen.me/uploads/20170224170538.png)
+![](http://subirimagen.me/uploads/20170224170538.png) ![](http://subirimagen.me/uploads/20170226170033.png)
 
 ### 2nd stage
 
 These settings will go accordingly to the adolescent Link, so the colours will be less varied, like the ones in the original game. We have kept this in order to address a more adult public, who focuses more in the mechanics rather than the shinny bright objects in the background.
 
-![](http://subirimagen.me/uploads/20170224171850.png)
-
-![](http://subirimagen.me/uploads/20170224172449.png)
+![](http://subirimagen.me/uploads/20170224171850.png) ![](http://subirimagen.me/uploads/20170224172449.png)
 
 ### 3rd stage
 
 At this point of the game all the tonalities are less bright and have less contrast and saturation, making the environment look more serious and dangerous. All shades of warm colours, like red and orange, will be enhanced in order to keep that evil spirit we want to make the player feel.
 
-![](http://subirimagen.me/uploads/20170224171602.png)
+![](http://subirimagen.me/uploads/20170224171602.png) ![](http://subirimagen.me/uploads/20170226170737.png)
 
 
 ***
@@ -142,8 +140,7 @@ The different editing tools that have been used to create and edit the different
 ![Photoshop](http://subirimagen.me/uploads/20170224190122.png)
 ![TexturePacker](http://subirimagen.me/uploads/20170224185648.png)
 
-[Photoshop](https://helpx.adobe.com/es/x-productkb/policy-pricing/cs6-product-downloads.html)
-[TexturePacker](https://www.codeandweb.com/texturepacker)
+[Photoshop](https://helpx.adobe.com/es/x-productkb/policy-pricing/cs6-product-downloads.html)   |   [TexturePacker](https://www.codeandweb.com/texturepacker)
 
 
 
