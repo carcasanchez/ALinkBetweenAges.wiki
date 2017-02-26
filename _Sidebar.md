@@ -1,5 +1,7 @@
 **The Linked Project**
 
+![](http://subirimagen.me/uploads/20170226142917.png)
+
 * [Home](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki)
 * [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
 * [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document)  
