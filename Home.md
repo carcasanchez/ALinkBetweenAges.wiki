@@ -13,15 +13,15 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 # Team
 
-| Roles         | Users             | 
-| ------------- | -------------     | 
-| Team Lead     | [Carlos Cabreira](https://github.com/carcasanchez)|
-| Management    | [Alicia Díaz](https://github.com/aliciadr)|  
-| Art & Sound   | [Tere Miranda](https://github.com/Sunleys)|   
-| Code          | [Rubén Sardón](https://github.com/cumus)|   
-| QA            | [Isabel Lammens](https://github.com/ilammens)|
-| Design        | [Fran Ruiz](https://github.com/ValencianoFran)|   
-| UI            | [Èric Solà](https://github.com/HeladodePistacho)|   
+| Roles         | Users             | Documents         |
+| ------------- | -------------     | -------------     |
+| Team Lead     | [Carlos Cabreira](https://github.com/carcasanchez)|        |
+| Management    | [Alicia Díaz](https://github.com/aliciadr)| [Production Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/Production-Plan) |
+| Art & Sound   | [Tere Miranda](https://github.com/Sunleys)| [Art Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible) / [Audio Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Audio-Bible) |
+| Code          | [Rubén Sardón](https://github.com/cumus)| [Tech Document](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)  |
+| QA            | [Isabel Lammens](https://github.com/ilammens)| [QA Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/QA-Plan)|
+| Design        | [Fran Ruiz](https://github.com/ValencianoFran)| [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document) | 
+| UI            | [Èric Solà](https://github.com/HeladodePistacho)| [UI Document](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document) |  
 
  
 
