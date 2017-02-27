@@ -15,7 +15,7 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 | Roles         | Users             | Documents         |
 | ------------- | -------------     | -------------     |
-| Team Lead     | [Carlos Cabreira](https://github.com/carcasanchez)|        |
+| Team Lead     | [Carlos Cabreira](https://github.com/carcasanchez)|  [Original Game](https://github.com/carcasanchez/TheLinkedProject/wiki/Original-Game)      |
 | Management    | [Alicia Díaz](https://github.com/aliciadr)| [Production Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/Production-Plan) |
 | Art & Sound   | [Tere Miranda](https://github.com/Sunleys)| [Art Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible) / [Audio Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Audio-Bible) |
 | Code          | [Rubén Sardón](https://github.com/cumus)| [Tech Document](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)  |
