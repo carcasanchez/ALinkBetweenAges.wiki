@@ -24,3 +24,14 @@ Even though the documents exist to keep an order in the group, there are still s
 ---------------
 
 The assigned documents of Meetings Record and Postmortems of each sprint, along with the Log of Average Estimation Deviation will be delivered later on.
+
+#Content priority - Development order
+This is the production order. We will start the development from above. In case of need, we will cut the content figuring in the lowest side of the list.
+* Kakariko village and forest
+* Destroyed Kakariko and Castle
+* Final boss
+* Soldier enemy
+* Wildlands (with bomb and boomerang)
+* Basic enemies (one single version)
+* Desert (with bow)
+* Desert Temple
