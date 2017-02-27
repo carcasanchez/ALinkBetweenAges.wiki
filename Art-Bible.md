@@ -7,7 +7,7 @@
 
 The art style used in this project will follow the same style as the original game, pixel art. In order to keep the same art aesthetic, every new sprite sheet created from scratch will follow that style. Since the game is going to have three different stages, a different colour palette will be used in every single one of them, this will also be applied to the character designs.
 
-Like the original game, our project will be set in an orthogonal and top viewpoint that will not change it's angle at any time through the game. The level of detail will be the same on all the parts of the map, since it is pixel art in an isometric viewpoint there is not a real problem with the environment visualisation because the objects are not covered by other objects and do not interfere with the map depth.
+Like the original game, our project will be set in an orthogonal and top viewpoint that will not change it's angle at any time through the game. The level of detail will be the same on all the parts of the map, since it is pixel art in an isometric viewpoint there is not a real problem with the environment visualisation because the objects are not covered by other objects and do not interfire with the map depth.
 
 ![](https://r.mprd.se/media/images/34385-Legend_of_Zelda,_The_-_A_Link_to_the_Past_(USA)-10.jpg)
 
