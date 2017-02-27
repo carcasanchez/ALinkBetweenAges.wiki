@@ -106,13 +106,14 @@ Link will go from the beginning of the game to the second stage while being a li
 
 These settings will go accordingly to the adolescent Link, so the colours will be less varied, like the ones in the original game. We have kept this in order to address a more adult public, who focuses more in the mechanics rather than the shinny bright objects in the background.
 
-![](http://subirimagen.me/uploads/20170224171850.png) ![](http://subirimagen.me/uploads/20170227094044.png)
+![](http://subirimagen.me/uploads/20170227160512.png)
+
 
 ### 3rd stage
 
 At this point of the game all the tonalities are less bright and have less contrast and saturation, making the environment look more serious and dangerous. All shades of warm colours, like red and orange, will be enhanced in order to keep that evil spirit we want to make the player feel.
 
-![](http://subirimagen.me/uploads/20170224171602.png) ![](http://subirimagen.me/uploads/20170226170737.png)
+![](http://subirimagen.me/uploads/20170227160620.png)
 
 
 ***
