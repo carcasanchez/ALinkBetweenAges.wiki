@@ -97,6 +97,8 @@ The gameplay will be set in three different maps according to Link's age, in ord
 
 Link will go from the beginning of the game to the second stage while being a little kid, therefore the colour scheme used in here will be very bright and colourful. The map will feature iconic areas such as Link's hometown and the forest around it. We will change the colours of the trees, houses and other details to make it more bright, along with other environment animations.
 
+![](http://subirimagen.me/uploads/20170227155143.png)
+
 ![](http://subirimagen.me/uploads/20170227111712.png) ![](http://subirimagen.me/uploads/20170227111748.png)
 
 ![](http://subirimagen.me/uploads/20170224170538.png) ![](http://subirimagen.me/uploads/20170226170033.png)
