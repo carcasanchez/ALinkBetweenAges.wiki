@@ -99,9 +99,8 @@ Link will go from the beginning of the game to the second stage while being a li
 
 ![](http://subirimagen.me/uploads/20170227155143.png)
 
-![](http://subirimagen.me/uploads/20170227111712.png) ![](http://subirimagen.me/uploads/20170227111748.png)
+![](http://subirimagen.me/uploads/20170227155618.png)
 
-![](http://subirimagen.me/uploads/20170224170538.png) ![](http://subirimagen.me/uploads/20170226170033.png)
 
 ### 2nd stage
 
