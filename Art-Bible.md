@@ -124,13 +124,6 @@ Other significant changes like the stamina bar or others are explained in it's o
 
 [UI design](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document)
 
-
-
-
-***
-
-- narrative / story sequences - animaciones de cuando link despierta, cuando zelda derrota ganon(clip de video)... :D 
-
 ***
 
 # Technical Guidelines
