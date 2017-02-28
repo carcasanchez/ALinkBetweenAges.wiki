@@ -54,6 +54,20 @@ See more info about Zelda as boss in [her own Wiki page](https://github.com/carc
 After defeating her, she will die. This event will create an uneasy feeling in the player, as the Kakariko village is now free, but he is not participating in such joy. The game closes with a half sweet, half bitter sensation.
 
 
+#Content priority - Development order
+
+This is the production order. We will start the development from above. In case of need, we will cut the content figuring in the lower side of the list.
+
+* Link moves and attacks
+* Kakariko village and forest
+* Destroyed Kakariko and Castle
+* Final boss
+* Soldier enemy
+* Wildlands (with bomb and boomerang)
+* Basic enemies (one single version)
+* Desert Temple
+* Desert area (with bow)
+
 ***
 
 [Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Items)
