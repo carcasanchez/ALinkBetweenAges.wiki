@@ -5,6 +5,10 @@ Here are the general milestones set for every delivery date. The set days are no
 ![Milestones](https://fotos.subefotos.com/abf1ee9abe6cab31b4640c2d5c499aado.png)
 
 
+The calendar has the general tasks that need to be done by the end of the week and the record of the meetings and delivery dates. The green fields are tasks that were made in time, the orange ones have been delayed because of time issues for the next week with top priority.
+
+![](http://subirimagen.me/uploads/20170228081844.png)
+
 ***
 
 
