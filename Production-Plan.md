@@ -38,6 +38,7 @@ The assigned documents of Meetings Record and Postmortems of each sprint, along 
 
 This is the production order. We will start the development from above. In case of need, we will cut the content figuring in the lower side of the list.
 
+* Link moves and attacks
 * Kakariko village and forest
 * Destroyed Kakariko and Castle
 * Final boss
