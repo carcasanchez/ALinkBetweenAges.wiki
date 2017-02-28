@@ -38,16 +38,3 @@ The assigned documents of Meetings Record and Postmortems of each sprint, along 
 ***
 
 
-#Content priority - Development order
-
-This is the production order. We will start the development from above. In case of need, we will cut the content figuring in the lower side of the list.
-
-* Link moves and attacks
-* Kakariko village and forest
-* Destroyed Kakariko and Castle
-* Final boss
-* Soldier enemy
-* Wildlands (with bomb and boomerang)
-* Basic enemies (one single version)
-* Desert (with bow)
-* Desert Temple
