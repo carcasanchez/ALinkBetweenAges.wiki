@@ -46,7 +46,8 @@ Used to shot with the bow. You can buy 5 units for 10 rupees to the witch.
 This will increase your bomb cuantity. You can buy 5 units for 40 rupees to the witch.
 ###Key
 Need to open closed doors, specially in dungeons. Only one use.
-
+###Master Key  
+Allows to open special chests in dungeons. These contains Special Items.  
 
 ***
 
