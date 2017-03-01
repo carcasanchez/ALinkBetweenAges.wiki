@@ -2,7 +2,7 @@
 There will be three main enemy types, each one with his own attack and behaviour pattern: monsters, soldiers and the Final Boss
 
 ##Monsters
-These will hang around all the map, in the wild areas, and will usually attack the player with simple patterns.
+These will hang around all the map, in the wild areas, and will usually attack the player with simple patterns. 
 
 ###Tektite   
 ![](https://zeldawiki.org/images/e/e1/BlueTektiteALttP.png)   
