@@ -5,7 +5,7 @@ To make an ending with a twist, the final boss will be Zelda. When arriving at t
 Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge against for Link because of him seeking only his personal good and because of her being abandoned to her fate. Zelda, overwhelmed by so many dark years of imprisonment, with the help of the Dark Sword, seeks revenge. The final battle begins.
 
 #Fighting Zelda
-###First phase
+###First phase 
 - Basic distance attack (bow)
 - Frontal attacks aimed directly at Link, who can hide behind walls to avoid them (or other scene assets)
 - Static but aggressive Zelda
