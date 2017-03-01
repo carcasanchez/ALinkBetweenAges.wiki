@@ -27,7 +27,7 @@ When the tutorial has ended, the return to the village will be  more tense: the 
 
 **Second zone: wild lands and mountains**  
 
- Some years have passed, and the player finds a more mature Link wandering in the wild lands. The scenery is more hostile here, and Link is being followed by Ganon's soldiers, making the player feel uneasy as a fugitive. The wild lands are quite linear, with a tendency to advance towards the east. However, as the player progresses, he will find alternative paths and heights to explore.
+ Some years have passed, and the player finds a more mature Link wandering in the wild lands. The scenery is more hostile here, and Link is being followed by Ganon's soldiers, making the player feel uneasy as a fugitive. The wild lands are quite linear, with a tendency to advance towards the east. However, as the player progresses, he will find alternative paths and heights to explore. 
 
 ![](https://fotos.subefotos.com/d2b4f03319a71a22a0dfebbc7584756do.png)  
  
