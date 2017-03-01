@@ -5,7 +5,7 @@ Link will carry It during tutorial on the Forest. Does 1 damage point. Supports 
 ###Steel sword  
 Before Link leaves the town, his uncle will gave him this sword to defend himself. Does 2 damage points.
 ###Master sword  
-It's the legendary sword that moves the storyline. Link will pick it when he defeats the Temple boss. Does 3 damage points.  
+It's the legendary sword that moves the storyline. Link will pick it when he defeats the Temple boss. Does 3 damage points.   
 
 
 ***
