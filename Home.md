@@ -1,10 +1,10 @@
-# What's The Linked Project?
+# What's A Link Between Ages?
 
-The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Past tribute, being developed by DuckDev under the support of the Politecnical University of Catalunya.
+A Link Between Ages is a The Legend of Zelda: A Link to the Past tribute, being developed by DuckDev under the support of the Politecnical University of Catalunya.
 
 ![](http://subirimagen.me/uploads/20170226153457.jpg)
 
- The Linked Project is not a reboot nor a remake: it's a complete new game, based in the world and premise of A link to the Past, that preserves the spirit of the original, but with new gameplay and plot.
+ A Link Between Ages is not a reboot nor a remake: it's a complete new game, based in the world and premise of A link to the Past, that preserves the spirit of the original, but with new gameplay and plot.
 
 # Story: a tale of growth
  Link lives in his hometown with his family. Some day, when he is playing in the woods, Ganon (the main evil) takes the castle, kidnaps his friend Zelda, captures his uncle and submits the town. Link is forced to leave the village.
@@ -16,7 +16,7 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
 #Game-play: references
 Our project will mix the A Link to the Past game-play with some new features, since we like to experiment. What if we speed things up a little bit?   
-Taking a rogue-like genre as a reference, we open the possibility spectrum. ¿What if we make enemies more aggressive? ¿And if we add more enemies?
+Taking a rogue-like genre as a reference, we open the possibility spectrum. What if we make enemies more aggressive? And if we add more enemies?
 To fight this furious menace, Link needs help, so we have provided him with new tools: the multi-direction movement scheme and the dodge ability. He can now move and look in different directions, using the two gamepad sticks, and take a short and quick jump to evade enemy attacks.
 With all of this ingredients in the mix, expect an over-the-top final battle.
 
