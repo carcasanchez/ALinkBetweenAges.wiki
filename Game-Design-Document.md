@@ -1,6 +1,5 @@
 # Game Pillars
- Our project is a narrative game. The player must complete the immediate targets to progress in the story line and finally defeat the boss.
- The three game play pillars are three: dialog, exploration and combat.
+ We could define our game as a linear, fairy-tale fantasy, action-adventure game.
 
  
 # Controls
