@@ -130,21 +130,15 @@ Other significant changes like the stamina bar or others are explained in it's o
 
 # How to organize?
 
-A la hora de trabajar con archivos de arte, es primordial el hecho de tener una buena estadarización de los archivos a la hora de trabajar varias personas. 
+When working with art files, it's of vital importance to have a good standardisation of file names in order to not cause confusion, since more than one person is working on them.
 
 ### 2D images 
 
-En primer lugar, los archivos de imagen seran usados en formato .png puesto que en algunos archivos es necesario el hecho de que no tengan fondo y este formato permite una mejor accesibilidad con los distintos programas de arte. 
-Otro formato usado para la edición es el .psd que permite guardar el trabajo realizado y ser modificado posteriormente des del último punto de trabajo guardado. 
+Image files will all be .png, because in some cases we need to have a clear background, and plus this format allows the artist to work with different art software, since it is compatible with most of them. The other used format is .psd, that saves all the artist's work and allows for future modifications starting from the last save realized.
 
 ### Nomenclatura
 
-En cuanto a la organización para guardar los sprites, principalmente se usarán carpetas bien clasificadas con nombres entendibles por todo el mundo que permitan un acceso ràpido y fácil a cualquier persona.
-Una organización posible sería: Art - Sprites  y dentro de Sprites subcarpetas con los nombres: Maps , Characters , Items etc.
-Además, cada imagen o sprite sheet guardado deberá tener una nomenclatura del siguiente tipo: Link_Young, Map_1st_Stage 
-Así se conseguirá tener todo el arte uniformado y entendible por cualquiera. 
-
-
+Regarding where the sprites will be saved, organized folders inside the art folder will be used, with a clear and uniform naming so that anyone can access them easily. Inside the art folder, we will find different folders such as maps, characters, items, etc. Every spritesheet will be saved with a name format such as link_young, link_old, enemies_1st_stage, so that all spritesheets are uniformed and clear.
 
 ***
 
