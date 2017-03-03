@@ -14,33 +14,36 @@ To ensure a game with the best possible gameplay (meaning fewest to no bugs poss
 ***
 
 #Bug tracking
-Github's bug tracking feature will be used to keep track of existent and solved bugs. When registering a new bug, bug class, priority level, bug type, description, steps to reproduce, build number and person assigned to solve the bug will be required.
+Github's bug tracking feature (Github Issues) will be used to keep track of existent and solved bugs. When registering a new bug, bug class, priority level, bug type, description, steps to reproduce, bug frequency, build number and person assigned to solve the bug will be required. Every bug must be labelled under one of Issue's labels (assigned, fixing, verifying, fixed, wontfix)
 
 ***
 
-#Bug class
+##Bug class
 - CRITICAL: game-crashing bug/gameplay is interrupted
 - MAJOR: gameplay is affected badly after such bug occurs, but doesn't stop the game
 - MINOR: small bug, usually doesn't affect gameplay progression badly/at all
 
 ***
 
-#Priority levels
+##Priority levels
 - HIGH: must be solved before doing anything else
 - MEDIUM: must be solved before adding a new feature to the game
 - LOW: coding work can continue, but must be taken into account that it has to be solved too before the next release
 
 ***
 
-#Bug types
+##Bug types
 - General gameplay
 - Game-crash
+- Animations
 - Art
 - UI
 - AI
-- Sound
+- Music
+- FX
 - Colliders
 - Fight system
+- Dialogue system
 
 
 ***
