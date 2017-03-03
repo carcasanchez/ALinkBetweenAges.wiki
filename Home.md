@@ -13,6 +13,13 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
   Each act will have a time skip of some years, and each will reflect Link's age, starting with an innocent child on the first, a rebel adolescent on the second, and tough adult on the last. These age changes will appear not only as aesthetic alterations, but also mechanical ones: the speed and power of Link will increase as time passes.
 
+
+#Gameplay: Its like Bloodborne in 2D!
+We like A Link to the Past gameplay. But we also like to experiment. What if we speed things a little bit?   
+Taking the rogue-like genre as a reference, we open the possibility spectrum. ¿What if we make enemies more aggresive? ¿And if we add more enemies?¿Wouldn't be so cool?   
+To fight this furious menace, Link needs help, so we provided him with new tools: the multi-direction movement scheme and the dodge. He now can move and look in different directions, using the two gamepad sticks, and take a short and quick jump to evade enemy attacks.   
+With all of this ingredients in the mix, we found a Bloodbornesque recipe that -we hope- would deleit you.
+
 ***
 
 
