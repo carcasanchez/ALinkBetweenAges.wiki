@@ -5,6 +5,12 @@ To ensure a game with the best possible gameplay (meaning fewest to no bugs poss
 - External testing before a new key version is released
 - Clear, coherent bug tracking to keep track of everything
 
+## Workflow before Alpha
+![](http://subirimagen.me/uploads/20170303090600.JPG)
+
+## Workflow after Alpha
+![](http://subirimagen.me/uploads/20170303090721.JPG)
+
 ***
 
 #Bug tracking
@@ -15,12 +21,12 @@ Github's bug tracking feature will be used to keep track of existent and solved 
 #Bug class
 - CRITICAL: game-crashing bug/gameplay is interrupted
 - MAJOR: gameplay is affected badly after such bug occurs, but doesn't stop the game
-- MINOR: small bug, usually don't affect gameplay progression badly/at all
+- MINOR: small bug, usually doesn't affect gameplay progression badly/at all
 
 ***
 
 #Priority levels
-- HIGH: must be solved before doing anything else, usually major gameplay/art bugs
+- HIGH: must be solved before doing anything else
 - MEDIUM: must be solved before adding a new feature to the game
 - LOW: coding work can continue, but must be taken into account that it has to be solved too before the next release
 
