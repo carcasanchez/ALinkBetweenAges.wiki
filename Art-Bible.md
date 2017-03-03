@@ -133,10 +133,11 @@ Other significant changes like the stamina bar or others are explained in it's o
 The different editing tools that have been used to create and edit the different sprites of the game are:
 
 ![Photoshop](http://subirimagen.me/uploads/20170224190122.png)
-![TexturePacker](http://subirimagen.me/uploads/20170224185648.png)
+![TexturePacker](http://subirimagen.me/uploads/20170224185648.png) 
+![Tiled](http://subirimagen.me/uploads/20170303084813.png)
 
-[Photoshop](https://helpx.adobe.com/es/x-productkb/policy-pricing/cs6-product-downloads.html)   |   [TexturePacker](https://www.codeandweb.com/texturepacker)
-
+[Photoshop](https://helpx.adobe.com/es/x-productkb/policy-pricing/cs6-product-downloads.html)   |   [TexturePacker](https://www.codeandweb.com/texturepacker)   |
+[Tiled](http://www.mapeditor.org/)
 
 
 
