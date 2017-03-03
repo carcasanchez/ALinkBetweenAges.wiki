@@ -6,7 +6,12 @@ The Linked Project (provisional name) is a The Legend of Zelda: A Link to the Pa
 
  The Linked Project is not a reboot nor a remake: it's a complete new game, based in the world and premise of A link to the Past, that preserves the spirit of the original, but with new gameplay and plot.
 
+# Story: a tale of growth
+ Link lives in his hometown with his family. Some day, when he is playing in the woods, Ganon (the main evil) takes the castle, kidnaps princess Zelda, captures his uncle and submits the town. Link is forced to leave the village.
 
+  The game is divided in three acts: the prologue, where all of the previously described takes place; the second act, where Link meets a witch which helps him travel all the way to the east searching for the legendary Master Sword; and the epilogue, where Link returns to his former village, defeats all of Ganon's soldiers and fights against the boss.
+
+  Each act will have a time skip of some years, and each will reflect Link's age, starting with an innocent child on the first, a rebel adolescent on the second, and tough adult on the last. These age changes will appear not only as aesthetic alterations, but also mechanical ones: the speed and power of Link will increase as time passes.
 
 ***
 
