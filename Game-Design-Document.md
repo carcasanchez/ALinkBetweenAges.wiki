@@ -2,13 +2,6 @@
  Our project is a narrative game. The player must complete the immediate targets to progress in the story line and finally defeat the boss.
  The three game play pillars are three: dialog, exploration and combat.
 
-
-# Narrative Structure
- Link lives in his hometown with his family. Some day, when he is playing in the woods, Ganon (the main evil) takes the castle, kidnaps princess Zelda, captures his uncle and submits the town. Link is forced to leave the village.
-
-  The game is divided in three acts: the prologue, where all of the previously described takes place; the second act, where Link meets a witch which helps him travel all the way to the east searching for the legendary Master Sword; and the epilogue, where Link returns to his former village, defeats all of Ganon's soldiers and fights against the boss.
-
-  Each act will have a time skip of some years, and each will reflect Link's age, starting with an innocent child on the first, a rebel adolescent on the second, and tough adult on the last. These age changes will appear not only as aesthetic alterations, but also mechanical ones: the speed and power of Link will increase as time goes by.
  
 # Controls
 
