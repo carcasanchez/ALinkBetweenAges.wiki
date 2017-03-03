@@ -128,6 +128,15 @@ Other significant changes like the stamina bar or others are explained in it's o
 
 ***
 
+# Font
+
+The typography we will use in the game can be downloaded from the following website:
+
+[Typography - A Link to the Past](http://www.dafont.com/es/tloz-minish-cap-a-link-to-the-past-four-sword.font)
+
+
+
+***
 # How to organize?
 
 When working with art files, it's of vital importance to have a good standardisation of file names in order to not cause confusion, since more than one person is working on them.
