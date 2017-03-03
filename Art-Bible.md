@@ -136,7 +136,7 @@ When working with art files, it's of vital importance to have a good standardisa
 
 Image files will all be .png, because in some cases we need to have a clear background, and plus this format allows the artist to work with different art software, since it is compatible with most of them. The other used format is .psd, that saves all the artist's work and allows for future modifications starting from the last save realized.
 
-### Nomenclatura
+### Nomenclature
 
 Regarding where the sprites will be saved, organized folders inside the art folder will be used, with a clear and uniform naming so that anyone can access them easily. Inside the art folder, we will find different folders such as maps, characters, items, etc. Every spritesheet will be saved with a name format such as link_young, link_old, enemies_1st_stage, so that all spritesheets are uniformed and clear.
 
