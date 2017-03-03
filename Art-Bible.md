@@ -128,6 +128,26 @@ Other significant changes like the stamina bar or others are explained in it's o
 
 ***
 
+# How to organize?
+
+A la hora de trabajar con archivos de arte, es primordial el hecho de tener una buena estadarización de los archivos a la hora de trabajar varias personas. 
+
+### 2D images 
+
+En primer lugar, los archivos de imagen seran usados en formato .png puesto que en algunos archivos es necesario el hecho de que no tengan fondo y este formato permite una mejor accesibilidad con los distintos programas de arte. 
+Otro formato usado para la edición es el .psd que permite guardar el trabajo realizado y ser modificado posteriormente des del último punto de trabajo guardado. 
+
+### Nomenclatura
+
+En cuanto a la organización para guardar los sprites, principalmente se usarán carpetas bien clasificadas con nombres entendibles por todo el mundo que permitan un acceso ràpido y fácil a cualquier persona.
+Una organización posible sería: Art - Sprites  y dentro de Sprites subcarpetas con los nombres: Maps , Characters , Items etc.
+Además, cada imagen o sprite sheet guardado deberá tener una nomenclatura del siguiente tipo: Link_Young, Map_1st_Stage 
+Así se conseguirá tener todo el arte uniformado y entendible por cualquiera. 
+
+
+
+***
+
 # Technical Guidelines
 
 The different editing tools that have been used to create and edit the different sprites of the game are:
