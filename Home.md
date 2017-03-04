@@ -16,8 +16,11 @@ A Link Between Ages is a The Legend of Zelda: A Link to the Past tribute, being 
 
 #Game-play: references
 Our project will mix the A Link to the Past game-play with some new features, since we like to experiment. What if we speed things up a little bit?     
+
 Taking a rogue-like genre as a reference, we open the possibility spectrum. What if we make enemies more aggressive? And if we add more enemies?   
+
 To fight this furious menace, Link needs help, so we have provided him with new tools: the multi-direction movement scheme and the dodge ability. He can now move and look in different directions, using the two gamepad sticks, and take a short and quick jump to evade enemy attacks.   
+
 With all of this ingredients in the mix, expect an over-the-top final battle.
 
 ***
