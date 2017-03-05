@@ -31,8 +31,18 @@ Even though the documents exist to keep an order in the group, there are still s
 
 ***
 
+# Management Documents
 
-The assigned documents of Meetings Record and Postmortems of each sprint, along with the Log of Average Estimation Deviation will be delivered later on.
+[Tasks](https://docs.google.com/spreadsheets/d/1wDSiRsOovnBoKADgMYLOYe8cL9ciBohrWiShAYju1xI/edit?usp=sharing)
+
+[Calendar](https://drive.google.com/open?id=11fcZuDJjb_qL3vhqeJO9x9J0JfqHzNasbSRenaUWA5k)
+
+[Meeting Record](https://drive.google.com/open?id=1J2SfWd8afGRhbPGbj4HPl-pA4hRQiHsVRUFEzYuNDms)
+
+
+***
+
+The assigned documents of Postmortems of each sprint, along with the Log of Average Estimation Deviation will be delivered later on.
 
 
 ***
