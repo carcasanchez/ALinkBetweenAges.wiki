@@ -7,19 +7,19 @@ Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge 
 #Fighting Zelda
 ###First phase 
 - Basic distance attack (bow)
-- Frontal attacks aimed directly at Link, who can hide behind walls to avoid them (or other scene assets)
+- Frontal attacks aimed at Link, who can hide behind walls to avoid them (or other scene assets)
 - Static but aggressive Zelda
-- Link can hit her when she charges her bow
-- When Link reaches her and manages to deliver a hit, Zelda goes on to the next fight phase
+- Link must destroy the pillars upon which Zelda's platform rests to make her fall
+- When the two pillars are destroyed she passes on the next phase
 
 ###Second phase
 - Basic sword attacks, melee combat (frontal slashes, similar to Link's sword attacks but faster and with less time interval between them)
 - Special attack, after Link manages to deliver x hits (spiral swing with double swords)
-- Link's opportunity window to hit her is in between basic sword attacks
-- Very aggressive, active Zelda. Eye-to-eye direct fight (Zelda is always facing Link). 
+- Link's opportunity window to hit her is when Zelda rests after the special attack
+- Very aggressive, active Zelda. Eye-to-eye direct fight (Zelda is always facing Link)
 
 ###Third phase
-- Magic attacks (lightning rods, sword-like slashes with magic, magic bombs)
+- Magic attacks (lightning rods that follow you, flames that aim towards link's last position, teleports away from link, magic beams cris-cross the room to cause damage)
 - Special attack, after x normal attacks (explosion with expansive wave, to avoid it Link can hide behind the remaining walls in the scene)
 - Link's opportunity window to hit her is when she is charging her special attack
 - Extremely "angry" Zelda.
