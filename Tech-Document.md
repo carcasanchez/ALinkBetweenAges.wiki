@@ -1,7 +1,7 @@
 # UML
 ![uml](http://i.imgur.com/XOnmjrg.png)
 
-Click [HERE](http://i.imgur.com/XOnmjrg.png) to view image bigger.
+Click [HERE](http://i.imgur.com/XOnmjrg.png) to see the UML bigger.
 
 ***
 
