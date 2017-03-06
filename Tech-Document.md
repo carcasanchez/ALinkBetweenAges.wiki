@@ -6,10 +6,10 @@ Click [HERE](http://i.imgur.com/XOnmjrg.png) to see the UML bigger.
 ***
 
 # Code Style
-* Variables: snake_case `int `
-* Functions: `void ()`
+* Variables: pascalCase `int `
+* Functions: PascalCase `void ()`
 * Files: `.cpp`
-* Enums: ALL CAPS and snake_case `STATE_DEFAULT`
+* Enums: SNAKE_CASE `PLAYER_STATE STATE_DEFAULT`
 * Defines: ALL CAPS `#define `
 
 ***
