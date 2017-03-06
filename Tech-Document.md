@@ -1,5 +1,5 @@
 # UML
-![uml](http://imgur.com/a/RMyZP)
+![uml](http://i.imgur.com/XOnmjrg.png)
 
 ***
 
