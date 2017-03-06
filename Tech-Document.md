@@ -43,7 +43,7 @@ Branches other than the default master branch will not be needed. If any team me
 * **0.8**: First zone Map
 * **0.9**: Player use items
 * **0.10**: Player death
-* **0.11**: Death menu
+* **0.11**: Death/Win menu
 
 ### Alpha I - April 6th
 * **1.0**: In-game menu
