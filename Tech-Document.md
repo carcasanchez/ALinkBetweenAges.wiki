@@ -27,7 +27,7 @@ Click [HERE](http://i.imgur.com/XOnmjrg.png) to see the UML bigger.
 ***
 
 # Branching Policy
-Branches other than the default master branch will not be needed. If any team member decides to add a new branch they are free to add any. Merges on the other hand must be made carefully in group to detect any errors.
+Branches other than the default master branch will not be needed. If any team member decides to add a new branch they are free to add any. Merges on the other hand must be made carefully in group to verify there are no errors.
 
 ***
 
