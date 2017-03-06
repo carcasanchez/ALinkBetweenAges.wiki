@@ -6,11 +6,11 @@ Click [HERE](http://i.imgur.com/XOnmjrg.png) to see the UML bigger.
 ***
 
 # Code Style
-* Variables: pascalCase `int `
-* Functions: PascalCase `void ()`
-* Files: `.cpp`
+* Variables: pascalCase `int maxLife`
+* Functions: PascalCase `bool PostUpdate()`
+* Files: PascalCase `EntityManager.cpp`
 * Enums: SNAKE_CASE `PLAYER_STATE STATE_DEFAULT`
-* Defines: ALL CAPS `#define `
+* Defines: SNAKE_CASE `#define MAX_FRAME_RATE`
 
 ***
 
