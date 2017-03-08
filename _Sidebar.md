@@ -1,6 +1,6 @@
 **A Link Between Ages**
 
-![](http://subirimagen.me/uploads/20170226142917.png)
+![](http://subirimagen.me/uploads/20170308071007.png)
 
 * [Home](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki)
 * [Original Game](https://github.com/carcasanchez/Proyecto2-DuckDev/wiki/Original-Game)
