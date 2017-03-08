@@ -1,7 +1,7 @@
 #Maps and their explanation  
 *IMAGES MADE TO ORIENT ARTISTS, NOT A FINAL MAP NOR SPRITES*  
 
-![](https://i.gyazo.com/a771a4b9f948e0e016e881b46293325e.jpg)  
+![](https://i.gyazo.com/cbdfb44c47b7118af84730af22b88c88.png)  
 
 
 # Game Flow
