@@ -11,10 +11,12 @@ A Link Between Ages is an action-adventure game on which we want to express the 
 ***
 
 
-En términos generales, las músicas que suenen de fondo en cada una de las distintas etapas irán modificándose a lo largo del juego para que pasen de ser músicas de 8 bits a música orquestada. Esto ayudará a reforzar la idea principal del juego que es el paso del tiempo del personaje y su evolución. 
-En cada uno de los mapas, sonará una música distinta en base a lo que se quiera transmitir al jugador confortabilidad/tensión dependiendo del momento de la historia en la que se encuentre el jugador. 
+# Music
 
-A continuación se detallarán los temas que se van a usar en cada uno de los escenarios del juego: 
+On each of the maps there will be a different theme song playing on the background and the tunes will change from stage to stage depending on the emotion that we want to make the player feel, like tension or relax varying on the time in the story in which Link is.
+
+
+The following list details the themes that will be used in each of the maps of the game:
 
 ### 1st Theme - Forest 
 [Forest](https://www.youtube.com/watch?v=VdoRYSL1cos)
@@ -64,16 +66,14 @@ A continuación se detallarán los temas que se van a usar en cada uno de los es
 <br></br><br></br>
 
 
+# FX
 
+Moreover, we will use some new audios recorded with the help of the students of the Music Conservatory of Terrassa.
 
+Regarding sound effects on the game, the original FX of the game A Link to the Past will be used, unless during the implementation there is something that does not fit in with the rest of the sounds or the themes playing on the screen and a change is needed.
 
-
-
-Además, usaremos audios grabados en el conservatorio de música de Terrassa con la ayuda de los alumnos de dicho centro. 
-
-En cuanto a los efectos de sonido del juego, se usarán los originales sin ninguna modificación, a no ser que durante la implementación se encuentre alguna incongruencia con el resto de sonidos / temas y se necesite hacer algún cambio.  
-
-Los efectos de sonidos que serán usado en el juego se encuentran en el siguiente enlace: 
+The sound effects that will be used can be found on the following link:
+ 
 
 [Sound effects ](wwwww)
 
