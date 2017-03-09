@@ -19,50 +19,74 @@ On each of the maps there will be a different theme song playing on the backgrou
 The following list details the themes that will be used in each of the maps of the game:
 
 ### 1st Theme - Forest 
-[Forest](https://www.youtube.com/watch?v=VdoRYSL1cos)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=VdoRYSL1cos)
 <br></br>
+
 ### 2nd Theme - Kakariko Village
-[Kakariko Village](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/kakariko_village.mp3)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/kakariko_village.mp3)
 <br></br>
-### 3rd Theme - Green zone 
-[Green zone](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/overworld.mp3)
+
+### 3rd Theme - Green zone
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/overworld.mp3)
 <br></br>
+
 ### 4th Theme - Whitch’s house 
-[Theme 1 - Whitch's house](https://www.youtube.com/watch?v=qZqcnfLNDGI)
+Theme 1 
 
-[Theme 2 - Whitch's house](https://www.youtube.com/watch?v=KNklL2Aa7XE)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=qZqcnfLNDGI)
+
+Theme 2
+
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=KNklL2Aa7XE)
 <br></br>
+
 ### 5th Theme - Transition to Desert zone 
-[Transition to Desert zone](https://www.youtube.com/watch?v=7N247Jz4fXI)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=7N247Jz4fXI)
 <br></br>
+
 ### 6th Theme - Desert zone
-[Desert zone](https://www.youtube.com/watch?v=p8Qi8qxK-dY)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=p8Qi8qxK-dY)
 <br></br>
+
 ### 7th Theme - Dunes 
-[Dunes](https://www.youtube.com/watch?v=eHzuQyFgJ2E)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=eHzuQyFgJ2E)
 <br></br>
+
 ### 8th Theme - Temple Dungeon Entrance
-[Temple Dungeon Entrance](https://www.youtube.com/watch?v=fNDLoncWz30)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=fNDLoncWz30)
 <br></br>
+
 ### 9th Theme - Dungeon 
-[Dungeon](https://www.youtube.com/watch?v=5j_fW_-kJig)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=5j_fW_-kJig)
 <br></br>
+
 ### 10th Theme - Master Sword 
-[Master Sword](https://www.youtube.com/watch?v=EzMTKN4cKm0)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=EzMTKN4cKm0)
 <br></br>
+
 ### 11th Theme - Castle
-[Theme 1 - Castle](https://www.youtube.com/watch?v=JyaWwq4CfTk)
+Theme 1
 
-[Theme 2 - Castle](https://www.youtube.com/watch?v=CbTI_Bzy29I )
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=JyaWwq4CfTk)
+
+Theme 2
+
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=CbTI_Bzy29I)
 <br></br>
+
 ### 12th Theme - The Final Boss
-[Theme 1 - The Final Boss](https://www.youtube.com/watch?v=OJSiaf9m55s&app=desktop)
 
-[Theme 2 - The Final Boss](https://www.youtube.com/watch?v=stWae6r7Blw)
+Theme 1
 
-[Theme 3 - The Final Boss](https://www.youtube.com/watch?v=f0LdIZ8TWYo)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=OJSiaf9m55s&app=desktop)
 
+Theme 2
 
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=stWae6r7Blw)
+
+Theme 3
+
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=f0LdIZ8TWYo)
 <br></br><br></br>
 
 
@@ -74,8 +98,8 @@ Regarding sound effects on the game, the original FX of the game A Link to the P
 
 The sound effects that will be used can be found on the following link:
  
+[<img src="http://subirimagen.me/uploads/20170309155847.png">](https://drive.google.com/drive/folders/0BxckAI21m37kUk1xZHZyNTh6U1k?usp=sharing)
 
-[Sound effects ](https://drive.google.com/drive/folders/0BxckAI21m37kUk1xZHZyNTh6U1k?usp=sharing)
 
 
 
