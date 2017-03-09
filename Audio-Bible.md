@@ -75,7 +75,7 @@ Regarding sound effects on the game, the original FX of the game A Link to the P
 The sound effects that will be used can be found on the following link:
  
 
-[Sound effects ](wwwww)
+[Sound effects ](https://drive.google.com/drive/folders/0BxckAI21m37kUk1xZHZyNTh6U1k?usp=sharing)
 
 
 
