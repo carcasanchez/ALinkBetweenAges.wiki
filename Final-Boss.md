@@ -8,9 +8,10 @@ Zelda, embittered and eroded by the years under Ganon's torture, holds a grudge 
 ###First phase 
 - Basic distance attack (bow)
 - Frontal attacks aimed at Link, who can hide behind walls to avoid them (or other scene assets)
+- Special magic arrow. Wich can cross pillars
 - Static but aggressive Zelda
-- Link must destroy the pillars upon which Zelda's platform rests to make her fall
-- When the two pillars are destroyed she passes on the next phase
+- Link must reflect the special magic arrow hitting It with his sword and bump Zelda with it
+- When Zelda gets 4 hits, will tp to other room and begin the second phase
 
 ###Second phase
 - Basic sword attacks, melee combat (frontal slashes, similar to Link's sword attacks but faster and with less time interval between them)
