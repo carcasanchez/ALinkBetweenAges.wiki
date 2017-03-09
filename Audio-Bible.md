@@ -3,7 +3,7 @@
 ![](http://subirimagen.me/uploads/20170226125539.jpg)
 
 
-# Game changes
+# General style traits
 
 A Link Between Ages is an action-adventure game on which we want to express the evolution of the main character through his life. These changes, on a visual level, will make the colour palette gradually become duller and darker, according to each of the three stages in which Link will move on. Each stage will have some bonuses like an increase of life units or more damage attack, so in order to keep everything in a darker motion as the end draws near, the music will change as well. The changes regarding the audio will include a transition of the original soundtrack, played as 8 bit music, to a slowly more orchestral display of sounds towards the end of the game.
 
