@@ -5,16 +5,10 @@
 
 # Game changes
 
-A Link between ages es un juego de aventura-acción en el cual se quiere reflejar la evolución del personaje principal. Estos cambios serán reflejados tanto a nivel visual, con cambios de color en los distintos escenarios, como en el audio que vaya a sonar de fondo. El juego está compuesto por 3 stages en los que tanto la intensidad como saturación de los colores tendrá a ir de niveles muy altos a muy bajos para lograr dicho efecto a lo largo de la historia del juego. En cuanto al audio, al comienzo serán efectos y sonidos muy fieles a los del juego e irá tendiendo a una base de juego más instrumental hasta que finalmente solo sea de dicho estilo. 
+A Link Between Ages is an action-adventure game on which we want to express the evolution of the main character through his life. These changes, on a visual level, will make the colour palette gradually become duller and darker, according to each of the three stages in which Link will move on. Each stage will have some bonuses like an increase of life units or more damage attack, so in order to keep everything in a darker motion as the end draws near, the music will change as well. The changes regarding the audio will include a transition of the original soundtrack, played as 8 bit music, to a slowly more orchestral display of sounds towards the end of the game.
 
 
-
-
-
-
-
-
-
+***
 
 
 The sound effects and music that are going to be used in the game can be found in the web page by following the link below:
