@@ -3,6 +3,20 @@
 ![](http://subirimagen.me/uploads/20170226125539.jpg)
 
 
+# Game changes
+
+A Link between ages es un juego de aventura-acción en el cual se quiere reflejar la evolución del personaje principal. Estos cambios serán reflejados tanto a nivel visual, con cambios de color en los distintos escenarios, como en el audio que vaya a sonar de fondo. El juego está compuesto por 3 stages en los que tanto la intensidad como saturación de los colores tendrá a ir de niveles muy altos a muy bajos para lograr dicho efecto a lo largo de la historia del juego. En cuanto al audio, al comienzo serán efectos y sonidos muy fieles a los del juego e irá tendiendo a una base de juego más instrumental hasta que finalmente solo sea de dicho estilo. 
+
+
+
+
+
+
+
+
+
+
+
 The sound effects and music that are going to be used in the game can be found in the web page by following the link below:
 
 [A Link to the Past Original Soundtrack](http://zeldauniverse.net/media/music/a-link-to-the-past-original-soundtrack/)
