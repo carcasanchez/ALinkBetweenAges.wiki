@@ -24,7 +24,7 @@
 
 ![](https://i.gyazo.com/925b4718038e190b1af43189dc1066f3.png)  
 
- Kakariko village is calm and pacific, it reflects the innocent state of Link as a child. The player has the chance to understand the controls, talk with NPCs without pressure and gather information about the game world. There will be princess Zelda, Link's childhood friend, who we will follow through Kakariko's forest, a little dungeon where the player will learn the basics about combat with a wood sword and easy enemies as targets.
+ Kakariko village is calm and pacific, it reflects the innocent state of Link as a child. The player has the chance to understand the controls, talk with NPCs without pressure and gather information about the game world. There will be princess Zelda, Link's childhood friend, who we will ain the end of Kakariko's forest, a little dungeon where the player will learn the basics about combat with a wood sword and easy enemies as targets.
 
 When the tutorial has ended, the return to the village will be  more tense: the fog will start to rise, and the music and surrounding tunes will fade. In a dramatic twist, the village will be occupied by Ganon and his soldiers, taking the castle and kidnapping Zelda. Link's uncle will die in battle, giving Link a real sword and his signature hat. Ganon's soldiers will be too hard for Link to defeat, so he will be forced to run away from the town. This way the player is pushed outside his comfort zone, making the journey begin.
 
