@@ -33,7 +33,9 @@ Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.
 #Pickable items  
 These items will have its effect when the player touches them. They drop from defeated enemies, cut bushes, broken pots...
 ###Rupee  
-![](https://zeldawiki.org/images/thumb/d/d9/ALttP_Rupees.png/200px-ALttP_Rupees.png)   
+
+![](http://subirimagen.me/uploads/20170309152832.png)  
+ 
 The currency of the game. Allows to trade objects with vendors. There are 3 types of rupees:  
 Green rupee: Standard currency.    
 Blue rupee: 5 green rupees value.    
