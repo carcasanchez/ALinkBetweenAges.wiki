@@ -16,12 +16,12 @@
  **First zone: Kakariko Village and its forest**  
   
  The game starts with link's uncle telling him the story of the legendary Master Sword. After this scene the player takes control of Link's actions.
-Kakkariko:  
+**Kakkariko**:  
 
 ![](https://i.gyazo.com/2509dfbe942b103662cf056fc26ecfad.png)   
-Forest:  
+**Forest**:  
 
-![](https://i.gyazo.com/d97e530eab2abad25c1e644485076fa6.png)  
+![](https://i.gyazo.com/925b4718038e190b1af43189dc1066f3.png)  
 
  Kakariko village is calm and pacific, it reflects the innocent state of Link as a child. The player has the chance to understand the controls, talk with NPCs without pressure and gather information about the game world. There will be princess Zelda, Link's childhood friend, who we will follow through Kakariko's forest, a little dungeon where the player will learn the basics about combat with a wood sword and easy enemies as targets.
 
