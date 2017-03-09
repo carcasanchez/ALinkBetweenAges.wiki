@@ -15,7 +15,8 @@
 
  **First zone: Kakariko Village and its forest**  
   
- The game starts with link's uncle telling him the story of the legendary Master Sword. After this scene the player takes control of Link's actions.
+ The game starts with link's uncle telling him the story of the legendary Master Sword. After this scene the player takes control of Link's actions.  
+
 **Kakkariko**:  
 
 ![](https://i.gyazo.com/2509dfbe942b103662cf056fc26ecfad.png)   
