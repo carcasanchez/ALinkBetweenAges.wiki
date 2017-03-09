@@ -22,7 +22,10 @@ A pair of soundtracks from other external games will also be introduced into the
 
 The first song will be used for when Link returns to town. This can be heard at the following link:
 
-[Link returns to town](https://www.youtube.com/watch?v=kAf44FHyI8c&app=desktop)
+[Link returns to town](https://www.youtube.com/watch?v=kAf44FHyI8c&app=desktop) 
+
+All these sounds 
+© 2001-2017 Zelda Universe
 
 The other song would be implemented as a theme in the battle against Zelda, and can be found at the following link:
 
