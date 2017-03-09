@@ -34,7 +34,7 @@ Restores stamina bar. Found on chests picks or avaliable to buy for 20 rupees.
 These items will have its effect when the player touches them. They drop from defeated enemies, cut bushes, broken pots...
 ###Rupee  
 
-![](http://subirimagen.me/uploads/20170309152832.png)  
+![](http://subirimagen.me/uploads/20170309160910.png)  
  
 The currency of the game. Allows to trade objects with vendors. There are 3 types of rupees:  
 Green rupee: Standard currency.    
