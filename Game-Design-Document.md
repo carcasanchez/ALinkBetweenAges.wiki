@@ -9,15 +9,15 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/360_controller.svg/450px-360_controller.svg.png)
 
 * <b>Left stick:</b> moves link (8 directions)  
-* <b>Right Stick:</b> orients link (4 directions). If in neutral position, Link will orient automatically with left stick.  
-* <b>Right Bumper:</b> Attacks in the current orientation if rapid touch, spin attack if hold an release.  
-* <b>Left Bumper:</b> Dodges in the current orientation. If neutral, dodges backwards.  
-* <b>Right Trigger:</b> Uses equipped item.   
-* <b>Left Trigger:</b> Changes item.  
-* <b>A:</b> Interacts (picks objects, talks), 'accepts' in menu.   
-* <b>B:</b> 'Cancels' in menu.   
-* <b>Y:</b> Opens map.   
+* <b>Right Stick:</b> Link attacks in the choosen direction (4 directions)
+* <b>Right Bumper:</b> Dodges in the current orientation.  
+* <b>A:</b> Attacks down.   
+* <b>B:</b> Attacks right.   
+* <b>Y:</b> Attacks up. 
+* <b>Y:</b> Attacks left.   
 * <b>Start:</b>Opens pause menu.  
+
+Future commands will be added as soon we add new features.
 
 
 # Game-play Features
