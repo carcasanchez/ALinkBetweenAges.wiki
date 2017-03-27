@@ -34,38 +34,13 @@ Branches other than the default master branch will not be needed. If any team me
 # Version List
 ### Prototype - March 6th
 * **0.1**: Player movement w/ controller and animations
-* **0.2**: Collision detection
-* **0.3**: Player attack
-* **0.4**: Hud
-* **0.5**: 3 enemy units
-* **0.6**: Particles
-* **0.7**: Pickable items
-* **0.8**: First zone Map
-* **0.9**: Player use items
-* **0.10**: Player death
-* **0.11**: Death/Win menu
+* **0.2**: Collision detection, enemy soldier unit, basic IA
+* **0.3**: Gamepad full implementation, pause menu, life and stamina display
+* **0.4**: Three main maps, NPC dialog, player death, change between scenes
 
 ### Alpha I - April 6th
-* **1.0**: In-game menu
-* **1.1**: Dialogues
-* **1.2**: 1 NPC
-* **1.3**: 12 enemy units
-* **1.4**: Second to sixth zone Map
-* **1.5**: Sound effects and background music
-* **1.6**: Movable items
-
-### Alpha II - May 15th
-* **1.7**: Start menu
-* **1.8**: Slot select/creation menu
-* **1.9**: Game slot saving
-* **1.10**: All NPCs
-* **1.11**: All enemy units
-* **1.12**: Final Boss
-* **1.13**: Credits
-
-### Gold - May 29th
-* **2.0**: Missing features
-* **2.1**: Finishing retouches
+* **0.5**:all soldiers implemented, pickable items, spin movement
+* **0.6**:zelda as boss
 
 ***
 
