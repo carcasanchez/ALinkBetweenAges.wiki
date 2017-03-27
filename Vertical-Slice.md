@@ -6,8 +6,10 @@ Young Link moves in four directions, dodges in four directions and attacks with 
 
 Life and stamina system implemented.
 
-HP: 3
-Damage: 1
+|     HP        |   DAMAGE             
+| ------------- | -------------
+|    3          |     1
+
 
 ## Enemies
 
@@ -15,8 +17,10 @@ Green soldier implemented with basic IA. Can cause and recive damage.
 
 ![](https://camo.githubusercontent.com/c4b37009b9a0181cf6aa68f1e9f3945e92416a8e/68747470733a2f2f7a656c646177696b692e6f72672f696d616765732f612f61612f477265656e53776f7264536f6c646965722e706e67)
 
-HP: 2
-Damage: 1
+|     HP        |   DAMAGE             
+| ------------- | -------------
+|    2          |     1
+
 
 ## NPCs
 
