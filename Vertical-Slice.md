@@ -1,3 +1,5 @@
+# Vertical Slice
+
 ## Link
 
 Young Link moves in four directions, dodges in four directions and attacks with normal sword.
@@ -28,7 +30,7 @@ Primitive UI with stamina, life and pause menu (continue and exit game options).
 
 ## Maps
 
-We will implement those maps:
+We will implement this maps:
 
 
 ### Kakariko village
