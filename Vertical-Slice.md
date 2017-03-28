@@ -17,7 +17,9 @@ Initially, the soldiers will patrol the scenary and chase the player if he or sh
 
 ## NPCs
 
-One generic NPC will appear in the initial zone, and the player can talk to him by pressing any of the attack buttons. The NPC will tell him that there were a lot of enemies in the zone, and the player must kill all of them.
+One generic NPC will appear in the initial zone, and the player can talk to him by pressing any of the attack buttons. The NPC will tell him that there were a lot of enemies in the zone, and the player must kill all of them. He tells Link about Zelda being in the forest.
+
+Zelda will appear in the forest, and she will tell you to go to the castle.
 
 
 ## UI
@@ -41,7 +43,7 @@ The player will spawn in front of Link's house and must go to the forest zone. T
 
 ![](https://i.gyazo.com/524e2c68b57a27df0abca55e9f894178.png)
 
-This map is built to show the player our combat system and that explore have rewards. There will be big spaces to combat and trees to settle. You can talk with Zelda.
+This map is built to show the player our combat system and that explore have rewards. There will be big spaces to combat and trees to settle. Zelda is in the deepest zone.
 
 
 ### Outside Castle
