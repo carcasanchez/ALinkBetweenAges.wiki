@@ -2,24 +2,15 @@
 
 ## Link
 
-Young Link moves in four directions, dodges in four directions and attacks with normal sword.
+Link could move in 8 directions and attack in 4. Pressing the right trigger, Link will dodge in the direction he is moving. He will not receive damage when move.
+Also, he will decrease his stamina when attack or dodge. If the stamina reaches 0, Link won't be able to do any of those movements until the stamina recharges enough.
 
-Life and stamina system implemented.
-
-|     HP        |   DAMAGE             
-| ------------- | -------------
-|    3          |     1
-
+Link has three lifes. Every time he gets hit by an enemy, the life will decrease in 1. When life reaches 0, the player will respawn in at the begginig of the game (Link's house).
 
 ## Enemies
 
-Green soldier implemented with basic IA. Can cause and recive damage.
-
-
-
-|     HP        |   DAMAGE             
-| ------------- | -------------
-|    2          |     1
+The only enemy that will appear is a green swordsman soldier. This enemy will try to flank Link and attack it when it is aligned to him.
+Initially, the soldiers will patrol the scenary and chase the player if he or she enters in his hostile radius (200 pixels, aprox).
 
 ![](https://camo.githubusercontent.com/c4b37009b9a0181cf6aa68f1e9f3945e92416a8e/68747470733a2f2f7a656c646177696b692e6f72672f696d616765732f612f61612f477265656e53776f7264536f6c646965722e706e67)
 
@@ -31,7 +22,7 @@ One generic NPC will appear in the initial zone, and the player can talk to him 
 
 ## UI
 
-Primitive UI with stamina, life and pause menu (continue and exit game options).
+Primitive UI with stamina and life display (only numbers) and pause menu (continue and exit game options).
 
 
 ## Maps
