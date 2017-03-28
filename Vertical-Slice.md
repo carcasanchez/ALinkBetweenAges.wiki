@@ -26,7 +26,7 @@ Green soldier implemented with basic IA. Can cause and recive damage.
 
 ## NPCs
 
-Basic NPC implemented with his dialogue.
+One generic NPC will appear in the initial zone, and the player can talk to him by pressing any of the attack buttons. The NPC will tell him that there were a lot of enemies in the zone, and the player must kill all of them.
 
 
 ## UI
