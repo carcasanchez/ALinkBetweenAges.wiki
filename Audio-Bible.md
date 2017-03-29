@@ -89,10 +89,10 @@ Theme 3
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=f0LdIZ8TWYo)
 <br></br><br></br>
 
+Moreover, we will use some new audios recorded with the help of the students of the Music Conservatory of Terrassa.
+
 
 # FX
-
-Moreover, we will use some new audios recorded with the help of the students of the Music Conservatory of Terrassa.
 
 Regarding sound effects on the game, the original FX of the game A Link to the Past will be used, unless during the implementation there is something that does not fit in with the rest of the sounds or the themes playing on the screen and a change is needed.
 
