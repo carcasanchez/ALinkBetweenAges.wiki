@@ -78,6 +78,16 @@ This castle is a straightforward, giant castle. There will be less exploration a
 
 This dark twist is intended to break all illusions of grandeur that the player could have at this point. After defeating her, she will die. This event will create an uneasy feeling in the player, as the Kakariko village is now free, but he is not sharing such joy. The game closes with a half sweet, half bitter sensation.
 
+### Outside Castle
+
+![](https://i.gyazo.com/e477c1b7005a8c8913ce7c3153f75f79.png)
+
+We decided to use the same level design here because It's totally compatible with our gameplay. Yellow rectangle represents a chest and left/right zones are now unaccessible.
+
+### Inside Castle
+
+![](https://i.gyazo.com/568d4b975d90951b14d4443fb7af724c.png)
+
 See more info about Zelda as boss in [her own Wiki page](https://github.com/carcasanchez/TheLinkedProject/wiki/Final-Boss).
 
 
