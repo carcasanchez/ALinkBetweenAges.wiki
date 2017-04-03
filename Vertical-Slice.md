@@ -7,6 +7,8 @@ Also, he will decrease his stamina when attack or dodge. If the stamina reaches 
 
 Link has three lifes. Every time he gets hit by an enemy, the life will decrease in 1. When life reaches 0, the player will respawn in at the begginig of the game (Link's house).
 
+When Link talks with Zelda, she will give him an object that will change Link's age, increasing his stats.
+
 ## Enemies
 
 The only enemy that will appear is a green swordsman soldier. This enemy will try to flank Link and attack it when it is aligned to him.
@@ -17,9 +19,10 @@ Initially, the soldiers will patrol the scenary and chase the player if he or sh
 
 ## NPCs
 
-One generic NPC will appear in the initial zone, and the player can talk to him by pressing any of the attack buttons. The NPC will tell him that there were a lot of enemies in the zone, and the player must kill all of them. He tells Link about Zelda being in the forest.
+There will be 8 NPCs, 7 in Kakariko village and Zelda on Kakariko forest. The player can talk with them by pressing any of the attack buttons. 
+Dialogue system is a non-branche dialogue and some of them will change when the player talks twice with them.
 
-Zelda will appear in the forest, and she will tell you to go to the castle.
+Zelda will appear in the forest, and she will tell you to go to the castle and clear the zone of soldiers.
 
 
 ## UI
