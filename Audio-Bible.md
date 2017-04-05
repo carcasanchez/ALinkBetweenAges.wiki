@@ -19,7 +19,10 @@ On each of the maps there will be a different theme song playing on the backgrou
 The following list details the themes that will be used in each of the maps of the game:
 
 ### 1st Theme - Forest 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=VdoRYSL1cos)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=VdoRYSL1cos) Kokiri Forest
+
+The game’s first dungeon and the only dungeon where Link is presented as a child. Here the player learns combat basics with a wooden sword. The music here is mirthful and the melody shuffles high and low tones joining the character through the first challenge. 
+
 <br></br>
 
 ### 2nd Theme - Kakariko Village
