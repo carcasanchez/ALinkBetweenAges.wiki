@@ -46,10 +46,6 @@ Link's vitality is measured with hearts. He will start the game with 3, and will
 Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half a heart, weaker hits only a fourth, and great attacks an entire heart. The game will end if Link's life reaches zero hearts. After being hit, Link will have 3 seconds of invulnerability to enemy attacks.
 
 
-##Picking objects
-As in the original game, you can pick certain objects (vessels, little rocks, bombs) and throw them with A button. When holding and combined with the left stick, Link will move dynamic objects such as greater rocks or other obstacles.
-
-
 ##Dialog
 As in any Zelda game, when pressed A in front of a NPC you will start a dialog with it. You can't move nor attack while it's taking place.
 
@@ -63,7 +59,7 @@ The player is allowed to save the game in any of the three slots in any moment d
 
 
 ##Swimming
-Link cannot swim. If he falls to the water, he will lose life and reappear on his last position on land.
+Link cannot swim. If he falls to the water, he will lose life and re-appear on his last position on land.
 
 
 ##Vendors
