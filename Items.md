@@ -57,9 +57,6 @@ This objects will give Link new combat movements or a boost in his stats.
 This sword manual will show Link the Charge movement.
 When Link dodges towards, if he hits any enemy, it will be pushed backwards. This doesn't work with heavy enemies.
 
-###The Circular Book
-This sword manual will show Link the Spin movement.
-Holding the attack button, Link will make a circle atack that hits enemies around him. This move costs a high portion of stamine.
 
 ###Pegasus boots 
 Link's maximum stamine is increased in 10.
