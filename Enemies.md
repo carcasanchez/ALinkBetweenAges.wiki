@@ -16,18 +16,6 @@ Slow enemies. Distance attack with stone shot.
 ![](https://zeldawiki.org/images/2/20/StalfosBlue_ALttP.png)   
 This enemies, usually found in caves and deserts, only attack with direct charges. The blue variant dodges sword attacks, the yellow variant throws its head towards Link, and the red variant dodges and throws bones. Instant kill with bombs.
 
-###Bubble
-![](https://zeldawiki.org/images/0/05/AntiFairy_ALttP.png)   
-Undefeatable enemy, moves alongside a specific path. Usually found in caves and temples.
-
-###Babusu
-![](https://zeldawiki.org/images/f/fb/Babusu_ALttP.png)  
-Babusu slippers quickly between wall holes in dungeons. They hit hard, but any attack is enough to defeat them.
-
-
-###Beamos
-![](https://zeldawiki.org/images/5/5d/Beamos_ALttP.png)   
-Undefeatable and static enemy, it shots a light beam towards Link. Also seen in dungeons and ruins.
 
 ###Wizzrove   
 ![](https://zeldawiki.org/images/8/8a/PurpleWizzrobeALttP.png)   
@@ -87,6 +75,20 @@ They move smarter and faster than the rest of the monsters, flanking Link and at
 ###Hinox
 ![](https://zeldawiki.org/images/1/1f/Hinox_ALttP.png)   
 Slow and powerful, this monsters hang in desert areas an throw bombs to Link. Weak to Link's own bombs, they cause a lot of damage in direct contact.
+
+
+###Bubble
+![](https://zeldawiki.org/images/0/05/AntiFairy_ALttP.png)   
+Undefeatable enemy, moves alongside a specific path. Usually found in caves and temples.
+
+###Babusu
+![](https://zeldawiki.org/images/f/fb/Babusu_ALttP.png)  
+Babusu slippers quickly between wall holes in dungeons. They hit hard, but any attack is enough to defeat them.
+
+
+###Beamos
+![](https://zeldawiki.org/images/5/5d/Beamos_ALttP.png)   
+Undefeatable and static enemy, it shots a light beam towards Link. Also seen in dungeons and ruins.
 
 
 ***
