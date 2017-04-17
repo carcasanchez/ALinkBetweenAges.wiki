@@ -41,7 +41,7 @@ The level design makes the player explore and learn the possibilities inside the
  Link's growth will be reflected in the game-play: his stamina decreases slower, and his movements are faster.   
  The scenery is a wild and fertile forest, full of easy monsters. The general tone is a pleasant green that will evolve to rocky lands as the player progresses in the game, making the last part of the wild lands more mountainous. The purpose of the zone is to introduce to the player the exploration part of the game along with a more serious combat.
 
- Due to the rocky obstacles in his way, Link is forced to search alternative paths. Exploring, he finds an old witch living in her lonely house. The witch talks to him about the Master Sword and the power it gives. Here is where the player finds a clear objective on his journey: to take the Master Sword and confront Ganon. She offers to sell him bombs, needed to break the obstacles in front of him to continue to the next area. The player is encouraged to explore the wild lands and get some rupees in order to continue. Moreover, the witch gives the player a boomerang, necessary to open some paths in this area. 
+ Due to the rocky obstacles in his way, Link is forced to search alternative paths. Exploring, he finds an old witch living in her lonely house. The witch talks to him about the Master Sword and the power it gives. Here is where the player finds a clear objective on his journey: to take the Master Sword and confront Ganon. She offers to sell him bombs, needed to break the obstacles in front of him to continue to the next area. The player is encouraged to explore the wild lands and get some rupees in order to continue. 
 
 ***
 
@@ -57,7 +57,7 @@ The level design makes the player explore and learn the possibilities inside the
 
 **Fourth zone: Master Sword Temple**
 
- The temple has a radically different colour palette from the desert, creating intrigue and suspense into the player. In this three-plant dungeon, the player has to use all of the learned strategies and items in order to clear it. The dungeon is full of traps, enemies and puzzles. At the end of the temple, Link will face a hard fight before getting his hands on the Master Sword. After achieving this Link's power increases and the player will be feel more invincible, ready for his revenge.
+ This temple only keeps the Master Sword inside. There's no dungeon nor enemies
 
 ***
 
@@ -74,7 +74,7 @@ We are trying to create a twisted version of the innocent start: a dark, mature 
 
 **Sixth zone: Ganon's Castle** 
   
-This castle is a straightforward, giant castle. There will be less exploration and more combat, with little alternative paths and a very linear game-play. After some rooms, the player will reach the throne hall. Surprisingly, Ganon will be lying on the floor, defeated, and Zelda will be free and angry. The princess will face the player, speaking to him about how he left her alone and did only come back to satisfy hisurge for revenge and take her as Ganon did. Infuriated by years of prison and torture, and influenced by the power of the Dark Master Sword (Ganon's weapon), Zelda places herself as the final boss.
+This castle is a straightforward, giant dungeon. There will be less exploration and more combat, with little alternative paths and a very linear game-play. After some rooms, the player will reach the throne hall. Surprisingly, Ganon will be lying on the floor, defeated, and Zelda will be free and angry. The princess will face the player, speaking to him about how he left her alone and did only come back to satisfy hisurge for revenge and take her as Ganon did. Infuriated by years of prison and torture, and influenced by the power of the Dark Master Sword (Ganon's weapon), Zelda places herself as the final boss.
 
 This dark twist is intended to break all illusions of grandeur that the player could have at this point. After defeating her, she will die. This event will create an uneasy feeling in the player, as the Kakariko village is now free, but he is not sharing such joy. The game closes with a half sweet, half bitter sensation.
 
