@@ -9,8 +9,11 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/360_controller.svg/450px-360_controller.svg.png)
 
 * <b>Left stick:</b> moves link (8 directions)  
-* <b>Right Stick:</b> Link attacks in the choosen direction (4 directions)
+* <b>Right Stick:</b> Link attacks in the choosen direction (4 directions)  
+* <b>Left Bumper:</b> Change between objects.  
+* <b>Left Trigger:</b> Use object in the current orientation.   
 * <b>Right Bumper:</b> Dodges in the current orientation.  
+* <b>Right Trigger:</b> Spin to win.  
 * <b>A:</b> Attacks down.   
 * <b>B:</b> Attacks right.   
 * <b>Y:</b> Attacks up. 
