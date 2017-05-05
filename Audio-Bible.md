@@ -110,7 +110,21 @@ This is the last part of the game, and therefore the music should be against mor
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
 | The Final Boss | Mix of 3 themes  | 5 min 29 s     | yes       | .ogg   |           |         |
 
+
+### 13th Theme - Tense Moment
+
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=sYEN-lEZ-9M)
+
+Used when Soldiers and Ganon makes their appearance
+
+| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | Quality |
+| -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
+| The Final Boss | Mix of 3 themes  | 5 min 29 s     | yes       | .ogg   |           |         |
+
+<br></br>
 <br></br><br></br>
+
+
 
 # FX
 
