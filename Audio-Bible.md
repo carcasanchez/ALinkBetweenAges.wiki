@@ -54,13 +54,10 @@ Now Link has grown as some years have passed. The map is quite linear and theref
 <br></br>
 
 ### 4th Theme - Witch’s house 
-Theme 1 
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=qZqcnfLNDGI)
 
-Theme 2
 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=KNklL2Aa7XE)
 
 This is a key site the game. The player must find an old witch who lives at a lonely house. The witch tells Link all he must know to defeat Ganon and aids him on his quest. Here it’s used dynamic vertical music commingling two melodies bringing out the game’s history. The ambient sound on the level gives a mysterious touch as it contains small bliss and dismal doses altogether. The player needs it to feel the occult vibes that surround the house.
 
@@ -70,65 +67,14 @@ This is a key site the game. The player must find an old witch who lives at a lo
 
 <br></br>
 
-### 5th Theme - Transition to Desert zone 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=7N247Jz4fXI)
 
-This level’s music immerses the player in a flat transitioning terrain where the player must travel through. Apart from encountering and defeating some foes along the way, there’s not much to this place. It’s a very linear scene as it leads to a much more important setting. The music will slowly shift leaving 8-bit tones behind.
 
-| Scenery                    | Theme         | Duration       | Loop      | Format | Frequency | Quality |
-| -------------------------- | ------------- | -------------- | --------- | ------ | --------- | ------- |
-| Transition to Desert zone  | Forest Haven  | Not determined | yes       | .ogg   |           |         |
-
-<br></br>
-
-### 6th Theme - Desert zone
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=p8Qi8qxK-dY)
-
-The melody in this scene is totally different from the previous stage music. On this map you hear a melody with many ups and downs and a quick tempo with different sounds. This is because an important place has been reached in the game and the player must understand it by what tempo and the melody of the ambient music awakens from the previous linearity to the player.
-
-| Scenery      | Theme                | Duration       | Loop      | Format | Frequency | Quality |
-| ------------ | -------------------- | -------------- | --------- | ------ | --------- | ------- |
-| Desert zone  | Dragon Roost Island  | 3 min 35 s     | yes       | .ogg   |           |         |
-
-<br></br>
-
-### 7th Theme - Dunes 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=eHzuQyFgJ2E)
-
-In this map, the dynamic is followed, a tempo of fast music and a melody with many ups and downs, but in this case the music gives a more familiar feeling than the previous one, that is to say it has a touch more intoxicating than the previous melody. This is because each time the character is closer to one of the most important parts of the game. This is a point where the sound change is noticed again and the music is more orchestrated.
-
-| Scenery      | Theme                           | Duration       | Loop      | Format | Frequency | Quality |
-| ------------ | ------------------------------- | -------------- | --------- | ------ | --------- | ------- |
-| Dunes        | Gerudo Valley (theme recorded)  | 2 min          | yes       | .ogg   |           |         |
-
-<br></br>
-
-### 8th Theme - Temple Dungeon Entrance
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=fNDLoncWz30)
-
-It has reached the point where the player will get the key to defeat his enemy, but before arriving at all the protagonist must enter inside the temple to find the sword. The temple is a mysterious place so the melody of the entrance gives the player the feeling that he is about to enter a rather dangerous and lonely place. That's why the melody has many bass tones and sounds are used that give you a sense of uncertainty and danger. Before entering the tempo the player must find an arc in this zone.
-
-| Scenery                  | Theme               | Duration       | Loop      | Format | Frequency | Quality |
-| ------------------------ | ------------------- | -------------- | --------- | ------ | --------- | ------- |
-| Temple Dungeon Entrance  | Stone Tower Temple  | 3 min 28 s     | yes       | .ogg   |           |         |
-
-<br></br>
-
-### 9th Theme - Dungeon 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=5j_fW_-kJig)
-
-Inside the temple sounds a music orchestrated with strident sounds that give information of the difficulty and the dangerous thing that the place. Besides the melody, is accompanied by changes in the colour palette on the map, because it gives even more sense of intrigue and suspense. In this dungeon the player must overcome a followed by puzzles and enemies very dangerous to obtain the power that so much craves.
-
-| Scenery      | Theme           | Duration       | Loop      | Format | Frequency | Quality |
-| ------------ | --------------- | -------------- | --------- | ------ | --------- | ------- |
-| Dungeon      | Death Mountain  | 1 min 52 s     | yes       | .ogg   |           |         |
-
-<br></br>
-
-### 10th Theme - Master Sword 
+### 5th Theme - Master Sword 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=EzMTKN4cKm0)
 
 The song that sounds when it obtains the master sword, goes in growing to emphasize that something has been obtained very valuable for the personage and important for the game.
+
+(Probablemente este bien buscar algo mas ominoso y solemne, pero esta vale)
 
 | Scenery       | Theme         | Duration       | Loop      | Format | Frequency | Quality |
 | ------------- | ------------- | -------------- | --------- | ------ | --------- | ------- |
@@ -136,16 +82,17 @@ The song that sounds when it obtains the master sword, goes in growing to emphas
 
 <br></br>
 
-### 11th Theme - Castle
+### 6th Theme - Kakariko Destroyed/Castle
 Theme 1
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=JyaWwq4CfTk)
 
 Theme 2
 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=CbTI_Bzy29I)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=kAf44FHyI8c)
 
 The main character has almost reached the end of the game, and the melodies are fully orchestrated. In this scenario will be used vertical dynamic music mixing two melodies that give a touch of darkness and evil to this part of the game. Music is very important in the castle, since the player must understand that it is a very dangerous place, with a high difficulty and you should note that it is getting closer to the final boss. Interlaced melodies give extra stress to this part of the game.
+
 
 | Scenery      | Theme            | Duration       | Loop      | Format | Frequency | Quality |
 | ------------ | ---------------- | -------------- | --------- | ------ | --------- | ------- |
@@ -155,17 +102,7 @@ The main character has almost reached the end of the game, and the melodies are 
 
 ### 12th Theme - The Final Boss
 
-Theme 1
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=OJSiaf9m55s&app=desktop)
-
-Theme 2
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=stWae6r7Blw)
-
-Theme 3
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=f0LdIZ8TWYo)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=H4aRbiTMBUE)
 
 This is the last part of the game, and therefore the music should be against more chaotic and better apocalyptic. In other words, many ups and downs, with songs in the background of the melody, must give a feeling of perdition and impotence. The character in this part of the game observes how his beloved has become a being fed by pain and thirst for revenge, so he must stop it. For the protagonist is a very painful situation and difficult for it the music must transmit this pain and anguish to the player. In this case to give these feelings will be used vertical dynamic music with three melodies that have been chosen by the feelings they transmit. In addition to being orchestrated melodies convey better the feelings that you want the player.
 
