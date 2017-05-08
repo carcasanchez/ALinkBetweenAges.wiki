@@ -21,9 +21,8 @@ Incredibly durable and strong enemy, but slow. Weak to arrow shot. 10 lifes. Bec
 ## Soldiers
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
  
-The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle). They move faster than normal enemies, flaking Link and making onslaughts against him. 
-Green soldiers HP: 3.
-
+The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle). They move faster than normal enemies, flaking Link and making onslaughts against him.    
+Green soldiers HP: 3.    
 Red soldiers HP: 4.
 
 
