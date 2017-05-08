@@ -2,10 +2,10 @@
 Player can use these items when he decides. The HUD will show the current equipped item. Pressing the Left trigger will equip the next item in the list. Press the Left Bumper to use the equipped item.
 
 ### Bow  
-A explorer will bring it to Link in the beginning of the Wild Area. Allows to make a new way of combat and add variations to the puzzles and game flow. Does 1 point damage. You have a limit of 99 arrows.
+Link will carry it after returning to the Kakariko Village. Does 1 point damage. You have a limit of 99 arrows.
 
-### Bomb  
-A bomb that explodes and does 6 damage in area (but only one to Link). Allows to break stones and open hidden paths. You can buy 5 units for 15 rupees or find it on chests and drops from enemies. You have limited bombs.
+### Bomb Sac  
+Allows Link to put a bomb at his feets. A bomb that explodes and does 6 damage in area (but only one to Link). Allows to break stones and open hidden paths. As the bow, Link will have it with himself after returning to Kakariko. You have limited bombs.
 
 ### Life Potion  
 Restores 3 heart points. You can pick It from chests or buy It for 40 rupees to the witch.  
@@ -36,11 +36,11 @@ Hearts will recover 1 life point when collected.
 
 ### Arrow  
 
-Used to shot with the bow. You can buy 5 units for 10 rupees to the witch.
+Used to shot with the bow. 
 
 ### Bomb drop
 
-This will increase your bomb cuantity. You can buy 5 units for 40 rupees to the witch.
+This will increase your bomb cuantity.
 
 ### Key
 
