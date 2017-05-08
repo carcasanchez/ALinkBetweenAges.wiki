@@ -9,3 +9,6 @@
 
 ### Enemies
 All implemented enemies are detailed in [this page](https://github.com/carcasanchez/TheLinkedProject/wiki/Enemies)
+
+### Final Boss
+Zelda as boss at the end of the game. See the details in [this page](https://github.com/carcasanchez/TheLinkedProject/wiki/Final-Boss)
