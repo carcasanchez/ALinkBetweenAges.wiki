@@ -105,18 +105,18 @@ This is the last part of the game, and therefore the music should be against mor
 
 | Scenery        | Theme            | Duration       | Loop      | Format | Frequency | 
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
-| The Final Boss | Mix of 3 themes  | 37 s           | yes       | .wav   | 44100 Hz  |         
+| The Final Boss | Emil Karma       | 37 s           | yes       | .wav   | 44100 Hz  |         
 
 
 ### 13th Theme - Tense Moment
 
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=sYEN-lEZ-9M)
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=orHrAEU-W84&t=10s)
 
 Used when Soldiers and Ganon makes their appearance
 
-| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | 
-| -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
-| The Final Boss | Mix of 3 themes  | 47 s           | yes       | .wav   |  44100 Hz |         
+| Scenery        | Theme                    | Duration       | Loop      | Format | Frequency | 
+| -------------- | ------------------------ | -------------- | --------- | ------ | --------- | 
+| The Final Boss | Police Station, Main Hall| 47 s           | yes       | .wav   |  44100 Hz |         
 
 <br></br>
 <br></br><br></br>
