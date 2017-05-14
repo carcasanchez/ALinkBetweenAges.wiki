@@ -25,7 +25,7 @@ The game’s first dungeon and the only dungeon where Link is presented as a chi
 
 | Scenery       | Theme         | Duration      | Loop      | Format | Frequency | Quality |
 | ------------- | ------------- | ------------- | --------- | ------ | --------- | ------- |
-| Forest        | Kokiri Forest | 1 min 33 s    | yes       | .ogg   |           |         |
+| Forest        | Kokiri Forest | 41 s          | yes       | .wav   |           |         |
 
 <br></br>
 
@@ -38,7 +38,7 @@ On the later version of Kakariko after the dungeon, the melody vanishes giving p
 
 | Scenery          | Theme            | Duration      | Loop      | Format | Frequency | Quality |
 | ---------------- | ---------------- | ------------- | --------- | ------ | --------- | ------- |
-| Kakariko Village | Kakariko Village | 2 min 12 s    | yes       | .ogg   |           |         |
+| Kakariko Village | Kakariko Village | 1 min 01 s    | yes       | .wav   |           |         |
 
 <br></br>
 
@@ -49,7 +49,7 @@ Now Link has grown as some years have passed. The map is quite linear and theref
 
 | Scenery    | Theme            | Duration      | Loop      | Format | Frequency | Quality |
 | ---------- | ---------------- | ------------- | --------- | ------ | --------- | ------- |
-| Green Zone | Overworld        | 1 min 7 s     | yes       | .ogg   |           |         |
+| Green Zone | Overworld        |  35 s         | yes       | .wav   |           |         |
 
 <br></br>
 
@@ -63,7 +63,7 @@ This is a key site the game. The player must find an old witch who lives at a lo
 
 | Scenery        | Theme              | Duration      | Loop      | Format | Frequency | Quality |
 | -------------- | ------------------ | ------------- | --------- | ------ | --------- | ------- |
-| Witch's house  | Kotake and Koume’s | 1 min         | yes       | .ogg   |           |         |
+| Witch's house  | Kotake and Koume’s | 35 s          | yes       | .wav   |           |         |
 
 <br></br>
 
@@ -78,7 +78,7 @@ The song that sounds when it obtains the master sword, goes in growing to emphas
 
 | Scenery       | Theme         | Duration       | Loop      | Format | Frequency | Quality |
 | ------------- | ------------- | -------------- | --------- | ------ | --------- | ------- |
-| Master Sword  | Master Sword  | 24 s           | no        | .ogg   |           |         |
+| Master Sword  | Master Sword  | 24 s           | no        | .wav   |           |         |
 
 <br></br>
 
@@ -96,7 +96,7 @@ The main character has almost reached the end of the game, and the melodies are 
 
 | Scenery      | Theme            | Duration       | Loop      | Format | Frequency | Quality |
 | ------------ | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| Castle       | Mix of 2 themes  | 5 min 29 s     | yes       | .ogg   |           |         |
+| Castle       | Mix of 2 themes  | 51 s           | yes       | .wav   |           |         |
 
 <br></br>
 
@@ -108,7 +108,7 @@ This is the last part of the game, and therefore the music should be against mor
 
 | Scenery        | Theme            | Duration       | Loop      | Format | Frequency | Quality |
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| The Final Boss | Mix of 3 themes  | 5 min 29 s     | yes       | .ogg   |           |         |
+| The Final Boss | Mix of 3 themes  | 37 s           | yes       | .wav   |           |         |
 
 
 ### 13th Theme - Tense Moment
@@ -119,7 +119,7 @@ Used when Soldiers and Ganon makes their appearance
 
 | Scenery        | Theme            | Duration       | Loop      | Format | Frequency | Quality |
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| The Final Boss | Mix of 3 themes  | 5 min 29 s     | yes       | .ogg   |           |         |
+| The Final Boss | Mix of 3 themes  | 47 s           | yes       | .wav   |           |         |
 
 <br></br>
 <br></br><br></br>
