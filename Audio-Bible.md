@@ -23,9 +23,9 @@ The following list details the themes that will be used in each of the maps of t
 
 The game’s first dungeon and the only dungeon where Link is presented as a child. Here the player learns combat basics with a wooden sword. The music here is mirthful and the melody shuffles high and low tones joining the character through the first challenge. 
 
-| Scenery       | Theme         | Duration      | Loop      | Format | Frequency | Quality |
-| ------------- | ------------- | ------------- | --------- | ------ | --------- | ------- |
-| Forest        | Kokiri Forest | 41 s          | yes       | .wav   |           |         |
+| Scenery       | Theme         | Duration      | Loop      | Format | Frequency | 
+| ------------- | ------------- | ------------- | --------- | ------ | --------- |
+| Forest        | Kokiri Forest | 41 s          | yes       | .wav   |  44100 Hz |         
 
 <br></br>
 
@@ -36,9 +36,9 @@ Kakariko is a quiet and calm place pondering on Link’s innocence. The player c
 
 On the later version of Kakariko after the dungeon, the melody vanishes giving place to a dismal and baleful adding drama to the site as Ganon attacks the village and sieges the castle. Link is forced to leave.
 
-| Scenery          | Theme            | Duration      | Loop      | Format | Frequency | Quality |
-| ---------------- | ---------------- | ------------- | --------- | ------ | --------- | ------- |
-| Kakariko Village | Kakariko Village | 1 min 01 s    | yes       | .wav   |           |         |
+| Scenery          | Theme            | Duration      | Loop      | Format | Frequency | 
+| ---------------- | ---------------- | ------------- | --------- | ------ | --------- | 
+| Kakariko Village | Kakariko Village | 1 min 01 s    | yes       | .wav   |  44100 Hz |        
 
 <br></br>
 
@@ -47,9 +47,9 @@ On the later version of Kakariko after the dungeon, the melody vanishes giving p
 
 Now Link has grown as some years have passed. The map is quite linear and therefore the music is more shallow compared to the previous tracks; although, the melody gives the feeling of a brand new adventure encourages the player to partake in it. This way the player can empathize with Link as he’s forced to wander aimlessly. The music is still 8-bit though it starts to mix with orchestral.
 
-| Scenery    | Theme            | Duration      | Loop      | Format | Frequency | Quality |
-| ---------- | ---------------- | ------------- | --------- | ------ | --------- | ------- |
-| Green Zone | Overworld        |  35 s         | yes       | .wav   |           |         |
+| Scenery    | Theme            | Duration      | Loop      | Format | Frequency | 
+| ---------- | ---------------- | ------------- | --------- | ------ | --------- | 
+| Green Zone | Overworld        |  35 s         | yes       | .wav   | 44100 Hz  |         
 
 <br></br>
 
@@ -61,9 +61,9 @@ Now Link has grown as some years have passed. The map is quite linear and theref
 
 This is a key site the game. The player must find an old witch who lives at a lonely house. The witch tells Link all he must know to defeat Ganon and aids him on his quest. Here it’s used dynamic vertical music commingling two melodies bringing out the game’s history. The ambient sound on the level gives a mysterious touch as it contains small bliss and dismal doses altogether. The player needs it to feel the occult vibes that surround the house.
 
-| Scenery        | Theme              | Duration      | Loop      | Format | Frequency | Quality |
-| -------------- | ------------------ | ------------- | --------- | ------ | --------- | ------- |
-| Witch's house  | Kotake and Koume’s | 35 s          | yes       | .wav   |           |         |
+| Scenery        | Theme              | Duration      | Loop      | Format | Frequency | 
+| -------------- | ------------------ | ------------- | --------- | ------ | --------- | 
+| Witch's house  | Kotake and Koume’s | 35 s          | yes       | .wav   | 44100 Hz  |         
 
 <br></br>
 
@@ -76,9 +76,9 @@ The song that sounds when it obtains the master sword, goes in growing to emphas
 
 (Probablemente este bien buscar algo mas ominoso y solemne, pero esta vale)
 
-| Scenery       | Theme         | Duration       | Loop      | Format | Frequency | Quality |
-| ------------- | ------------- | -------------- | --------- | ------ | --------- | ------- |
-| Master Sword  | Master Sword  | 24 s           | no        | .wav   |           |         |
+| Scenery       | Theme         | Duration       | Loop      | Format | Frequency | 
+| ------------- | ------------- | -------------- | --------- | ------ | --------- | 
+| Master Sword  | Master Sword  | 24 s           | no        | .wav   |  44100 Hz |         
 
 <br></br>
 
@@ -94,9 +94,9 @@ Theme 2
 The main character has almost reached the end of the game, and the melodies are fully orchestrated. In this scenario will be used vertical dynamic music mixing two melodies that give a touch of darkness and evil to this part of the game. Music is very important in the castle, since the player must understand that it is a very dangerous place, with a high difficulty and you should note that it is getting closer to the final boss. Interlaced melodies give extra stress to this part of the game.
 
 
-| Scenery      | Theme            | Duration       | Loop      | Format | Frequency | Quality |
-| ------------ | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| Castle       | Mix of 2 themes  | 51 s           | yes       | .wav   |           |         |
+| Scenery      | Theme            | Duration       | Loop      | Format | Frequency | 
+| ------------ | ---------------- | -------------- | --------- | ------ | --------- | 
+| Castle       | Mix of 2 themes  | 51 s           | yes       | .wav   |  44100 Hz |         
 
 <br></br>
 
@@ -106,9 +106,9 @@ The main character has almost reached the end of the game, and the melodies are 
 
 This is the last part of the game, and therefore the music should be against more chaotic and better apocalyptic. In other words, many ups and downs, with songs in the background of the melody, must give a feeling of perdition and impotence. The character in this part of the game observes how his beloved has become a being fed by pain and thirst for revenge, so he must stop it. For the protagonist is a very painful situation and difficult for it the music must transmit this pain and anguish to the player. In this case to give these feelings will be used vertical dynamic music with three melodies that have been chosen by the feelings they transmit. In addition to being orchestrated melodies convey better the feelings that you want the player.
 
-| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | Quality |
-| -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| The Final Boss | Mix of 3 themes  | 37 s           | yes       | .wav   |           |         |
+| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | 
+| -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
+| The Final Boss | Mix of 3 themes  | 37 s           | yes       | .wav   | 44100 Hz  |         
 
 
 ### 13th Theme - Tense Moment
@@ -117,9 +117,9 @@ This is the last part of the game, and therefore the music should be against mor
 
 Used when Soldiers and Ganon makes their appearance
 
-| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | Quality |
-| -------------- | ---------------- | -------------- | --------- | ------ | --------- | ------- |
-| The Final Boss | Mix of 3 themes  | 47 s           | yes       | .wav   |           |         |
+| Scenery        | Theme            | Duration       | Loop      | Format | Frequency | 
+| -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
+| The Final Boss | Mix of 3 themes  | 47 s           | yes       | .wav   |  44100 Hz |         
 
 <br></br>
 <br></br><br></br>
