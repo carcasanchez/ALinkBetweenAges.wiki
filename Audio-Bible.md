@@ -87,16 +87,13 @@ Theme 1
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=JyaWwq4CfTk)
 
-Theme 2
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=kAf44FHyI8c)
 
 The main character has almost reached the end of the game, and the melodies are fully orchestrated. In this scenario will be used vertical dynamic music mixing two melodies that give a touch of darkness and evil to this part of the game. Music is very important in the castle, since the player must understand that it is a very dangerous place, with a high difficulty and you should note that it is getting closer to the final boss. Interlaced melodies give extra stress to this part of the game.
 
 
 | Scenery      | Theme            | Duration       | Loop      | Format | Frequency | 
 | ------------ | ---------------- | -------------- | --------- | ------ | --------- | 
-| Castle       | Mix of 2 themes  | 51 s           | yes       | .wav   |  44100 Hz |         
+| Castle       |Lord of the Castle| 51 s           | yes       | .wav   |  44100 Hz |         
 
 <br></br>
 
