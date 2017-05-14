@@ -97,7 +97,7 @@ The main character has almost reached the end of the game, and the melodies are 
 
 <br></br>
 
-### 12th Theme - The Final Boss
+### 7th Theme - The Final Boss
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=H4aRbiTMBUE)
 
@@ -108,7 +108,7 @@ This is the last part of the game, and therefore the music should be against mor
 | The Final Boss | Emil Karma       | 37 s           | yes       | .wav   | 44100 Hz  |         
 
 
-### 13th Theme - Tense Moment
+### 8th Theme - Tense Moment
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=orHrAEU-W84&t=10s)
 
