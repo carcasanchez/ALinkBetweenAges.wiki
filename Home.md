@@ -35,7 +35,7 @@ With all of this ingredients in the mix, expect an over-the-top final battle.
 | Art & Sound   | [Tere Miranda](https://github.com/Sunleys)| [Art Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Art-Bible) / [Audio Bible](https://github.com/carcasanchez/TheLinkedProject/wiki/Audio-Bible) |
 | Code          | [Rubén Sardón](https://github.com/cumus)| [Tech Document](https://github.com/carcasanchez/TheLinkedProject/wiki/Tech-Document)  |
 | QA            | [Isabel Lammens](https://github.com/ilammens)| [QA Plan](https://github.com/carcasanchez/TheLinkedProject/wiki/QA-Plan)|
-| Design        | [Fran Ruiz](https://github.com/ValencianoFran)| [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document) | 
+| Design        | [Fran Ruiz](https://github.com/botttos)| [GDD](https://github.com/carcasanchez/TheLinkedProject/wiki/Game-Design-Document) | 
 | UI            | [Èric Solà](https://github.com/HeladodePistacho)| [UI Document](https://github.com/carcasanchez/TheLinkedProject/wiki/UI-Document) |  
 
  
