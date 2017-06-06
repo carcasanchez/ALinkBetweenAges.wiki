@@ -16,7 +16,7 @@ Attacks:
 * Frontal slash and stab: two different forms of sword attacks (similar to Link ones)
 * Spin attack: Zelda rolls all over the field with a similar movement to Link's spin atack. She is invulnerable during this.
 * Teleport to Link if he goes too far from her.
- Life: 10. When life reaches 0, the third phase begins.
+Life: 10 hp.
 
 ### Third phase
  The pattern is the same, but she is quicker, and her attack ratio increases.
