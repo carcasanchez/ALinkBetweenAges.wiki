@@ -155,8 +155,6 @@ Other extra sound effects and music that are going to be used in the game can be
 All sounds are tagged with key words so they are easy to identify. 
 
 
-Moreover, we will use some new audios recorded with the help of the students of the Music Conservatory of Terrassa.
-
 <br><br><br><br>
 
 
