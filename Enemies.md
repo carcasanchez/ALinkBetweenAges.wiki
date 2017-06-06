@@ -1,5 +1,5 @@
 # Enemy Units
-There will be three main enemy types, each one with his own attack and behaviour pattern: monsters, soldiers and the Final Boss
+There will be three main enemy types, each one with his own attack and behaviour pattern: monsters, soldiers and the Final Boss.
 
 ### Tektite   
 ![](https://zeldawiki.org/images/e/e1/BlueTektiteALttP.png)   
@@ -21,7 +21,7 @@ Incredibly durable and strong enemy, but slow. Weak to arrow shot. 10 lifes. Bec
 ## Soldiers
 ![](https://zeldawiki.org/images/a/aa/GreenSwordSoldier.png)  ![](https://zeldawiki.org/images/f/f0/BowSoldier.png)
  
-The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle). They move faster than normal enemies, flaking Link at least one time and make onslaughts against him. Recoils if get damaged   
+The evil forces, minor appearance than the monsters, but very hard enemies. They appear in the final area (the castle). They move faster than normal enemies, flaking Link at least one time and make onslaughts against him. Recoils if get damaged.   
 Green soldiers HP: 3.    
 Red soldiers HP: 4.
 
