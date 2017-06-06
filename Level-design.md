@@ -31,7 +31,7 @@ The level design makes the player explore and learn the possibilities inside the
 
 
 
-**Fifth zone: Return to Kakariko**  
+**Second zone: Return to Kakariko**  
 
 After a temporal ellipsis, we find an adult and tough Link ready to break his way in into the occupied Kakariko village. 
 The weather is stormy and rainy, and the poor destroyed town creates a dark atmosphere. At the sight of Link's hometown in a decrepit way it is intended to increase his thirst for revenge. With the Master Sword, the soldiers are no more a threat to Link.
@@ -42,7 +42,7 @@ We are trying to create a twisted version of the innocent start: a dark, mature 
 
 ***
 
-**Sixth zone: Ganon's Castle** 
+**Third zone: Ganon's Castle** 
   
 This castle is a straightforward, giant dungeon. There will be less exploration and more combat, with little alternative paths and a very linear game-play. After some rooms, the player will reach the throne hall. Surprisingly, Ganon will be lying on the floor, defeated, and Zelda will be free and angry. The princess will face the player, speaking to him about how he left her alone and did only come back to satisfy hisurge for revenge and take her as Ganon did. Infuriated by years of prison and torture, and influenced by the power of the Dark Master Sword (Ganon's weapon), Zelda places herself as the final boss.
 
