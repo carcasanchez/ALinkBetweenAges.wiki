@@ -18,7 +18,19 @@ On each of the maps there will be a different theme song playing on the backgrou
 
 The following list details the themes that will be used in each of the maps of the game:
 
-### 1st Theme - Forest 
+### 1st Theme - Intro
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=9P4kjROkn8I) Original theme
+
+[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kMGgzLVBoeGpFUjg/view?usp=sharing) Modified theme
+
+
+| Scenery    | Theme                    | Duration      | Loop      | Format | Frequency | 
+| ---------- | ------------------------ | ------------- | --------- | ------ | --------- | 
+| Intro      | Forgotten City from RiME |  1 min 09 s   | yes       | .ogg   | 44100 Hz  |         
+
+<br></br>
+
+### 2nd Theme - Forest 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=VdoRYSL1cos) Original theme
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kRm85M1J3Uk9zb1k/view?usp=sharing) Modified theme
@@ -28,11 +40,11 @@ The game’s first dungeon and the only dungeon where Link is presented as a chi
 
 | Scenery       | Theme         | Duration      | Loop      | Format | Frequency | 
 | ------------- | ------------- | ------------- | --------- | ------ | --------- |
-| Forest        | Kokiri Forest | 41 s          | yes       | .wav   |  44100 Hz |         
+| Forest        | Kokiri Forest | 41 s          | yes       | .ogg   |  44100 Hz |         
 
 <br></br>
 
-### 2nd Theme - Kakariko Village
+### 3rd Theme - Kakariko Village
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/kakariko_village.mp3) Original theme
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kRFZreFV4Z0UyRVk/view?usp=sharing) Modified theme
@@ -43,40 +55,11 @@ On the later version of Kakariko after the dungeon, the melody vanishes giving p
 
 | Scenery          | Theme            | Duration      | Loop      | Format | Frequency | 
 | ---------------- | ---------------- | ------------- | --------- | ------ | --------- | 
-| Kakariko Village | Kakariko Village | 1 min 01 s    | yes       | .wav   |  44100 Hz |        
+| Kakariko Village | Kakariko Village | 1 min 01 s    | yes       | .ogg   |  44100 Hz |        
 
 <br></br>
 
-### 3rd Theme - Green zone
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](http://zeldauniverse.s3.amazonaws.com/soundtracks/alinktothepastost/overworld.mp3) Original theme
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kcFFtSDZ3bHQ4ODA/view?usp=sharing) Modified theme
-
-Now Link has grown as some years have passed. The map is quite linear and therefore the music is more shallow compared to the previous tracks; although, the melody gives the feeling of a brand new adventure encourages the player to partake in it. This way the player can empathize with Link as he’s forced to wander aimlessly. The music is still 8-bit though it starts to mix with orchestral.
-
-| Scenery    | Theme            | Duration      | Loop      | Format | Frequency | 
-| ---------- | ---------------- | ------------- | --------- | ------ | --------- | 
-| Green Zone | Overworld        |  35 s         | yes       | .wav   | 44100 Hz  |         
-
-<br></br>
-
-### 4th Theme - Witch’s house 
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=qZqcnfLNDGI) Original theme
-
-[<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kOS1weEJrWTRUeXc/view?usp=sharing) Modified theme
-
-This is a key site the game. The player must find an old witch who lives at a lonely house. The witch tells Link all he must know to defeat Ganon and aids him on his quest. Here it’s used dynamic vertical music commingling two melodies bringing out the game’s history. The ambient sound on the level gives a mysterious touch as it contains small bliss and dismal doses altogether. The player needs it to feel the occult vibes that surround the house.
-
-| Scenery        | Theme              | Duration      | Loop      | Format | Frequency | 
-| -------------- | ------------------ | ------------- | --------- | ------ | --------- | 
-| Witch's house  | Kotake and Koume’s | 35 s          | yes       | .wav   | 44100 Hz  |         
-
-<br></br>
-
-
-
-### 5th Theme - Master Sword 
+### 4th Theme - Master Sword 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=EzMTKN4cKm0) Original theme
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://drive.google.com/file/d/0BxckAI21m37kRWdoYm1zNTNnSkE/view?usp=sharing) Modified theme
@@ -87,12 +70,11 @@ The song that sounds when it obtains the master sword, goes in growing to emphas
 
 | Scenery       | Theme         | Duration       | Loop      | Format | Frequency | 
 | ------------- | ------------- | -------------- | --------- | ------ | --------- | 
-| Master Sword  | Master Sword  | 24 s           | no        | .wav   |  44100 Hz |         
+| Master Sword  | Master Sword  | 24 s           | no        | .ogg   |  44100 Hz |         
 
 <br></br>
 
-### 6th Theme - Kakariko Destroyed/Castle
-Theme 1
+### 5th Theme - Kakariko Destroyed/Castle
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=JyaWwq4CfTk) Original theme
 
@@ -103,11 +85,11 @@ The main character has almost reached the end of the game, and the melodies are 
 
 | Scenery      | Theme            | Duration       | Loop      | Format | Frequency | 
 | ------------ | ---------------- | -------------- | --------- | ------ | --------- | 
-| Castle       |Lord of the Castle| 51 s           | yes       | .wav   |  44100 Hz |         
+| Castle       |Lord of the Castle| 51 s           | yes       | .ogg   |  44100 Hz |         
 
 <br></br>
 
-### 7th Theme - The Final Boss
+### 6th Theme - The Final Boss
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=H4aRbiTMBUE) Original theme
 
@@ -117,10 +99,10 @@ This is the last part of the game, and therefore the music should be against mor
 
 | Scenery        | Theme            | Duration       | Loop      | Format | Frequency | 
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
-| The Final Boss | Emil Karma       | 37 s           | yes       | .wav   | 44100 Hz  |         
+| The Final Boss | Emil Karma       | 37 s           | yes       | .ogg   | 44100 Hz  |         
 
 
-### 8th Theme - Tense Moment
+### 7th Theme - Tense Moment
 
 [<img src="http://subirimagen.me/uploads/20170309155001.png">](https://www.youtube.com/watch?v=orHrAEU-W84&t=10s) Original theme 
 
@@ -130,7 +112,7 @@ Used when Soldiers and Ganon makes their appearance
 
 | Scenery        | Theme                    | Duration       | Loop      | Format | Frequency | 
 | -------------- | ------------------------ | -------------- | --------- | ------ | --------- | 
-| The Final Boss | Police Station, Main Hall| 47 s           | yes       | .wav   |  44100 Hz |         
+| The Final Boss | Police Station, Main Hall| 47 s           | yes       | .ogg   |  44100 Hz |         
 
 <br></br>
 <br></br><br></br>
