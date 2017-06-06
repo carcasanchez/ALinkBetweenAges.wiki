@@ -101,6 +101,7 @@ This is the last part of the game, and therefore the music should be against mor
 | -------------- | ---------------- | -------------- | --------- | ------ | --------- | 
 | The Final Boss | Emil Karma       | 37 s           | yes       | .ogg   | 44100 Hz  |         
 
+<br></br>
 
 ### 7th Theme - Tense Moment
 
