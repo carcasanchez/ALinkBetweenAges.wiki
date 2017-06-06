@@ -95,7 +95,7 @@ This is the production order. We will start the development from above. In case 
 
 There are are a big part of the project that we couldn't produce because there was no time for it. Here is a concept design of how WildLands map would be:
 
-![](https://i.gyazo.com/51b488c94b9f557242ad3b2acde3dc96.png)
+![](https://i.gyazo.com/a035d12dfb9adab75c6e6fdef23eef42.png)
 
 
 [Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Items)
