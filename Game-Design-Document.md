@@ -20,7 +20,6 @@
 * <b>X:</b> Attacks left.   
 * <b>Start:</b>Opens pause menu.  
 
-Future commands will be added as soon we add new features.
 
 
 # Game-play Features
