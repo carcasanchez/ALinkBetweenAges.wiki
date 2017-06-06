@@ -74,7 +74,7 @@ Player must cover behind pillars to avoid Zelda's arrows.
 See more info about Zelda as boss in [her own Wiki page](https://github.com/carcasanchez/TheLinkedProject/wiki/Final-Boss).
 
 
-#Content priority - Development order
+# Content priority - Development order
 
 This is the production order. We will start the development from above. In case of need, we will cut the content figuring in the lower side of the list.
 
@@ -89,5 +89,6 @@ This is the production order. We will start the development from above. In case 
 * Desert area (with bow)
 
 ***
+
 
 [Next >](https://github.com/carcasanchez/TheLinkedProject/wiki/Items)
