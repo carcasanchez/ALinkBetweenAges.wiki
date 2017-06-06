@@ -1,9 +1,3 @@
-#Maps and their explanation  
-*IMAGES MADE TO ORIENT ARTISTS, NOT A FINAL MAP NOR SPRITES*  
-
-![](https://i.gyazo.com/cbdfb44c47b7118af84730af22b88c88.png)  
-
-
 # Game Flow
  The level design and story will be different in our project. The player can only access to certain zones depending on the act and his progression on the game. The levels follow a classic pattern: the Hero's Journey, with an increasing emotional curve. Also, due to the mechanical changes, the map will be slightly more wide than the original ones.
 
@@ -15,11 +9,14 @@
 
  **First zone: Kakariko Village and its forest**  
   
- The game starts with link's uncle telling him the story of the legendary Master Sword. After this scene the player takes control of Link's actions.  
+ The game starts with link's uncle telling him that he must go to look Zelda, but first he should go to the shop (We show shop mechanics to the player and rupees have sense). After this scene the player takes control of Link's actions.  
 
 **Kakkariko**:  
 
 ![](https://i.gyazo.com/2509dfbe942b103662cf056fc26ecfad.png)   
+
+The map is distributed to make the player explore the most area as possible, with the intention of connect with the ambient, speak with NPCs and remember this Kakariko.
+
 **Forest**:  
 
 ![](https://i.gyazo.com/925b4718038e190b1af43189dc1066f3.png)  
@@ -32,43 +29,16 @@ The level design makes the player explore and learn the possibilities inside the
 
 ***
 
-**Second zone: wild lands and mountains**  
 
- Some years have passed, and the player finds a more mature Link wandering in the wild lands. The scenery is more hostile here, and Link is being followed by Ganon's soldiers, making the player feel uneasy as a fugitive. The wild lands are quite linear, with a tendency to advance towards the east. However, as the player progresses, he will find alternative paths and heights to explore. 
-
-![](https://fotos.subefotos.com/d2b4f03319a71a22a0dfebbc7584756do.png)  
- 
- Link's growth will be reflected in the game-play: his stamina decreases slower, and his movements are faster.   
- The scenery is a wild and fertile forest, full of easy monsters. The general tone is a pleasant green that will evolve to rocky lands as the player progresses in the game, making the last part of the wild lands more mountainous. The purpose of the zone is to introduce to the player the exploration part of the game along with a more serious combat.
-
- Due to the rocky obstacles in his way, Link is forced to search alternative paths. Exploring, he finds an old witch living in her lonely house. The witch talks to him about the Master Sword and the power it gives. Here is where the player finds a clear objective on his journey: to take the Master Sword and confront Ganon. She offers to sell him bombs, needed to break the obstacles in front of him to continue to the next area. The player is encouraged to explore the wild lands and get some rupees in order to continue. 
-
-***
-
-**Third zone: desert** 
- 
- The third zone is a wild open desert with some powerful enemies. The exploration here is very less guided and more dangerous, since the payer has faced the concept in the previous area.   
-
-![](https://fotos.subefotos.com/403020b1711499abd3fd5429d20f52f6o.png)  
-   
-  In the deepest zone of the desert, the player will encounter the Master Sword Temple, which is closed. Exploring the outside, the player will find a bow that will allow him to get inside the temple. This bow also opens optional desert paths that the player has faced before, allowing Link to replay the zone.   
-
-***
-
-**Fourth zone: Master Sword Temple**
-
- This temple only keeps the Master Sword inside. There's no dungeon nor enemies
-
-***
 
 **Fifth zone: Return to Kakariko**  
 
 After a temporal ellipsis, we find an adult and tough Link ready to break his way in into the occupied Kakariko village. 
 The weather is stormy and rainy, and the poor destroyed town creates a dark atmosphere. At the sight of Link's hometown in a decrepit way it is intended to increase his thirst for revenge. With the Master Sword, the soldiers are no more a threat to Link.
 
-![](https://fotos.subefotos.com/7c10ac96d06fce655e0c2ec1ade89cd7o.png)   
+![](https://i.gyazo.com/438b4f09789182a383bdd9fbde6faf61.png)   
 
-We are trying to create a twisted version of the innocent start: a dark, mature ending. The forest access is closed to avoid the player distractions from the true objective. After freeing the town from the soldiers, the player should face the Castle. 
+We are trying to create a twisted version of the innocent start: a dark, mature ending. The forest access is closed to avoid the player distractions from the true objective. After freeing the town from the soldiers, the player should face the Castle. Player can access to the shop, where he can buy bows and potions.
 
 ***
 
@@ -78,15 +48,28 @@ This castle is a straightforward, giant dungeon. There will be less exploration 
 
 This dark twist is intended to break all illusions of grandeur that the player could have at this point. After defeating her, she will die. This event will create an uneasy feeling in the player, as the Kakariko village is now free, but he is not sharing such joy. The game closes with a half sweet, half bitter sensation.
 
+
 ### Outside Castle
 
 ![](https://i.gyazo.com/e477c1b7005a8c8913ce7c3153f75f79.png)
 
-We decided to use the same level design here because It's totally compatible with our gameplay. Yellow rectangle represents a chest and left/right zones are now unaccessible.
+We decided to use the same level design here because It's totally compatible with our gameplay. Yellow rectangle represents a chest and left/right zones are now unaccessible. There will be bombs given by an NPC, introducing new mechanics.
 
 ### Inside Castle
 
 ![](https://i.gyazo.com/568d4b975d90951b14d4443fb7af724c.png)
+
+Left side dungeon is a puzzle, where you need to use the bow mechanics. Right side we have two ways to reach the key. If the player explores and use bomb mechanic, will find a easy way to pass this zone, otherwise, wizdroves will shot him while trying to pass a difficult area, where player can fall into the void and dead.
+
+In the key room there will be an inmortal enemy who rebound on the walls and must dodge them and get the key.
+
+The castle will be full of enemies and player will must to applicate all the new learned mechanics.
+
+### Boss Room
+
+![](https://i.gyazo.com/3ee56b7bcac3306d274e40f35a962687.png)
+
+Player must cover behind pillars to avoid Zelda's arrows.
 
 See more info about Zelda as boss in [her own Wiki page](https://github.com/carcasanchez/TheLinkedProject/wiki/Final-Boss).
 
