@@ -29,11 +29,11 @@ Our goal is to achieve a more fluid, rogue like combat, using the classic elemen
 
 
 ## Movement
-Link will move as it is traditional with the left stick, but you can change the direction he is looking with the right one. The movement is a little bit faster than the original game. Link can move in 8 directions, but only look in 4.
+Link will move as it is traditional with the left stick. The movement is a little bit faster than the original game. Link can move in 8 directions, but only look in 4.
 
 
 ## Attack
-The sword attack is the same from the original game (a right-left swing), with the difference that you can still move while attacking. Also, the orientation Link is looking at determines the direction of the attack.
+The sword attack is the same from the original game (a right-left swing), with the difference that you can still move while attacking. Also, the orientation Link is attacking will be the buttons XAYB (left, down, top right on xbox controller).
 
 
 ## Dodge
@@ -45,11 +45,11 @@ Link has a limited amount of energy, represented by a green bar at the upper-lef
 
 
 ## Life
-Link's vitality is measured with hearts. He will start the game with 3, and will gain one every time he founds a Heart Container.
-Every enemy hit will empty a different portion from the health: standard attacks will cause a loss of half a heart, weaker hits only a fourth, and great attacks an entire heart. The game will end if Link's life reaches zero hearts. After being hit, Link will have 3 seconds of invulnerability to enemy attacks.
+Link's vitality is measured with hearts. He will start the game with 3 (one heart for each life point), and will gain one every time he founds a Heart Container.
+Every enemy hit will empty a heart. The game will end if Link's life reaches zero hearts. After being hit, Link will have 3 seconds of invulnerability to enemy attacks.
 
 
-## Dialog
+## Dialogues
 As in any Zelda game, when pressed A in front of a NPC you will start a dialog with it. You can't move nor attack while it's taking place. We will implemet a non-branching dialogue with two states.
 
 
